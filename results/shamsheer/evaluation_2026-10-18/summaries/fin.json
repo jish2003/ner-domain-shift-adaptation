@@ -1,0 +1,172 @@
+{
+  "kind": "seed_summary",
+  "schema_version": "1.0",
+  "gold_fingerprint": "00c9cd73ca35d65be5ef161050f55984a7edc427b6020efb14c613d10cf42e38",
+  "groups": [
+    {
+      "method": "fewshot",
+      "budget": 10,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.626979856199065,
+          "sample_std": 0.049036986166381344
+        },
+        "recall": {
+          "mean": 0.6804232804232804,
+          "sample_std": 0.1201885364190534
+        },
+        "f1": {
+          "mean": 0.6461204508158872,
+          "sample_std": 0.04583188457602722
+        }
+      }
+    },
+    {
+      "method": "fewshot",
+      "budget": 100,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.723544859589433,
+          "sample_std": 0.031583829300968654
+        },
+        "recall": {
+          "mean": 0.7957671957671958,
+          "sample_std": 0.012830005981991698
+        },
+        "f1": {
+          "mean": 0.757527547141136,
+          "sample_std": 0.012775208976157583
+        }
+      }
+    },
+    {
+      "method": "fewshot",
+      "budget": 200,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.7419210087187992,
+          "sample_std": 0.027523419302050472
+        },
+        "recall": {
+          "mean": 0.798941798941799,
+          "sample_std": 0.022297679900217415
+        },
+        "f1": {
+          "mean": 0.7693154311967663,
+          "sample_std": 0.02396904283528288
+        }
+      }
+    },
+    {
+      "method": "fewshot",
+      "budget": 25,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.6721390734118761,
+          "sample_std": 0.04010973032342848
+        },
+        "recall": {
+          "mean": 0.6931216931216931,
+          "sample_std": 0.1169156541152924
+        },
+        "f1": {
+          "mean": 0.6763614748224871,
+          "sample_std": 0.041840194559161444
+        }
+      }
+    },
+    {
+      "method": "fewshot",
+      "budget": 50,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.6980584285973508,
+          "sample_std": 0.03195004315695856
+        },
+        "recall": {
+          "mean": 0.7925925925925926,
+          "sample_std": 0.01565994559465476
+        },
+        "f1": {
+          "mean": 0.7418371505667141,
+          "sample_std": 0.01292165856060501
+        }
+      }
+    },
+    {
+      "method": "full_target",
+      "budget": 1018,
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.7831325301204819,
+          "sample_std": null
+        },
+        "recall": {
+          "mean": 0.8253968253968254,
+          "sample_std": null
+        },
+        "f1": {
+          "mean": 0.80370942812983,
+          "sample_std": null
+        }
+      }
+    },
+    {
+      "method": "source_only",
+      "budget": 0,
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.18787878787878787,
+          "sample_std": null
+        },
+        "recall": {
+          "mean": 0.19682539682539682,
+          "sample_std": null
+        },
+        "f1": {
+          "mean": 0.19224806201550387,
+          "sample_std": null
+        }
+      }
+    }
+  ],
+  "note": "Mean and sample standard deviation across seeds, computed from each run's scores."
+}

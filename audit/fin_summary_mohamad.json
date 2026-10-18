@@ -1,0 +1,15 @@
+{
+  "sample_size": 100,
+  "training_pool": 1018,
+  "seed": 42,
+  "total_entity_spans": 83,
+  "examples_with_entities": 30,
+  "borrower_lender_per_spans": 53,
+  "conversion_mismatch_records": 0,
+  "entity_counts_by_label": {
+    "PER": 53,
+    "ORG": 15,
+    "LOC": 12,
+    "MISC": 3
+  }
+}

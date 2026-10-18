@@ -1,0 +1,18 @@
+{
+  "kind": "gap_recovery",
+  "schema_version": "1.0",
+  "gold_fingerprint": "00c9cd73ca35d65be5ef161050f55984a7edc427b6020efb14c613d10cf42e38",
+  "task": "shared_span",
+  "source_f1": 0.19224806201550387,
+  "adapted_f1": 0.7533234859675036,
+  "full_target_f1": 0.80370942812983,
+  "gap": 0.6114613661143262,
+  "recovery": 0.9175975050026207,
+  "status": "defined",
+  "note": "Recovery can be negative or greater than 1; values are not clipped.",
+  "inputs": {
+    "source": "results/shamsheer/evaluation_2026-10-18/scores/fin_source_only_0_42.json",
+    "adapted": "results/shamsheer/evaluation_2026-10-18/scores/fin_fewshot_100_42.json",
+    "full_target": "results/shamsheer/evaluation_2026-10-18/scores/fin_full_target_1018_42.json"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "kind": "ner_score",
+  "task": "shared_span",
+  "domains": [
+    "financial"
+  ],
+  "gold_fingerprint": "00c9cd73ca35d65be5ef161050f55984a7edc427b6020efb14c613d10cf42e38",
+  "sentences": 305,
+  "tokens": 13248,
+  "bio_policy": "repair",
+  "repaired_prediction_transitions": 28,
+  "micro": {
+    "tp": 62,
+    "fp": 268,
+    "fn": 253,
+    "precision": 0.18787878787878787,
+    "recall": 0.19682539682539682,
+    "f1": 0.19224806201550387
+  },
+  "macro": {
+    "precision": 0.18787878787878787,
+    "recall": 0.19682539682539682,
+    "f1": 0.19224806201550387
+  },
+  "per_type": {
+    "ENTITY": {
+      "tp": 62,
+      "fp": 268,
+      "fn": 253,
+      "precision": 0.18787878787878787,
+      "recall": 0.19682539682539682,
+      "f1": 0.19224806201550387
+    }
+  },
+  "zero_division": 0,
+  "score_scale": "0_to_1",
+  "run": {
+    "method": "source_only",
+    "budget": 0,
+    "seed": 42,
+    "checkpoint": "results/moyn/news_sourceonly_full_42/model"
+  },
+  "inputs": {
+    "gold": "data/processed/fin/test.jsonl",
+    "predictions": "results/moyn/news_sourceonly_full_42/predictions_fin_test.jsonl"
+  },
+  "reference_check": {
+    "path": "results/moyn/news_sourceonly_full_42/metrics.json",
+    "matched_within": 1e-12
+  }
+}

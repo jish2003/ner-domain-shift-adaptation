@@ -1,7 +1,14 @@
 envs/
 hf_cache/
 data/
-results/
+results/*
+!results/shamsheer/
+results/shamsheer/*
+!results/shamsheer/evaluation_2026-10-18/
+!results/usman/
+results/usman/*
+!results/usman/run_fewshot.sbatch
+!results/usman/learning_curve_summary.csv
 logs/
 *.pt
 *.pth

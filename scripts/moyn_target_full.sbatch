@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=target_full
-#SBATCH --account=REPLACE_WITH_MYACCOUNT_ID
+#SBATCH --account=xiangren_1987
 #SBATCH --partition=gpu
 #SBATCH --gres=gpu:v100:1
 #SBATCH --cpus-per-task=4

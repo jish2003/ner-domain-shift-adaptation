@@ -1,0 +1,30 @@
+{
+  "kind": "seed_summary",
+  "schema_version": "1.0",
+  "gold_fingerprint": "f7f6ab58843c5bf82aa11c2cbf154e79c4737f04dd573693c6b88b18f706dfed",
+  "groups": [
+    {
+      "method": "source_only",
+      "budget": 0,
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.9520153550863724,
+          "sample_std": null
+        },
+        "recall": {
+          "mean": 0.9660056657223796,
+          "sample_std": null
+        },
+        "f1": {
+          "mean": 0.9589594867738818,
+          "sample_std": null
+        }
+      }
+    }
+  ],
+  "note": "Mean and sample standard deviation across seeds, computed from each run's scores."
+}

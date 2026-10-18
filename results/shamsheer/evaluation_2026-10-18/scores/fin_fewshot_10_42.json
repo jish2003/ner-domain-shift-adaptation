@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "kind": "ner_score",
+  "task": "shared_span",
+  "domains": [
+    "financial"
+  ],
+  "gold_fingerprint": "00c9cd73ca35d65be5ef161050f55984a7edc427b6020efb14c613d10cf42e38",
+  "sentences": 305,
+  "tokens": 13248,
+  "bio_policy": "repair",
+  "repaired_prediction_transitions": 4,
+  "micro": {
+    "tp": 241,
+    "fp": 181,
+    "fn": 74,
+    "precision": 0.5710900473933649,
+    "recall": 0.765079365079365,
+    "f1": 0.6540027137042063
+  },
+  "macro": {
+    "precision": 0.5710900473933649,
+    "recall": 0.765079365079365,
+    "f1": 0.6540027137042063
+  },
+  "per_type": {
+    "ENTITY": {
+      "tp": 241,
+      "fp": 181,
+      "fn": 74,
+      "precision": 0.5710900473933649,
+      "recall": 0.765079365079365,
+      "f1": 0.6540027137042063
+    }
+  },
+  "zero_division": 0,
+  "score_scale": "0_to_1",
+  "run": {
+    "method": "fewshot",
+    "budget": 10,
+    "seed": 42,
+    "checkpoint": null
+  },
+  "inputs": {
+    "gold": "data/processed/fin/test.jsonl",
+    "predictions": "results/usman/fin_fewshot_10_42/predictions_fin_test.jsonl"
+  },
+  "reference_check": {
+    "path": "results/usman/fin_fewshot_10_42/metrics.json",
+    "matched_within": 1e-12
+  }
+}

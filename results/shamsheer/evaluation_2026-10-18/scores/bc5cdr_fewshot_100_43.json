@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "kind": "ner_score",
+  "task": "shared_span",
+  "domains": [
+    "biomedical"
+  ],
+  "gold_fingerprint": "7e7fe1f8e332ccb084f8eb7d8f0f88f9d778c53c086e93c16e8f2c4c32fed3e6",
+  "sentences": 5865,
+  "tokens": 116318,
+  "bio_policy": "repair",
+  "repaired_prediction_transitions": 195,
+  "micro": {
+    "tp": 7847,
+    "fp": 2617,
+    "fn": 1962,
+    "precision": 0.7499044342507645,
+    "recall": 0.7999796105617291,
+    "f1": 0.7741330834114339
+  },
+  "macro": {
+    "precision": 0.7499044342507645,
+    "recall": 0.7999796105617291,
+    "f1": 0.7741330834114339
+  },
+  "per_type": {
+    "ENTITY": {
+      "tp": 7847,
+      "fp": 2617,
+      "fn": 1962,
+      "precision": 0.7499044342507645,
+      "recall": 0.7999796105617291,
+      "f1": 0.7741330834114339
+    }
+  },
+  "zero_division": 0,
+  "score_scale": "0_to_1",
+  "run": {
+    "method": "fewshot",
+    "budget": 100,
+    "seed": 43,
+    "checkpoint": null
+  },
+  "inputs": {
+    "gold": "data/processed/bc5cdr/test.jsonl",
+    "predictions": "results/usman/bc5cdr_fewshot_100_43/predictions_bc5cdr_test.jsonl"
+  },
+  "reference_check": {
+    "path": "results/usman/bc5cdr_fewshot_100_43/metrics.json",
+    "matched_within": 1e-12
+  }
+}
