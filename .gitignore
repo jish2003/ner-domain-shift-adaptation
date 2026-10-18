@@ -1,0 +1,12 @@
+envs/
+hf_cache/
+data/
+results/
+logs/
+*.pt
+*.pth
+*.safetensors
+*.zip
+*.log
+__pycache__/
+.ipynb_checkpoints/

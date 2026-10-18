@@ -1,0 +1,92 @@
+{
+  "sample_size": 100,
+  "sample_pool": 900384,
+  "seed": 42,
+  "total_entity_spans": 37,
+  "spans_containing_digits": 37,
+  "spans_without_digits": 0,
+  "digit_span_percentage": 100.0,
+  "examples_with_entities": 24,
+  "top_labels": [
+    [
+      "GuaranteeObligationsMaximumExposure",
+      5
+    ],
+    [
+      "EquityMethodInvestmentOwnershipPercentage",
+      3
+    ],
+    [
+      "DefinedContributionPlanCostRecognized",
+      3
+    ],
+    [
+      "LettersOfCreditOutstandingAmount",
+      3
+    ],
+    [
+      "Depreciation",
+      3
+    ],
+    [
+      "ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesAuthorized",
+      2
+    ],
+    [
+      "BusinessAcquisitionPercentageOfVotingInterestsAcquired",
+      2
+    ],
+    [
+      "OperatingLeaseCost",
+      2
+    ],
+    [
+      "EquityMethodInvestments",
+      2
+    ],
+    [
+      "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognizedPeriodForRecognition1",
+      1
+    ],
+    [
+      "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      1
+    ],
+    [
+      "CommonStockSharesAuthorized",
+      1
+    ],
+    [
+      "DerivativeNotionalAmount",
+      1
+    ],
+    [
+      "DebtInstrumentRedemptionPricePercentage",
+      1
+    ],
+    [
+      "LongTermDebtFairValue",
+      1
+    ],
+    [
+      "SaleOfStockNumberOfSharesIssuedInTransaction",
+      1
+    ],
+    [
+      "LossContingencyEstimateOfPossibleLoss",
+      1
+    ],
+    [
+      "BusinessCombinationConsiderationTransferred1",
+      1
+    ],
+    [
+      "DebtInstrumentInterestRateStatedPercentage",
+      1
+    ],
+    [
+      "CommonStockSharesOutstanding",
+      1
+    ]
+  ]
+}
