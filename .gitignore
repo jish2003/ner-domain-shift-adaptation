@@ -17,3 +17,12 @@ logs/
 *.log
 __pycache__/
 .ipynb_checkpoints/
+
+!results/jishan/
+
+results/jishan/*
+
+!results/jishan/ids/
+
+!results/jishan/*.csv
+

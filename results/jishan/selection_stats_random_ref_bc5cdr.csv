@@ -1,0 +1,16 @@
+domain,strategy,budget,seed,n,entities,mean_len,zero_entity_frac,o_token_share,mean_pairwise_jaccard_across_seeds
+bc5cdr,random_ref,10,42,10,16,18.2,0.2,0.89,0.0
+bc5cdr,random_ref,10,43,10,20,20.8,0.1,0.88,0.0
+bc5cdr,random_ref,10,44,10,14,15.4,0.3,0.883,0.0
+bc5cdr,random_ref,25,42,25,41,17.2,0.24,0.886,0.0
+bc5cdr,random_ref,25,43,25,45,20.5,0.16,0.871,0.0
+bc5cdr,random_ref,25,44,25,53,20.5,0.2,0.867,0.0
+bc5cdr,random_ref,50,42,50,76,19.3,0.24,0.901,0.0
+bc5cdr,random_ref,50,43,50,82,20.1,0.28,0.892,0.0
+bc5cdr,random_ref,50,44,50,103,21.0,0.2,0.872,0.0
+bc5cdr,random_ref,100,42,100,167,20.5,0.26,0.895,0.003
+bc5cdr,random_ref,100,43,100,171,19.6,0.25,0.886,0.003
+bc5cdr,random_ref,100,44,100,175,19.7,0.29,0.888,0.003
+bc5cdr,random_ref,200,42,200,348,21.6,0.235,0.891,0.023
+bc5cdr,random_ref,200,43,200,326,20.1,0.285,0.894,0.023
+bc5cdr,random_ref,200,44,200,365,19.9,0.29,0.879,0.023

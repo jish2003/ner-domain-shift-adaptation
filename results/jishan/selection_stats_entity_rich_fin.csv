@@ -1,0 +1,16 @@
+domain,strategy,budget,seed,n,entities,mean_len,zero_entity_frac,o_token_share,mean_pairwise_jaccard_across_seeds
+fin,entity_rich,10,42,10,109,97.0,0.0,0.795,0.879
+fin,entity_rich,10,43,10,109,97.0,0.0,0.795,0.879
+fin,entity_rich,10,44,10,109,110.6,0.0,0.831,0.879
+fin,entity_rich,25,42,25,208,127.6,0.0,0.898,0.923
+fin,entity_rich,25,43,25,208,129.0,0.0,0.9,0.923
+fin,entity_rich,25,44,25,208,126.0,0.0,0.896,0.923
+fin,entity_rich,50,42,50,321,98.5,0.0,0.902,0.755
+fin,entity_rich,50,43,50,321,97.5,0.0,0.901,0.755
+fin,entity_rich,50,44,50,321,95.3,0.0,0.898,0.755
+fin,entity_rich,100,42,100,489,82.8,0.0,0.919,0.744
+fin,entity_rich,100,43,100,489,79.2,0.0,0.916,0.744
+fin,entity_rich,100,44,100,489,79.8,0.0,0.914,0.744
+fin,entity_rich,200,42,200,719,70.1,0.0,0.932,0.778
+fin,entity_rich,200,43,200,719,68.3,0.0,0.93,0.778
+fin,entity_rich,200,44,200,719,67.6,0.0,0.928,0.778
