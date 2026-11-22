@@ -1,0 +1,16 @@
+domain,strategy,budget,seed,n,entities,mean_len,zero_entity_frac,o_token_share,mean_pairwise_jaccard_across_seeds
+bc5cdr,uncertainty,10,42,10,7,7.8,0.6,0.872,1.0
+bc5cdr,uncertainty,10,43,10,7,7.8,0.6,0.872,1.0
+bc5cdr,uncertainty,10,44,10,7,7.8,0.6,0.872,1.0
+bc5cdr,uncertainty,25,42,25,15,10.3,0.6,0.922,1.0
+bc5cdr,uncertainty,25,43,25,15,10.3,0.6,0.922,1.0
+bc5cdr,uncertainty,25,44,25,15,10.3,0.6,0.922,1.0
+bc5cdr,uncertainty,50,42,50,70,15.8,0.4,0.894,1.0
+bc5cdr,uncertainty,50,43,50,70,15.8,0.4,0.894,1.0
+bc5cdr,uncertainty,50,44,50,70,15.8,0.4,0.894,1.0
+bc5cdr,uncertainty,100,42,100,155,18.2,0.3,0.894,1.0
+bc5cdr,uncertainty,100,43,100,155,18.2,0.3,0.894,1.0
+bc5cdr,uncertainty,100,44,100,155,18.2,0.3,0.894,1.0
+bc5cdr,uncertainty,200,42,200,411,21.1,0.22,0.88,1.0
+bc5cdr,uncertainty,200,43,200,411,21.1,0.22,0.88,1.0
+bc5cdr,uncertainty,200,44,200,411,21.1,0.22,0.88,1.0
