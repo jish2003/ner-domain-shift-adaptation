@@ -2,6 +2,7 @@
 
 Same arguments as src/fewshot_usman.py (lr 5e-5, batch 16, 200 steps, init from source model);
 only the --train subset file differs. Run from the group24 root.
+--strategy is the subset folder name under results/jishan/subsets (e.g. entity_rich, diverse_len10).
 
     python src/run_selection_jishan.py --domain bc5cdr --strategy entity_rich --budgets 10 --seeds 42
 """
@@ -17,7 +18,7 @@ from pathlib import Path
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--domain", required=True, choices=["bc5cdr", "fin"])
-    p.add_argument("--strategy", required=True, choices=["entity_rich", "diverse", "uncertainty"])
+    p.add_argument("--strategy", required=True)
     p.add_argument("--budgets", type=int, nargs="+", default=[10, 25, 50, 100, 200])
     p.add_argument("--seeds", type=int, nargs="+", default=[42, 43, 44])
     p.add_argument("--init", default="results/moyn/news_sourceonly_full_42/model")

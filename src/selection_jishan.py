@@ -2,10 +2,10 @@
 
 Writes nested subsets (budget prefixes of one ranking per strategy/domain/seed) in the
 same row format as results/usman/subsets/*.jsonl. Uses ONLY the train split.
+--min-len N keeps only sentences with at least N tokens as candidates (output name gets _lenN).
 
     python src/selection_jishan.py --domain bc5cdr --strategy entity_rich
-    python src/selection_jishan.py --domain bc5cdr --strategy diverse --seeds 42
-    python src/selection_jishan.py --domain fin --strategy uncertainty
+    python src/selection_jishan.py --domain bc5cdr --strategy diverse --min-len 10
     python src/selection_jishan.py --domain bc5cdr --strategy random_ref   # stats of existing random subsets
 """
 import argparse
@@ -39,11 +39,6 @@ def rank_entity_rich(rows, seed):
     tie = [rng.random() for _ in rows]
     counts = [n_entities(r["span_tags"]) for r in rows]
     return sorted(range(len(rows)), key=lambda i: (-counts[i], tie[i]))
-
-
-def encode(tokenizer, tokens, max_length):
-    return tokenizer(tokens, is_split_into_words=True, truncation=True,
-                     max_length=max_length, return_tensors="pt")
 
 
 def model_embeddings(rows, model_dir, batch_size, max_length):
@@ -143,6 +138,8 @@ def main():
     p.add_argument("--seeds", type=int, nargs="+", default=[42, 43, 44])
     p.add_argument("--model", default=DEFAULT_MODEL)
     p.add_argument("--embed", default="model", choices=["model", "tfidf"])
+    p.add_argument("--min-len", type=int, default=0,
+                   help="only sentences with >= this many tokens are candidates")
     p.add_argument("--batch-size", type=int, default=32)
     p.add_argument("--max-length", type=int, default=256)
     p.add_argument("--data-root", default="data/processed")
@@ -151,13 +148,18 @@ def main():
     p.add_argument("--limit", type=int, default=0, help="smoke test: use first N train sentences")
     a = p.parse_args()
 
+    name = a.strategy + (f"_len{a.min_len}" if a.min_len > 0 else "")
     root = Path(a.out_root)
     train = load(Path(a.data_root) / a.domain / "train.jsonl")
     if a.limit:
         train = train[:a.limit]
     by_id = {r["id"]: r for r in train}
+    eligible = [i for i, r in enumerate(train) if len(r["tokens"]) >= a.min_len]
+    if not eligible:
+        raise SystemExit("no sentences satisfy --min-len")
+    print(f"{name}: {len(eligible)}/{len(train)} candidate sentences")
     budgets = sorted(a.budgets)
-    sub_dir = root / "subsets" / a.strategy
+    sub_dir = root / "subsets" / name
     ids_dir = root / "ids"
     cache = root / "cache"
     for d in (sub_dir, ids_dir, cache):
@@ -190,23 +192,24 @@ def main():
                 np.save(cf, scores)
         for seed in a.seeds:
             if a.strategy == "entity_rich":
-                order = rank_entity_rich(train, seed)
+                local = rank_entity_rich([train[i] for i in eligible], seed)
             elif a.strategy == "uncertainty":
-                order = rank_uncertainty(scores, seed)
+                local = rank_uncertainty([scores[i] for i in eligible], seed)
             else:
-                order = rank_diverse(emb, seed, max(budgets))
+                local = rank_diverse(emb[eligible], seed, max(budgets))
+            order = [eligible[j] for j in local]
             ranked_ids = [train[i]["id"] for i in order]
             chosen[seed] = {}
             for b in budgets:
-                if b > len(train):
-                    print(f"skip budget {b}: only {len(train)} train sentences")
+                if b > len(ranked_ids):
+                    print(f"skip budget {b}: only {len(ranked_ids)} candidates")
                     continue
                 ids = ranked_ids[:b]  # prefix of one ranking -> nested across budgets
                 chosen[seed][b] = ids
                 with open(sub_dir / f"{a.domain}_train_{b}_{seed}.jsonl", "w") as f:
                     for i in ids:
                         f.write(json.dumps(by_id[i]) + "\n")
-            with open(ids_dir / f"{a.strategy}_{a.domain}_{seed}.json", "w") as f:
+            with open(ids_dir / f"{name}_{a.domain}_{seed}.json", "w") as f:
                 json.dump(ranked_ids[:max(budgets)], f)
 
     rows_out = []
@@ -217,13 +220,13 @@ def main():
         pair = [jaccard(per_seed[x], per_seed[y]) for x, y in itertools.combinations(per_seed, 2)]
         for s, ids in per_seed.items():
             st = subset_stats([by_id[i] for i in ids])
-            st.update({"domain": a.domain, "strategy": a.strategy, "budget": b, "seed": s,
+            st.update({"domain": a.domain, "strategy": name, "budget": b, "seed": s,
                        "mean_pairwise_jaccard_across_seeds":
                        round(float(np.mean(pair)), 3) if pair else ""})
             rows_out.append(st)
     cols = ["domain", "strategy", "budget", "seed", "n", "entities", "mean_len",
             "zero_entity_frac", "o_token_share", "mean_pairwise_jaccard_across_seeds"]
-    out_csv = root / f"selection_stats_{a.strategy}_{a.domain}.csv"
+    out_csv = root / f"selection_stats_{name}_{a.domain}.csv"
     with open(out_csv, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
