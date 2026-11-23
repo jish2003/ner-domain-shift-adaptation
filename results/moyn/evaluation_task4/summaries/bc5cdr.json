@@ -1,0 +1,220 @@
+{
+  "kind": "seed_summary",
+  "schema_version": "1.0",
+  "gold_fingerprint": "7e7fe1f8e332ccb084f8eb7d8f0f88f9d778c53c086e93c16e8f2c4c32fed3e6",
+  "groups": [
+    {
+      "method": "deberta_full_target",
+      "budget": 5228,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.8830800597534166,
+          "sample_std": 0.009724683368858388
+        },
+        "recall": {
+          "mean": 0.9065823903218133,
+          "sample_std": 0.006010851127931577
+        },
+        "f1": {
+          "mean": 0.8946314727514272,
+          "sample_std": 0.00231536691769179
+        }
+      }
+    },
+    {
+      "method": "deberta_source_only",
+      "budget": 0,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.46240950754875104,
+          "sample_std": 0.016352070915869196
+        },
+        "recall": {
+          "mean": 0.10622897339178305,
+          "sample_std": 0.02763107434982501
+        },
+        "f1": {
+          "mean": 0.1718855366265325,
+          "sample_std": 0.03738878503803218
+        }
+      }
+    },
+    {
+      "method": "gliner_fewshot",
+      "budget": 10,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.6489903717789556,
+          "sample_std": 0.032870530995653985
+        },
+        "recall": {
+          "mean": 0.7314710979712509,
+          "sample_std": 0.05027485197260409
+        },
+        "f1": {
+          "mean": 0.6873777682099262,
+          "sample_std": 0.03609422145319974
+        }
+      }
+    },
+    {
+      "method": "gliner_fewshot",
+      "budget": 100,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.7403414116599301,
+          "sample_std": 0.020871580462564886
+        },
+        "recall": {
+          "mean": 0.8312773983076767,
+          "sample_std": 0.018574543258869584
+        },
+        "f1": {
+          "mean": 0.7829081214508136,
+          "sample_std": 0.00951940855617777
+        }
+      }
+    },
+    {
+      "method": "gliner_fewshot",
+      "budget": 200,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.7772441557244986,
+          "sample_std": 0.02631449230055016
+        },
+        "recall": {
+          "mean": 0.8392972440275938,
+          "sample_std": 0.012507692022834263
+        },
+        "f1": {
+          "mean": 0.8067720065514249,
+          "sample_std": 0.009579365170833238
+        }
+      }
+    },
+    {
+      "method": "gliner_fewshot",
+      "budget": 25,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.7084872604368541,
+          "sample_std": 0.018232352312965352
+        },
+        "recall": {
+          "mean": 0.7790124715397424,
+          "sample_std": 0.03266549858242792
+        },
+        "f1": {
+          "mean": 0.7415775553658195,
+          "sample_std": 0.010436139426377725
+        }
+      }
+    },
+    {
+      "method": "gliner_fewshot",
+      "budget": 50,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.7309426171545138,
+          "sample_std": 0.03628866736433097
+        },
+        "recall": {
+          "mean": 0.8060284772487851,
+          "sample_std": 0.015528579767100542
+        },
+        "f1": {
+          "mean": 0.7660421981463766,
+          "sample_std": 0.01346933555260424
+        }
+      }
+    },
+    {
+      "method": "gliner_full_target",
+      "budget": 5228,
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.8817161585063065,
+          "sample_std": null
+        },
+        "recall": {
+          "mean": 0.9050871648486084,
+          "sample_std": null
+        },
+        "f1": {
+          "mean": 0.89324881778851,
+          "sample_std": null
+        }
+      }
+    },
+    {
+      "method": "gliner_zeroshot",
+      "budget": 0,
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.5556538665722881,
+          "sample_std": null
+        },
+        "recall": {
+          "mean": 0.640228361708635,
+          "sample_std": null
+        },
+        "f1": {
+          "mean": 0.5949504997394723,
+          "sample_std": null
+        }
+      }
+    }
+  ],
+  "note": "Mean and sample standard deviation across seeds, computed from each run's scores."
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "seed_summary",
+  "schema_version": "1.0",
+  "gold_fingerprint": "f7f6ab58843c5bf82aa11c2cbf154e79c4737f04dd573693c6b88b18f706dfed",
+  "groups": [
+    {
+      "method": "deberta_source_only",
+      "budget": 0,
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "micro": {
+        "precision": {
+          "mean": 0.9581169759718183,
+          "sample_std": 0.0018556666863648067
+        },
+        "recall": {
+          "mean": 0.9706680830972616,
+          "sample_std": 0.00036856692625110676
+        },
+        "f1": {
+          "mean": 0.964351216112214,
+          "sample_std": 0.0010636558435265285
+        }
+      }
+    }
+  ],
+  "note": "Mean and sample standard deviation across seeds, computed from each run's scores."
+}

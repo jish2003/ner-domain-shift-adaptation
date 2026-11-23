@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "kind": "ner_score",
+  "task": "shared_span",
+  "domains": [
+    "financial"
+  ],
+  "gold_fingerprint": "00c9cd73ca35d65be5ef161050f55984a7edc427b6020efb14c613d10cf42e38",
+  "sentences": 305,
+  "tokens": 13248,
+  "bio_policy": "repair",
+  "repaired_prediction_transitions": 42,
+  "micro": {
+    "tp": 71,
+    "fp": 252,
+    "fn": 244,
+    "precision": 0.21981424148606812,
+    "recall": 0.2253968253968254,
+    "f1": 0.2225705329153605
+  },
+  "macro": {
+    "precision": 0.21981424148606812,
+    "recall": 0.2253968253968254,
+    "f1": 0.2225705329153605
+  },
+  "per_type": {
+    "ENTITY": {
+      "tp": 71,
+      "fp": 252,
+      "fn": 244,
+      "precision": 0.21981424148606812,
+      "recall": 0.2253968253968254,
+      "f1": 0.2225705329153605
+    }
+  },
+  "zero_division": 0,
+  "score_scale": "0_to_1",
+  "run": {
+    "method": "deberta_source_only",
+    "budget": 0,
+    "seed": 43,
+    "checkpoint": "microsoft/deberta-v3-base"
+  },
+  "inputs": {
+    "gold": "data/processed/fin/test.jsonl",
+    "predictions": "results/moyn/deberta_news_sourceonly_full_43/predictions_fin_test.jsonl"
+  }
+}

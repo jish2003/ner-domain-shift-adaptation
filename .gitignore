@@ -30,3 +30,6 @@ results/jishan/*
 results/jishan/*
 !results/jishan/ids/
 !results/jishan/*.csv
+!results/moyn/
+results/moyn/*
+!results/moyn/evaluation_task4/

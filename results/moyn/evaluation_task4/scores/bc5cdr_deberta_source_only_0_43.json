@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "kind": "ner_score",
+  "task": "shared_span",
+  "domains": [
+    "biomedical"
+  ],
+  "gold_fingerprint": "7e7fe1f8e332ccb084f8eb7d8f0f88f9d778c53c086e93c16e8f2c4c32fed3e6",
+  "sentences": 5865,
+  "tokens": 116318,
+  "bio_policy": "repair",
+  "repaired_prediction_transitions": 17,
+  "micro": {
+    "tp": 985,
+    "fp": 1187,
+    "fn": 8824,
+    "precision": 0.4534990791896869,
+    "recall": 0.100417983484555,
+    "f1": 0.16442700943160005
+  },
+  "macro": {
+    "precision": 0.4534990791896869,
+    "recall": 0.100417983484555,
+    "f1": 0.16442700943160005
+  },
+  "per_type": {
+    "ENTITY": {
+      "tp": 985,
+      "fp": 1187,
+      "fn": 8824,
+      "precision": 0.4534990791896869,
+      "recall": 0.100417983484555,
+      "f1": 0.16442700943160005
+    }
+  },
+  "zero_division": 0,
+  "score_scale": "0_to_1",
+  "run": {
+    "method": "deberta_source_only",
+    "budget": 0,
+    "seed": 43,
+    "checkpoint": "microsoft/deberta-v3-base"
+  },
+  "inputs": {
+    "gold": "data/processed/bc5cdr/test.jsonl",
+    "predictions": "results/moyn/deberta_news_sourceonly_full_43/predictions_bc5cdr_test.jsonl"
+  }
+}

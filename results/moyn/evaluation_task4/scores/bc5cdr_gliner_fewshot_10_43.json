@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "kind": "ner_score",
+  "task": "shared_span",
+  "domains": [
+    "biomedical"
+  ],
+  "gold_fingerprint": "7e7fe1f8e332ccb084f8eb7d8f0f88f9d778c53c086e93c16e8f2c4c32fed3e6",
+  "sentences": 5865,
+  "tokens": 116318,
+  "bio_policy": "repair",
+  "repaired_prediction_transitions": 0,
+  "micro": {
+    "tp": 6794,
+    "fp": 3531,
+    "fn": 3015,
+    "precision": 0.6580145278450363,
+    "recall": 0.6926292180650423,
+    "f1": 0.6748783152875732
+  },
+  "macro": {
+    "precision": 0.6580145278450363,
+    "recall": 0.6926292180650423,
+    "f1": 0.6748783152875732
+  },
+  "per_type": {
+    "ENTITY": {
+      "tp": 6794,
+      "fp": 3531,
+      "fn": 3015,
+      "precision": 0.6580145278450363,
+      "recall": 0.6926292180650423,
+      "f1": 0.6748783152875732
+    }
+  },
+  "zero_division": 0,
+  "score_scale": "0_to_1",
+  "run": {
+    "method": "gliner_fewshot",
+    "budget": 10,
+    "seed": 43,
+    "checkpoint": "urchade/gliner_medium-v2.1@40ec4193"
+  },
+  "inputs": {
+    "gold": "data/processed/bc5cdr/test.jsonl",
+    "predictions": "results/moyn/gliner/bc5cdr_10_43/predictions_bc5cdr_test.jsonl"
+  }
+}
