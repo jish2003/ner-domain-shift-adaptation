@@ -14,9 +14,11 @@ RoBERTa [1] supplies the original news-trained baseline. We add DeBERTa-v3 [2], 
 
 | Domain | Dataset | Train | Validation | Test |
 |---|---|---:|---:|---:|
-| News | CoNLL-2003 | 14,041 | 3,250 | 3,453 |
-| Biomedical | BC5CDR | 5,228 | 5,330 | 5,865 |
-| Financial | FIN loan agreements | 1,018 | 150 | 305 |
+| News | CoNLL-2003 [5] | 14,041 | 3,250 | 3,453 |
+| Biomedical | BC5CDR [6, 8] | 5,228 | 5,330 | 5,865 |
+| Financial | FIN loan agreements [7, 8] | 1,018 | 150 | 305 |
+
+BC5CDR and FIN use the TNER-formatted data [8]. Counts in this table come from the fingerprinted shared files. The FIN dataset card's summary table lists different split counts; reproductions should use the saved files and hashes rather than that summary table.
 
 We preserve the team's processed splits and gold labels. Our original FiNER-139 audit found 37 annotated entities in 100 inspected examples, all containing numeric values. We replaced it with FIN because that sample did not fit the intended shared entity-span task; the audit does not establish that all of FiNER-139 has that property.
 
@@ -236,7 +238,9 @@ CARC's original batch scripts were not group-writable. We replaced those two fil
 
 ## 9. Report integration
 
-The sections above integrate the available outputs for Task 1 (error decomposition), Task 2 (selection), Task 3 (Qwen), Task 4 (GLiNER/DeBERTa), Task 5 (cross-model errors), and Task 6 (evaluation, costs and reproducibility). Before submission, the team should confirm authorship, the course template/page limit, dataset citations, and the wording of the TA email. These editorial checks require no additional experiments.
+The sections above integrate the available outputs for Task 1 (error decomposition), Task 2 (selection), Task 3 (Qwen), Task 4 (GLiNER/DeBERTa), Task 5 (cross-model errors), and Task 6 (evaluation, costs and reproducibility). Before submission, the team should confirm authorship, the course template/page limit, and the wording of the TA email. These editorial checks require no additional experiments.
+
+Completion audit: all 236 expected prediction conditions are present across 343 score rows. Recalculation reproduced all 121 seed summaries and all 84 earlier exact-score reports. The 224 measured run records and 65 allocated job records contain no duplicate run folders or job IDs. A separate exhaustive matching solver agreed with the overlap scorer on 2,000 generated cases. Live CARC checks verified the six saved seed-43/44 training configurations, successful job exits, and the hashes of the saved evaluation inputs. This audit required no new training or prediction runs. Older encoder inference timings remain unavailable, as documented above.
 
 ## References
 
@@ -244,3 +248,7 @@ The sections above integrate the available outputs for Task 1 (error decompositi
 2. He et al. 2023. [DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing](https://arxiv.org/abs/2111.09543).
 3. Zaratiana et al. 2024. [GLiNER: Generalist Model for Named Entity Recognition using Bidirectional Transformer](https://aclanthology.org/2024.naacl-long.300/).
 4. Yang et al. 2025. [Qwen3 Technical Report](https://arxiv.org/abs/2505.09388).
+5. Tjong Kim Sang and De Meulder. 2003. [Introduction to the CoNLL-2003 Shared Task: Language-Independent Named Entity Recognition](https://aclanthology.org/W03-0419/).
+6. Wei et al. 2016. [Assessing the state of the art in biomedical relation extraction: overview of the BioCreative V chemical-disease relation (CDR) task](https://doi.org/10.1093/database/baw032).
+7. Salinas Alvarado, Verspoor, and Baldwin. 2015. [Domain Adaption of Named Entity Recognition to Support Credit Risk Assessment](https://aclanthology.org/U15-1010/).
+8. TNER. Dataset cards and converted data: [BC5CDR](https://huggingface.co/datasets/tner/bc5cdr) and [FIN](https://huggingface.co/datasets/tner/fin).
