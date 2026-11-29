@@ -17,6 +17,11 @@ source /project2/xiangren_1987/group24/setup.sh
 cd /project2/xiangren_1987/group24
 
 SEED=${SEED:-42}
+OUT_ROOT=${OUT_ROOT:-results/moyn}
+EXTRA_ARGS=()
+if [[ -n "${LIMIT:-}" ]]; then
+  EXTRA_ARGS=(--limit "$LIMIT")
+fi
 
 python -m src.training.train \
   --train data/processed/conll2003/train.jsonl \
@@ -24,7 +29,8 @@ python -m src.training.train \
   --test  data/processed/conll2003/test.jsonl \
           data/processed/bc5cdr/test.jsonl \
           data/processed/fin/test.jsonl \
-  --out   results/moyn/news_sourceonly_full_${SEED} \
-  --seed  ${SEED}
+  --out   "${OUT_ROOT}/news_sourceonly_full_${SEED}" \
+  --epochs "${EPOCHS:-3}" \
+  --seed  "${SEED}" "${EXTRA_ARGS[@]}"
 
-chmod -R g+rwX results/moyn
+chmod -R g+rwX "${OUT_ROOT}/news_sourceonly_full_${SEED}"

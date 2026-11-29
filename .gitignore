@@ -33,3 +33,8 @@ results/jishan/*
 !results/moyn/
 results/moyn/*
 !results/moyn/evaluation_task4/
+!results/shamsheer/task6/
+results/shamsheer/task6/*
+!results/shamsheer/task6/scores.csv
+!results/shamsheer/task6/costs.csv
+!results/shamsheer/task6/provenance.json

@@ -17,15 +17,19 @@ source /project2/xiangren_1987/group24/setup.sh
 cd /project2/xiangren_1987/group24
 
 SEED=${SEED:-42}
+OUT_ROOT=${OUT_ROOT:-results/moyn}
+EXTRA_ARGS=()
+if [[ -n "${LIMIT:-}" ]]; then
+  EXTRA_ARGS=(--limit "$LIMIT")
+fi
 
 for DOMAIN in bc5cdr fin; do
   python -m src.training.train \
     --train data/processed/${DOMAIN}/train.jsonl \
     --val   data/processed/${DOMAIN}/validation.jsonl \
     --test  data/processed/${DOMAIN}/test.jsonl \
-    --epochs 5 \
-    --out   results/moyn/${DOMAIN}_targetfull_full_${SEED} \
-    --seed  ${SEED}
+    --epochs "${EPOCHS:-5}" \
+    --out   "${OUT_ROOT}/${DOMAIN}_targetfull_full_${SEED}" \
+    --seed  "${SEED}" "${EXTRA_ARGS[@]}"
+  chmod -R g+rwX "${OUT_ROOT}/${DOMAIN}_targetfull_full_${SEED}"
 done
-
-chmod -R g+rwX results/moyn

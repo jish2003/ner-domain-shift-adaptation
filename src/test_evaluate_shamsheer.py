@@ -18,6 +18,7 @@ import check_team_data_shamsheer as team
 from evaluate_shamsheer import (
     fingerprint,
     load_score,
+    overlap_matches,
     read_jsonl,
     recovery,
     score,
@@ -291,6 +292,50 @@ class ReportTests(unittest.TestCase):
             summarize([make_score_report(0.2), make_score_report(0.4)])
 
 
+class OverlapTests(unittest.TestCase):
+    def test_partial_overlap_and_touching_spans(self):
+        gold = make_sentence(["B-ENTITY", "I-ENTITY", "O", "O"])
+        pred = make_prediction(gold, ["O", "B-ENTITY", "I-ENTITY", "O"])
+        self.assertEqual(score(by_id(gold), by_id(pred))["micro"]["f1"], 0)
+        self.assertEqual(score(by_id(gold), by_id(pred), span_match="overlap")["micro"]["f1"], 1)
+        pred["pred_tags"] = ["O", "O", "B-ENTITY", "O"]
+        self.assertEqual(score(by_id(gold), by_id(pred), span_match="overlap")["micro"]["tp"], 0)
+
+    def test_merged_and_split_predictions_cannot_double_count(self):
+        gold = make_sentence(["B-ENTITY", "I-ENTITY", "B-ENTITY", "I-ENTITY"])
+        pred = make_prediction(gold, ["B-ENTITY", "I-ENTITY", "I-ENTITY", "I-ENTITY"])
+        result = score(by_id(gold), by_id(pred), span_match="overlap")["micro"]
+        self.assertEqual((result["tp"], result["fp"], result["fn"]), (1, 0, 1))
+        result = score(by_id(make_sentence(pred["pred_tags"])),
+                       by_id(make_prediction(gold)), span_match="overlap")["micro"]
+        self.assertEqual((result["tp"], result["fp"], result["fn"]), (1, 1, 0))
+
+    def test_matching_can_reassign_an_earlier_pair(self):
+        gold = {("ENTITY", 0, 3), ("ENTITY", 3, 5)}
+        pred = {("ENTITY", 0, 4), ("ENTITY", 1, 2)}
+        self.assertEqual(overlap_matches(gold, pred), 2)
+        self.assertEqual(overlap_matches(gold, {("ORG", 0, 5)}), 0)
+
+    def test_overlap_policy_cannot_be_mixed_with_legacy_exact_reports(self):
+        exact = make_score_report(0.5)
+        explicit_exact = make_score_report(0.5, seed=2)
+        explicit_exact["span_match"] = "exact"
+        self.assertEqual(summarize([exact, explicit_exact])["span_match"], "exact")
+        overlap = make_score_report(0.7, seed=3)
+        overlap["span_match"] = "overlap"
+        with self.assertRaisesRegex(ValueError, "span_match"):
+            summarize([exact, overlap])
+        with self.assertRaisesRegex(ValueError, "span_match"):
+            recovery(exact, overlap, make_score_report(0.9))
+
+    def test_matching_policy_and_empty_predictions(self):
+        gold = make_sentence(["O", "O"])
+        pred = make_prediction(gold)
+        self.assertEqual(score(by_id(gold), by_id(pred), span_match="overlap")["micro"]["f1"], 0)
+        with self.assertRaisesRegex(ValueError, "span matching"):
+            score(by_id(gold), by_id(pred), span_match="unknown")
+
+
 class FileAndCliTests(unittest.TestCase):
     def setUp(self):
         temporary_directory = tempfile.TemporaryDirectory()
@@ -389,6 +434,18 @@ class FileAndCliTests(unittest.TestCase):
             process = self.run_cli(*arguments, "--output", output)
             self.assertEqual(process.returncode, 0, process.stderr)
             self.assertTrue(output.exists())
+
+    def test_cli_overlap(self):
+        gold = make_sentence(["B-ENTITY", "I-ENTITY", "O"])
+        gold_path = self.write_jsonl("gold.jsonl", [gold])
+        pred_path = self.write_jsonl("pred.jsonl", [make_prediction(gold, ["O", "B-ENTITY", "O"])])
+        output = self.root / "overlap.json"
+        process = self.run_cli("score", "--gold", gold_path, "--pred", pred_path,
+                               "--method", "test", "--span-match", "overlap", "--output", output)
+        self.assertEqual(process.returncode, 0, process.stderr)
+        report = json.loads(output.read_text())
+        self.assertEqual(report["span_match"], "overlap")
+        self.assertEqual(report["micro"]["f1"], 1)
 
     def test_invalid_score_reports_fail_clearly(self):
         invalid_number = make_score_report(0.5)

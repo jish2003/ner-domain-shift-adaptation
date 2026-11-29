@@ -1,4 +1,4 @@
-"""Score NER predictions using exact entity spans.
+"""Score NER predictions using exact spans or one-to-one token overlap.
 
 Run with --help for commands. See docs/README_evaluation_shamsheer.md for usage.
 """
@@ -124,8 +124,29 @@ def metrics(tp, fp, fn):
     }
 
 
-def score(gold, predictions, *, typed=False, bio_policy="strict"):
-    """Match complete entity spans within each sentence ID."""
+def overlap_matches(expected, predicted):
+    """Count a maximum one-to-one matching of same-type overlapping spans."""
+    gold = sorted(expected)
+    assigned = {}
+
+    def assign(prediction, visited):
+        entity_type, start, end = prediction
+        for index, (gold_type, gold_start, gold_end) in enumerate(gold):
+            if index in visited or entity_type != gold_type:
+                continue
+            if start >= gold_end or gold_start >= end:
+                continue
+            visited.add(index)
+            if index not in assigned or assign(assigned[index], visited):
+                assigned[index] = prediction
+                return True
+        return False
+
+    return sum(assign(prediction, set()) for prediction in sorted(predicted))
+
+
+def score(gold, predictions, *, typed=False, bio_policy="strict", span_match="exact"):
+    """Match entities within each sentence, keeping the original token positions."""
     if not gold or not predictions:
         raise ValueError("Gold and predictions must both be nonempty")
     missing_ids = set(gold) - set(predictions)
@@ -137,6 +158,8 @@ def score(gold, predictions, *, typed=False, bio_policy="strict"):
         )
     if bio_policy not in ("strict", "repair"):
         raise ValueError("Unknown BIO policy")
+    if span_match not in ("exact", "overlap"):
+        raise ValueError("Unknown span matching policy")
 
     gold_field = "native_tags" if typed else "span_tags"
     prediction_field = "pred_native_tags" if typed else "pred_tags"
@@ -156,12 +179,14 @@ def score(gold, predictions, *, typed=False, bio_policy="strict"):
         repair_count += repairs
         token_count += len(sentence["tokens"])
 
-        for entity_type, _, _ in expected & predicted:
-            counts[entity_type]["tp"] += 1
-        for entity_type, _, _ in predicted - expected:
-            counts[entity_type]["fp"] += 1
-        for entity_type, _, _ in expected - predicted:
-            counts[entity_type]["fn"] += 1
+        for entity_type in {span[0] for span in expected | predicted}:
+            gold_type = {span for span in expected if span[0] == entity_type}
+            pred_type = {span for span in predicted if span[0] == entity_type}
+            tp = (len(gold_type & pred_type) if span_match == "exact"
+                  else overlap_matches(gold_type, pred_type))
+            counts[entity_type].update(
+                tp=tp, fp=len(pred_type) - tp, fn=len(gold_type) - tp
+            )
 
     per_type = {}
     totals = Counter()
@@ -185,6 +210,7 @@ def score(gold, predictions, *, typed=False, bio_policy="strict"):
         "sentences": len(gold),
         "tokens": token_count,
         "bio_policy": bio_policy,
+        "span_match": span_match,
         "repaired_prediction_transitions": repair_count,
         "micro": metrics(totals["tp"], totals["fp"], totals["fn"]),
         "macro": macro,
@@ -231,6 +257,8 @@ def load_score(path):
         raise ValueError(f"{path}: not a supported evaluator score report")
     if report.get("kind") != "ner_score" or report.get("schema_version") != VERSION:
         raise ValueError(f"{path}: not a supported evaluator score report")
+    if report.get("span_match", "exact") not in ("exact", "overlap"):
+        raise ValueError(f"{path}: unknown span matching policy")
 
     required_fields = ("gold_fingerprint", "task", "bio_policy", "sentences", "tokens", "run")
     for field in required_fields:
@@ -255,6 +283,9 @@ def require_comparable(reports):
     for field in fields:
         if any(report[field] != reports[0][field] for report in reports[1:]):
             raise ValueError(f"Reports are not comparable: different {field}")
+    if any(report.get("span_match", "exact") != reports[0].get("span_match", "exact")
+           for report in reports[1:]):
+        raise ValueError("Reports are not comparable: different span_match")
 
 
 def recovery(source, adapted, full):
@@ -268,6 +299,7 @@ def recovery(source, adapted, full):
     return {
         "kind": "gap_recovery", "schema_version": VERSION,
         "gold_fingerprint": source["gold_fingerprint"], "task": source["task"],
+        "span_match": source.get("span_match", "exact"),
         "source_f1": source_f1, "adapted_f1": adapted_f1,
         "full_target_f1": full_target_f1, "gap": gap,
         "recovery": recovered_fraction,
@@ -307,6 +339,7 @@ def summarize(reports):
     return {
         "kind": "seed_summary", "schema_version": VERSION,
         "gold_fingerprint": reports[0]["gold_fingerprint"], "groups": summaries,
+        "span_match": reports[0].get("span_match", "exact"),
         "note": "Mean and sample standard deviation across seeds, computed from each run's scores.",
     }
 
@@ -328,7 +361,7 @@ def build_parser():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
 
-    scoring = commands.add_parser("score", help="Score exact entity spans")
+    scoring = commands.add_parser("score", help="Score exact or overlapping entity spans")
     scoring.add_argument("--gold", required=True)
     scoring.add_argument("--pred", required=True)
     scoring.add_argument("--output", required=True)
@@ -336,6 +369,8 @@ def build_parser():
         "--typed", action="store_true", help="Use native_tags and pred_native_tags"
     )
     scoring.add_argument("--bio-policy", choices=("strict", "repair"), default="strict")
+    scoring.add_argument("--span-match", choices=("exact", "overlap"), default="exact",
+                         help="Overlap gives full credit to one-to-one overlapping spans")
     scoring.add_argument("--method", required=True)
     scoring.add_argument(
         "--budget", type=int, help="Labeled target training sentences; source-only=0"
@@ -367,6 +402,7 @@ def run_command(args):
         result = score(
             read_jsonl(args.gold), read_jsonl(args.pred),
             typed=args.typed, bio_policy=args.bio_policy,
+            span_match=args.span_match,
         )
         result["run"] = {
             "method": args.method, "budget": args.budget,
