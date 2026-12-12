@@ -1,0 +1,174 @@
+{
+  "counts": {
+    "bc5cdr/source_only": {
+      "gold": 9809,
+      "pred": 2236,
+      "tp": 1093,
+      "fn": 8567,
+      "fp": 996,
+      "boundary": 149,
+      "precision": 0.4888,
+      "recall": 0.1114,
+      "f1": 0.1815
+    },
+    "bc5cdr/fewshot10_42": {
+      "gold": 9809,
+      "pred": 11023,
+      "tp": 6718,
+      "fn": 2069,
+      "fp": 3102,
+      "boundary": 1022,
+      "precision": 0.6095,
+      "recall": 0.6849,
+      "f1": 0.645
+    },
+    "bc5cdr/fewshot10_43": {
+      "gold": 9809,
+      "pred": 8549,
+      "tp": 6018,
+      "fn": 3023,
+      "fp": 1763,
+      "boundary": 768,
+      "precision": 0.7039,
+      "recall": 0.6135,
+      "f1": 0.6556
+    },
+    "bc5cdr/fewshot10_44": {
+      "gold": 9809,
+      "pred": 11417,
+      "tp": 7105,
+      "boundary": 1011,
+      "fp": 3310,
+      "fn": 1693,
+      "precision": 0.6223,
+      "recall": 0.7243,
+      "f1": 0.6695
+    },
+    "fin/source_only": {
+      "gold": 315,
+      "pred": 330,
+      "tp": 62,
+      "boundary": 54,
+      "fp": 220,
+      "fn": 199,
+      "precision": 0.1879,
+      "recall": 0.1968,
+      "f1": 0.1922
+    },
+    "fin/fewshot10_42": {
+      "gold": 315,
+      "pred": 422,
+      "tp": 241,
+      "boundary": 37,
+      "fp": 142,
+      "fn": 37,
+      "precision": 0.5711,
+      "recall": 0.7651,
+      "f1": 0.654
+    },
+    "fin/fewshot10_43": {
+      "gold": 315,
+      "pred": 357,
+      "tp": 231,
+      "boundary": 36,
+      "fn": 48,
+      "fp": 88,
+      "precision": 0.6471,
+      "recall": 0.7333,
+      "f1": 0.6875
+    },
+    "fin/fewshot10_44": {
+      "gold": 315,
+      "pred": 258,
+      "tp": 171,
+      "boundary": 36,
+      "fn": 108,
+      "fp": 53,
+      "precision": 0.6628,
+      "recall": 0.5429,
+      "f1": 0.5969
+    }
+  },
+  "seen_unseen": {
+    "bc5cdr/source_only": {
+      "seen": {
+        "n": 76,
+        "recall": 0.5263
+      },
+      "unseen": {
+        "n": 9733,
+        "recall": 0.1082
+      }
+    },
+    "bc5cdr/fewshot10_42": {
+      "seen": {
+        "n": 218,
+        "recall": 0.8807
+      },
+      "unseen": {
+        "n": 9591,
+        "recall": 0.6804
+      }
+    },
+    "bc5cdr/fewshot10_43": {
+      "seen": {
+        "n": 190,
+        "recall": 0.9684
+      },
+      "unseen": {
+        "n": 9619,
+        "recall": 0.6065
+      }
+    },
+    "bc5cdr/fewshot10_44": {
+      "seen": {
+        "n": 48,
+        "recall": 0.9583
+      },
+      "unseen": {
+        "n": 9761,
+        "recall": 0.7232
+      }
+    },
+    "fin/source_only": {
+      "seen": {
+        "n": 29,
+        "recall": 0.5172
+      },
+      "unseen": {
+        "n": 286,
+        "recall": 0.1643
+      }
+    },
+    "fin/fewshot10_42": {
+      "seen": {
+        "n": 213,
+        "recall": 0.8404
+      },
+      "unseen": {
+        "n": 102,
+        "recall": 0.6078
+      }
+    },
+    "fin/fewshot10_43": {
+      "seen": {
+        "n": 197,
+        "recall": 0.9086
+      },
+      "unseen": {
+        "n": 118,
+        "recall": 0.4407
+      }
+    },
+    "fin/fewshot10_44": {
+      "seen": {
+        "n": 149,
+        "recall": 0.8121
+      },
+      "unseen": {
+        "n": 166,
+        "recall": 0.3012
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "domain": "bc5cdr",
+  "prompt": "zeroshot",
+  "format": "inline @@##",
+  "seed": 42,
+  "sentences": 1000,
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "mock": false,
+  "ok": 966,
+  "fallback": 34,
+  "invalid": 0,
+  "invalid_rate": 0.0,
+  "load_seconds": 9.303850095020607,
+  "generation_seconds": 156.39486256591044,
+  "gpu_hours": 0.04602742018359196,
+  "quick_exact_span": {
+    "precision": 0.6535776614310645,
+    "recall": 0.43571844095404305,
+    "f1": 0.5228621291448516
+  }
+}

@@ -1,0 +1,10 @@
+{"id": "fin_train_00713", "domain": "financial", "tokens": ["Lender"], "native_tags": ["B-PER"], "span_tags": ["B-ENTITY"]}
+{"id": "fin_train_00838", "domain": "financial", "tokens": ["8", "Governing", "Law", "and", "Resolution", "of", "Disputes"], "native_tags": ["O", "O", "O", "O", "O", "O", "O"], "span_tags": ["O", "O", "O", "O", "O", "O", "O"]}
+{"id": "fin_train_00320", "domain": "financial", "tokens": ["Utilities", "and", "Communications", "."], "native_tags": ["O", "O", "O", "O"], "span_tags": ["O", "O", "O", "O"]}
+{"id": "fin_train_00234", "domain": "financial", "tokens": ["PENINSULA", "PORTS", "AUTHORITY", "OF", "VIRGINIA"], "native_tags": ["B-ORG", "I-ORG", "I-ORG", "O", "B-LOC"], "span_tags": ["B-ENTITY", "I-ENTITY", "I-ENTITY", "O", "B-ENTITY"]}
+{"id": "fin_train_00405", "domain": "financial", "tokens": ["4", ".", "1", "Grant", "of", "Security", "Interest", "."], "native_tags": ["O", "O", "O", "O", "O", "O", "O", "O"], "span_tags": ["O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "fin_train_00678", "domain": "financial", "tokens": ["\"", "Milestone", "Event", "No", "."], "native_tags": ["O", "O", "O", "O", "O"], "span_tags": ["O", "O", "O", "O", "O"]}
+{"id": "fin_train_00638", "domain": "financial", "tokens": ["\"", "Collateral", "Account", "\"", "is", "any", "Deposit", "Account", ",", "Securities", "Account", ",", "or", "Commodity", "Account", "."], "native_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"], "span_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"id": "fin_train_00295", "domain": "financial", "tokens": ["c", ".", "Mobile", "cranes", ";"], "native_tags": ["O", "O", "O", "O", "O"], "span_tags": ["O", "O", "O", "O", "O"]}
+{"id": "fin_train_00062", "domain": "financial", "tokens": ["LOAN", "AGREEMENT"], "native_tags": ["O", "O"], "span_tags": ["O", "O"]}
+{"id": "fin_train_00864", "domain": "financial", "tokens": ["9", "BANK", "'", "S", "RIGHTS", "AND", "REMEDIES"], "native_tags": ["O", "B-ORG", "O", "O", "O", "O", "O"], "span_tags": ["O", "B-ENTITY", "O", "O", "O", "O", "O"]}

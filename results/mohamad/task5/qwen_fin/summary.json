@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "fin/qwen_zeroshot": {
+      "gold": 315,
+      "pred": 559,
+      "tp": 139,
+      "fp": 377,
+      "boundary": 50,
+      "fn": 126,
+      "precision": 0.2487,
+      "recall": 0.4413,
+      "f1": 0.3181
+    },
+    "fin/qwen_10_42": {
+      "gold": 315,
+      "pred": 632,
+      "tp": 217,
+      "boundary": 37,
+      "fp": 382,
+      "fn": 61,
+      "precision": 0.3434,
+      "recall": 0.6889,
+      "f1": 0.4583
+    }
+  },
+  "seen_unseen": {
+    "fin/qwen_zeroshot": {
+      "seen": {
+        "n": 29,
+        "recall": 0.3793
+      },
+      "unseen": {
+        "n": 286,
+        "recall": 0.4476
+      }
+    },
+    "fin/qwen_10_42": {
+      "seen": {
+        "n": 213,
+        "recall": 0.8028
+      },
+      "unseen": {
+        "n": 102,
+        "recall": 0.451
+      }
+    }
+  }
+}

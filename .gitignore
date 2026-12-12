@@ -38,3 +38,22 @@ results/shamsheer/task6/*
 !results/shamsheer/task6/scores.csv
 !results/shamsheer/task6/costs.csv
 !results/shamsheer/task6/provenance.json
+
+# Publish production experiment evidence; keep model files and trial runs local.
+results/**
+!results/**/
+!results/**/*.json
+!results/**/*.jsonl
+!results/**/*.csv
+!results/**/*.tsv
+!results/**/*.md
+!results/**/*.txt
+!results/**/*.png
+!results/**/*.svg
+!results/**/*.pdf
+results/**/model/
+results/**/checkpoint/
+results/**/checkpoints/
+results/**/checkpoint-*/
+results/**/*smoke*/
+results/**/*debug*/

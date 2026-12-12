@@ -1,0 +1,11 @@
+{
+  "invalid_json": 5,
+  "unaligned": 8,
+  "sentences": 305,
+  "quick_exact_span": {
+    "precision": 0.24471830985915494,
+    "recall": 0.44126984126984126,
+    "f1": 0.3148357870894677
+  },
+  "rule": "case-insensitive"
+}

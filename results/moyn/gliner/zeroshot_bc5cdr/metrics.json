@@ -1,0 +1,41 @@
+{
+  "mode": "zeroshot",
+  "seed": 42,
+  "model": "urchade/gliner_medium-v2.1",
+  "revision": "40ec419335d09393f298636f471328b722c6da9e",
+  "labels": [
+    "chemical",
+    "disease",
+    "person",
+    "organization",
+    "location"
+  ],
+  "threshold": 0.4,
+  "threshold_validation_f1": {
+    "0.2": 0.5975579367057064,
+    "0.3": 0.6094284961811958,
+    "0.4": 0.6152987158012284,
+    "0.5": 0.6152482269503546,
+    "0.6": 0.6134347275031686,
+    "0.7": 0.5887978142076503,
+    "0.8": 0.5382262996941897
+  },
+  "versions": {
+    "gliner": "0.2.30",
+    "transformers": "5.20.1",
+    "torch": "2.14.1+cu126"
+  },
+  "train_seconds": 0.0,
+  "test": {
+    "bc5cdr_test": {
+      "precision": 0.5556538665722881,
+      "recall": 0.640228361708635,
+      "f1": 0.5949504997394722,
+      "f1_at_default_threshold": 0.5955123710307523,
+      "sentences": 5865,
+      "inference_seconds": 107.16488337516785,
+      "latency_per_sentence": 0.01827193237428267
+    }
+  },
+  "gpu_hours": 0.029768023159768845
+}

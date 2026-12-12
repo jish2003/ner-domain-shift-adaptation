@@ -1,0 +1,22 @@
+{
+  "domain": "bc5cdr",
+  "prompt": "guideline",
+  "seed": 42,
+  "sentences": 1000,
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "mock": false,
+  "invalid_json": 0,
+  "unaligned": 22,
+  "invalid_rate_json": 0.0,
+  "invalid_rate_total": 0.022,
+  "load_seconds": 8.348088548984379,
+  "generation_seconds": 148.8161139038857,
+  "latency_per_sentence_s": 0.14881611390388572,
+  "gpu_hours": 0.04365672290357502,
+  "quick_exact_span": {
+    "precision": 0.5530642750373692,
+    "recall": 0.6457242582897034,
+    "f1": 0.5958132045088567
+  }
+}

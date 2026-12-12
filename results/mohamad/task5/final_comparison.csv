@@ -1,0 +1,13 @@
+domain,model,setting,test_sentences,f1,tp,fn,fp,boundary_errors,total_errors,vocab_pct,vocab_estimated_count,rule_pct,rule_estimated_count,boundary_pct,boundary_estimated_count,other_pct,other_estimated_count
+BC5CDR,RoBERTa,roberta_source_only,1000,18.02,189,1505,165,25,1695,88.8,1505,9.4,159,1.5,25,0.3,5
+BC5CDR,RoBERTa,roberta_10_42,1000,64.48,1171,366,525,182,1073,34.1,366,49.4,530,16.4,176,0.0,0
+BC5CDR,GLiNER,gliner_zeroshot,1000,59.52,1091,342,617,286,1245,27.5,342,57.2,712,15.3,190,0.0,0
+BC5CDR,GLiNER,gliner_10_42,1000,71.84,1334,221,498,164,883,25.0,221,52.4,463,17.4,154,5.1,45
+BC5CDR,Qwen,qwen_zeroshot,1000,61.89,1127,298,552,294,1144,26.0,297,54.5,623,19.5,223,0.0,0
+BC5CDR,Qwen,qwen_10_42,1000,68.15,1259,266,544,194,1004,26.5,266,58.3,585,15.2,153,0.0,0
+FIN,RoBERTa,source_only,305,19.22,62,199,220,54,473,0.0,0,89.2,422,6.6,31,4.2,20
+FIN,RoBERTa,fewshot10_42,305,65.4,241,37,142,37,216,2.5,5,67.0,145,14.5,31,15.9,34
+FIN,GLiNER,gliner_zeroshot,305,44.2,179,63,249,73,385,1.4,5,81.8,315,14.4,55,2.4,9
+FIN,GLiNER,gliner_10_42,305,54.11,214,92,254,9,355,10.2,36,80.6,286,2.0,7,7.2,26
+FIN,Qwen,qwen_zeroshot,305,31.81,139,126,377,50,553,0.7,4,91.3,505,6.0,33,2.0,11
+FIN,Qwen,qwen_10_42,305,45.83,217,61,382,37,480,1.5,7,86.1,413,4.2,20,8.2,39

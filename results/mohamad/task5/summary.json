@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "bc5cdr/gliner_zeroshot": {
+      "gold": 9809,
+      "pred": 11302,
+      "tp": 6280,
+      "boundary": 1727,
+      "fp": 3532,
+      "fn": 1802,
+      "precision": 0.5557,
+      "recall": 0.6402,
+      "f1": 0.595
+    },
+    "fin/gliner_zeroshot": {
+      "gold": 315,
+      "pred": 495,
+      "tp": 179,
+      "boundary": 73,
+      "fp": 249,
+      "fn": 63,
+      "precision": 0.3616,
+      "recall": 0.5683,
+      "f1": 0.442
+    },
+    "bc5cdr/gliner_10_42": {
+      "gold": 9809,
+      "pred": 11431,
+      "tp": 7732,
+      "boundary": 929,
+      "fp": 2765,
+      "fn": 1148,
+      "precision": 0.6764,
+      "recall": 0.7883,
+      "f1": 0.7281
+    },
+    "fin/gliner_10_42": {
+      "gold": 315,
+      "pred": 476,
+      "tp": 214,
+      "fn": 92,
+      "boundary": 9,
+      "fp": 254,
+      "precision": 0.4496,
+      "recall": 0.6794,
+      "f1": 0.5411
+    }
+  },
+  "seen_unseen": {
+    "bc5cdr/gliner_zeroshot": {
+      "seen": {
+        "n": 76,
+        "recall": 0.5789
+      },
+      "unseen": {
+        "n": 9733,
+        "recall": 0.6407
+      }
+    },
+    "fin/gliner_zeroshot": {
+      "seen": {
+        "n": 29,
+        "recall": 0.3103
+      },
+      "unseen": {
+        "n": 286,
+        "recall": 0.5944
+      }
+    },
+    "bc5cdr/gliner_10_42": {
+      "seen": {
+        "n": 218,
+        "recall": 0.8716
+      },
+      "unseen": {
+        "n": 9591,
+        "recall": 0.7864
+      }
+    },
+    "fin/gliner_10_42": {
+      "seen": {
+        "n": 213,
+        "recall": 0.939
+      },
+      "unseen": {
+        "n": 102,
+        "recall": 0.1373
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+nohup: ignoring input
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files: 100%|██████████| 15/15 [00:00<00:00, 1416.96it/s]
+/scratch1/usmanahm/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+revision: b968826d9c46dd6066d109eabc6255188de91218

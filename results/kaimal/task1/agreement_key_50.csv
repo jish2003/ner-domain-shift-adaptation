@@ -1,0 +1,51 @@
+file,id,error_type,gold_span,pred_text,label_auto
+bc5cdr_source_only,bc5cdr_test_05113,boundary,22-24,Staphylococcal,boundary
+fin_source_only,fin_test_00258,boundary,26-27,Union Bank of California,rule
+fin_fewshot10_42,fin_test_00258,boundary,26-27,Union Bank of California,rule
+bc5cdr_source_only,bc5cdr_test_00762,fn,11-12,,vocab
+bc5cdr_fewshot10_42,bc5cdr_test_00825,fn,14-15,,vocab
+bc5cdr_source_only,bc5cdr_test_05098,fp,,NSAIDs,rule
+fin_source_only,fin_test_00211,fp,,Securities Act of 1933,rule
+fin_fewshot10_42,fin_test_00256,boundary,13-15,UNION,boundary
+fin_source_only,fin_test_00102,fn,22-23,,rule
+fin_source_only,fin_test_00021,fp,,EUR,rule
+fin_fewshot10_42,fin_test_00171,fn,534-535,,rule
+bc5cdr_fewshot10_42,bc5cdr_test_00605,boundary,5-6,postoperative convulsive seizures,rule
+bc5cdr_fewshot10_42,bc5cdr_test_05570,fn,12-13,,vocab
+bc5cdr_source_only,bc5cdr_test_01387,fp,,OC,other
+fin_source_only,fin_test_00281,fp,,Amendment,rule
+bc5cdr_source_only,bc5cdr_test_01625,fn,16-17,,vocab
+bc5cdr_fewshot10_42,bc5cdr_test_00906,boundary,17-20,myocardial infarction,boundary
+fin_source_only,fin_test_00171,fn,534-535,,rule
+fin_fewshot10_42,fin_test_00155,fn,36-37,,rule
+fin_fewshot10_42,fin_test_00261,boundary,2-3,C . Bank,boundary
+fin_fewshot10_42,fin_test_00122,boundary,61-64,PIM Ashford Venture I,boundary
+bc5cdr_source_only,bc5cdr_test_04603,fn,26-27,,vocab
+fin_fewshot10_42,fin_test_00253,fp,,Delaware,rule
+fin_source_only,fin_test_00170,fn,30-31,,rule
+bc5cdr_fewshot10_42,bc5cdr_test_05026,fp,,LV,rule
+fin_fewshot10_42,fin_test_00034,boundary,136-138,Wall Street Journal,boundary
+bc5cdr_fewshot10_42,bc5cdr_test_03643,fn,7-9,,vocab
+fin_fewshot10_42,fin_test_00034,fn,21-22,,rule
+bc5cdr_source_only,bc5cdr_test_04552,fp,,Spain,rule
+bc5cdr_fewshot10_42,bc5cdr_test_05579,fp,,hepatocyte,rule
+bc5cdr_source_only,bc5cdr_test_01113,fn,18-19,,vocab
+bc5cdr_source_only,bc5cdr_test_05670,fn,27-28,,vocab
+bc5cdr_source_only,bc5cdr_test_03061,fn,36-37,,vocab
+fin_fewshot10_42,fin_test_00171,fn,541-542,,rule
+fin_source_only,fin_test_00030,boundary,39-42,Les Caryatides | Immeuble,boundary
+bc5cdr_source_only,bc5cdr_test_05761,fn,10-11,,vocab
+bc5cdr_fewshot10_42,bc5cdr_test_03748,boundary,3-4,Prenatal cocaine,boundary
+fin_fewshot10_42,fin_test_00187,fp,,Servicer,rule
+bc5cdr_fewshot10_42,bc5cdr_test_05864,fn,20-22,,vocab
+fin_source_only,fin_test_00276,fn,15-16,,rule
+fin_fewshot10_42,fin_test_00122,boundary,5-9,PIM Ashford Venture I LLC,boundary
+fin_source_only,fin_test_00119,boundary,31-33,Richard G . Chleboski,rule
+bc5cdr_fewshot10_42,bc5cdr_test_01801,fn,8-9,,vocab
+fin_source_only,fin_test_00037,fn,4-5,,rule
+fin_source_only,fin_test_00292,boundary,25-26,STATE OF CALIFORNIA,boundary
+bc5cdr_fewshot10_42,bc5cdr_test_00933,fn,16-17,,vocab
+bc5cdr_fewshot10_42,bc5cdr_test_03344,boundary,15-18,nephrogenic diabetes | insipidus,boundary
+bc5cdr_fewshot10_42,bc5cdr_test_01246,fn,0-1,,vocab
+fin_fewshot10_42,fin_test_00175,fp,,Servicer,rule
+bc5cdr_fewshot10_42,bc5cdr_test_03344,fn,23-24,,vocab

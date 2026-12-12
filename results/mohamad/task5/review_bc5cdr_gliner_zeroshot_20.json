@@ -1,0 +1,22 @@
+[
+  {"id":"bc5cdr_test_03725","error_type":"boundary","gold_text":"cocaine","pred_text":"chronic cocaine users","label":"boundary","note":"Predicted span includes extra words."},
+  {"id":"bc5cdr_test_03945","error_type":"fn","gold_text":"creatinine","pred_text":"","label":"vocab","note":"Missed biomedical term."},
+  {"id":"bc5cdr_test_02873","error_type":"fn","gold_text":"renal dysfunction","pred_text":"","label":"vocab","note":"Missed biomedical condition."},
+  {"id":"bc5cdr_test_03743","error_type":"boundary","gold_text":"sotalol","pred_text":"dl - sotalol","label":"boundary","note":"Predicted span includes modifier."},
+  {"id":"bc5cdr_test_04665","error_type":"fp","gold_text":"","pred_text":"TGR","label":"rule","note":"Likely out-of-scope animal strain; interpretation uncertain."},
+  {"id":"bc5cdr_test_00622","error_type":"fn","gold_text":"sleep-related impairments","pred_text":"","label":"vocab","note":"Missed biomedical condition."},
+  {"id":"bc5cdr_test_04030","error_type":"fn","gold_text":"MI","pred_text":"","label":"vocab","note":"Missed myocardial infarction abbreviation."},
+  {"id":"bc5cdr_test_00945","error_type":"fn","gold_text":"impaired the memory","pred_text":"","label":"vocab","note":"Unusual gold span; annotation may need checking."},
+  {"id":"bc5cdr_test_02478","error_type":"fn","gold_text":"barium","pred_text":"","label":"vocab","note":"Missed chemical."},
+  {"id":"bc5cdr_test_03494","error_type":"boundary","gold_text":"benzene","pred_text":"benzene - derived catechol","label":"rule","note":"Prediction merges two separately annotated chemical spans."},
+  {"id":"bc5cdr_test_01851","error_type":"boundary","gold_text":"DOX","pred_text":"free DOX","label":"boundary","note":"Predicted span includes modifier."},
+  {"id":"bc5cdr_test_02168","error_type":"fn","gold_text":"alkylxanthines","pred_text":"","label":"vocab","note":"Missed chemical class."},
+  {"id":"bc5cdr_test_03832","error_type":"boundary","gold_text":"dysmenorrhea","pred_text":"Primary dysmenorrhea","label":"boundary","note":"Predicted span includes modifier."},
+  {"id":"bc5cdr_test_00111","error_type":"fp","gold_text":"","pred_text":"hippocampus","label":"rule","note":"Anatomical term outside BC5CDR entity scope."},
+  {"id":"bc5cdr_test_00261","error_type":"fn","gold_text":"Depression","pred_text":"","label":"vocab","note":"Missed disease mention."},
+  {"id":"bc5cdr_test_05453","error_type":"fn","gold_text":"paranoia","pred_text":"","label":"vocab","note":"Missed disease-related term."},
+  {"id":"bc5cdr_test_01013","error_type":"fn","gold_text":"renal damage","pred_text":"","label":"vocab","note":"Missed biomedical condition."},
+  {"id":"bc5cdr_test_00004","error_type":"fp","gold_text":"","pred_text":"hospitalized patients","label":"other","note":"Generic descriptive phrase; likely spurious prediction."},
+  {"id":"bc5cdr_test_01839","error_type":"boundary","gold_text":"damage of SNR","pred_text":"SNR","label":"boundary","note":"Predicted only part of gold span."},
+  {"id":"bc5cdr_test_02381","error_type":"boundary","gold_text":"pilocarpine","pred_text":"pilocarpine - induced convulsions","label":"rule","note":"Prediction merges separately annotated spans."}
+]

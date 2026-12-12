@@ -1,0 +1,94 @@
+{
+  "domain": "fin",
+  "k": 25,
+  "seed": 43,
+  "source_n": 2000,
+  "epochs": 10,
+  "lr": 0.0002,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "sentences": 305,
+  "status_counts": {
+    "ok": 298,
+    "invalid_json": 4,
+    "unaligned": 3
+  },
+  "train_seconds": 780.8494390230626,
+  "generation_seconds": 54.33699817000888,
+  "gpu_hours": 0.23456705278917475,
+  "train_log": [
+    {
+      "stage": "source",
+      "epoch": 1,
+      "loss": 0.09691697962947671
+    },
+    {
+      "stage": "target",
+      "epoch": 1,
+      "loss": 0.3407426990312524
+    },
+    {
+      "stage": "target",
+      "epoch": 2,
+      "loss": 0.15355273863766342
+    },
+    {
+      "stage": "target",
+      "epoch": 3,
+      "loss": 0.08018739646067843
+    },
+    {
+      "stage": "target",
+      "epoch": 4,
+      "loss": 0.018857538421289063
+    },
+    {
+      "stage": "target",
+      "epoch": 5,
+      "loss": 0.011222524663025979
+    },
+    {
+      "stage": "target",
+      "epoch": 6,
+      "loss": 0.0035942917737702374
+    },
+    {
+      "stage": "target",
+      "epoch": 7,
+      "loss": 0.002033595041211811
+    },
+    {
+      "stage": "target",
+      "epoch": 8,
+      "loss": 0.0015653008731169394
+    },
+    {
+      "stage": "target",
+      "epoch": 9,
+      "loss": 0.0013993313734681578
+    },
+    {
+      "stage": "target",
+      "epoch": 10,
+      "loss": 0.0013876600316507393
+    }
+  ],
+  "quick_exact_span": {
+    "precision": 0.5012594458438288,
+    "recall": 0.6317460317460317,
+    "f1": 0.5589887640449439
+  }
+}

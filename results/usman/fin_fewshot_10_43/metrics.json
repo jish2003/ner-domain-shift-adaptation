@@ -1,0 +1,19 @@
+{
+  "validation": {
+    "eval_loss": 0.04304840788245201,
+    "eval_precision": 0.8944444444444445,
+    "eval_recall": 0.9096045197740112,
+    "eval_f1": 0.9019607843137256,
+    "eval_runtime": 0.1401,
+    "eval_samples_per_second": 1070.839,
+    "eval_steps_per_second": 21.417,
+    "epoch": 200.0
+  },
+  "test": {
+    "fin_test": {
+      "precision": 0.6470588235294118,
+      "recall": 0.7333333333333333,
+      "f1": 0.6875
+    }
+  }
+}

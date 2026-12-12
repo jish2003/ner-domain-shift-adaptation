@@ -1,0 +1,22 @@
+{
+  "model": "roberta-base",
+  "model_type": "roberta",
+  "fp16": true,
+  "validation": {
+    "eval_loss": 0.016766421496868134,
+    "eval_precision": 0.9548022598870056,
+    "eval_recall": 0.9548022598870056,
+    "eval_f1": 0.9548022598870056,
+    "eval_runtime": 0.1612,
+    "eval_samples_per_second": 930.385,
+    "eval_steps_per_second": 18.608,
+    "epoch": 3.0
+  },
+  "test": {
+    "fin_test": {
+      "precision": 0.7882736156351792,
+      "recall": 0.7682539682539683,
+      "f1": 0.7781350482315113
+    }
+  }
+}

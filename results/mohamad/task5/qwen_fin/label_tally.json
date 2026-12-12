@@ -1,0 +1,30 @@
+{
+  "fin/qwen_10_42": {
+    "sample": {
+      "rule": 67,
+      "other": 11,
+      "vocab": 4,
+      "boundary": 18
+    },
+    "weighted_pct": {
+      "vocab": 1.5,
+      "rule": 86.1,
+      "boundary": 4.2,
+      "other": 8.2
+    }
+  },
+  "fin/qwen_zeroshot": {
+    "sample": {
+      "rule": 74,
+      "other": 3,
+      "vocab": 1,
+      "boundary": 22
+    },
+    "weighted_pct": {
+      "vocab": 0.7,
+      "rule": 91.3,
+      "boundary": 6.0,
+      "other": 2.0
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "domain": "fin",
+  "k": 25,
+  "seed": 43,
+  "epochs": 10,
+  "lr": 0.0002,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "sentences": 305,
+  "status_counts": {
+    "unaligned": 4,
+    "ok": 300,
+    "invalid_json": 1
+  },
+  "train_seconds": 87.76868624100462,
+  "generation_seconds": 45.52406730502844,
+  "gpu_hours": 0.039487157129462706,
+  "train_log": [
+    {
+      "epoch": 1,
+      "loss": 0.8992652774146834
+    },
+    {
+      "epoch": 2,
+      "loss": 0.24321241999510676
+    },
+    {
+      "epoch": 3,
+      "loss": 0.08190300525864586
+    },
+    {
+      "epoch": 4,
+      "loss": 0.010031191675574149
+    },
+    {
+      "epoch": 5,
+      "loss": 0.008393486806117921
+    },
+    {
+      "epoch": 6,
+      "loss": 0.0017682755211689027
+    },
+    {
+      "epoch": 7,
+      "loss": 0.001208938449860284
+    },
+    {
+      "epoch": 8,
+      "loss": 0.0009393850105401213
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0007600291249194413
+    },
+    {
+      "epoch": 10,
+      "loss": 0.0007419095387079721
+    }
+  ],
+  "quick_exact_span": {
+    "precision": 0.5774278215223098,
+    "recall": 0.6984126984126984,
+    "f1": 0.6321839080459771
+  }
+}

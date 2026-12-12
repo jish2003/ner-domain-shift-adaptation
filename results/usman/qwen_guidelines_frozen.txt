@@ -1,0 +1,3 @@
+Tue Nov 24 15:44:41 PST 2026
+1ffbf503cd493771337ec80041bf0312bf76bc7e121680fa13afa9a676cecfd1  docs/qwen_guideline_bc5cdr_usman.txt
+ef47fe78bfd5d815493b4a068bd2db2b64c7e91033d534d9ffa937698c614fc7  docs/qwen_guideline_fin_usman.txt

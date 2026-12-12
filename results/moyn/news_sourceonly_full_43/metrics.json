@@ -1,0 +1,32 @@
+{
+  "model": "roberta-base",
+  "model_type": "roberta",
+  "fp16": true,
+  "validation": {
+    "eval_loss": 0.018357237800955772,
+    "eval_precision": 0.9746158984635939,
+    "eval_recall": 0.9821608885897004,
+    "eval_f1": 0.97837384744342,
+    "eval_runtime": 1.4879,
+    "eval_samples_per_second": 2184.298,
+    "eval_steps_per_second": 34.277,
+    "epoch": 3.0
+  },
+  "test": {
+    "conll2003_test": {
+      "precision": 0.9514613778705637,
+      "recall": 0.9683073654390935,
+      "f1": 0.9598104598104598
+    },
+    "bc5cdr_test": {
+      "precision": 0.5059326056003797,
+      "recall": 0.10867570598430014,
+      "f1": 0.17891910036925146
+    },
+    "fin_test": {
+      "precision": 0.18596491228070175,
+      "recall": 0.16825396825396827,
+      "f1": 0.1766666666666667
+    }
+  }
+}

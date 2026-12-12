@@ -1,0 +1,22 @@
+{
+  "model": "results/moyn/news_sourceonly_full_42/model",
+  "model_type": "roberta",
+  "fp16": true,
+  "validation": {
+    "eval_loss": 0.5216423273086548,
+    "eval_precision": 0.6489024905023216,
+    "eval_recall": 0.6412556053811659,
+    "eval_f1": 0.6450563860477314,
+    "eval_runtime": 15.3302,
+    "eval_samples_per_second": 347.68,
+    "eval_steps_per_second": 5.479,
+    "epoch": 200.0
+  },
+  "test": {
+    "bc5cdr_test": {
+      "precision": 0.6296630565583634,
+      "recall": 0.64012641451728,
+      "f1": 0.6348516252970022
+    }
+  }
+}

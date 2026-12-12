@@ -1,0 +1,32 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "model_type": "deberta-v2",
+  "fp16": false,
+  "validation": {
+    "eval_loss": 0.014746247790753841,
+    "eval_precision": 0.9774398395721925,
+    "eval_recall": 0.9843487041400202,
+    "eval_f1": 0.980882106322321,
+    "eval_runtime": 4.5247,
+    "eval_samples_per_second": 718.284,
+    "eval_steps_per_second": 11.272,
+    "epoch": 3.0
+  },
+  "test": {
+    "conll2003_test": {
+      "precision": 0.9602521449833654,
+      "recall": 0.9709631728045326,
+      "f1": 0.9655779558059688
+    },
+    "bc5cdr_test": {
+      "precision": 0.4524479459763647,
+      "recall": 0.08196554184932205,
+      "f1": 0.13878819264629724
+    },
+    "fin_test": {
+      "precision": 0.2122905027932961,
+      "recall": 0.24126984126984127,
+      "f1": 0.22585438335809804
+    }
+  }
+}

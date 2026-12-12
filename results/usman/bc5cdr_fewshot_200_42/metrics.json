@@ -1,0 +1,19 @@
+{
+  "validation": {
+    "eval_loss": 0.22116973996162415,
+    "eval_precision": 0.7855905431570366,
+    "eval_recall": 0.8039420168943581,
+    "eval_f1": 0.7946603442944026,
+    "eval_runtime": 3.093,
+    "eval_samples_per_second": 1723.246,
+    "eval_steps_per_second": 27.158,
+    "epoch": 15.384615384615385
+  },
+  "test": {
+    "bc5cdr_test": {
+      "precision": 0.773513994659282,
+      "recall": 0.7973289835865022,
+      "f1": 0.7852409638554216
+    }
+  }
+}

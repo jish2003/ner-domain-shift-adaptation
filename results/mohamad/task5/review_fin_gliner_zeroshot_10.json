@@ -1,0 +1,12 @@
+[
+  {"id":"fin_test_00249","error_type":"boundary","gold_text":"Lender","pred_text":"The Lender","label":"boundary","note":"Prediction includes extra article."},
+  {"id":"fin_test_00119","error_type":"fn","gold_text":"SILICIUM DE PROVENCE S","pred_text":"","label":"vocab","note":"Missed unfamiliar organization name."},
+  {"id":"fin_test_00200","error_type":"fn","gold_text":"Borrower","pred_text":"","label":"rule","note":"FIN annotates generic contractual role."},
+  {"id":"fin_test_00018","error_type":"boundary","gold_text":"EVERGREEN SOLAR , INC","pred_text":"EVERGREEN SOLAR , INC .,","label":"boundary","note":"Prediction includes additional punctuation."},
+  {"id":"fin_test_00200","error_type":"fp","gold_text":"","pred_text":"Servicer","label":"rule","note":"Contractual role outside FIN annotation scope."},
+  {"id":"fin_test_00103","error_type":"fn","gold_text":"French","pred_text":"","label":"other","note":"Known CoNLL entity missed; not unfamiliar vocabulary."},
+  {"id":"fin_test_00018","error_type":"fn","gold_text":"Lender","pred_text":"","label":"rule","note":"FIN annotates generic contractual role."},
+  {"id":"fin_test_00030","error_type":"fn","gold_text":"Bank","pred_text":"","label":"rule","note":"FIN annotates generic bank role."},
+  {"id":"fin_test_00049","error_type":"fn","gold_text":"Borrower","pred_text":"","label":"rule","note":"FIN annotates generic contractual role."},
+  {"id":"fin_test_00125","error_type":"boundary","gold_text":"PRISA III","pred_text":"PRISA III Investments , LLC","label":"rule","note":"Prediction merges separately annotated organization spans."}
+]

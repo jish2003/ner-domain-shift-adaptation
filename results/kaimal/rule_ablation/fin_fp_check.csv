@@ -1,0 +1,31 @@
+n,span,predicted_by,sentence,label_kaimal,note
+1,Section 4 . 14,Qwen-10,"[[Section 4 . 14]] of the Loan Agreement is hereby added to read in full as follows : """,mistake,
+2,Loan Agreement,Qwen-10,"15 . 1 Each Party undertakes that it shall not at any time during this [[Loan Agreement]] , and for a period of 5 ( five ) years after termination of this",mistake,"common noun, not a named entity (first labeled missed; strict NE definition)"
+3,joint stock company,GLiNER-0,", limited liability company or partnership , joint venture , insurance company , association , [[joint stock company]] , bank , trust , estate , unincorporated organization , any federal , state ,",mistake,"common noun, not a named entity (first labeled missed; strict NE definition)"
+4,Confidential Information,Qwen-10,""" [[Confidential Information]] "" shall exclude any information that : i . is or becomes ( through no",mistake,
+5,PRISA,RoBERTa-10,"GP , LLC , a Delaware limited liability company , its general partner By : [[PRISA]] III Fund PIM , LLC , a Delaware limited liability company , its sole member",unsure,
+6,Page,Qwen-10,SMITH LLP Page 1 of 12 7 - December 2007 TABLE OF CONTENTS Clause Headings [[Page]] 1 .,mistake,
+7,servicer,GLiNER-10,The Holders shall have the right to appoint a special [[servicer]] upon two ( 2 ) Business Days written notice to Servicer with respect to any,other_role,
+8,Holders,GLiNER-0+GLiNER-10+Qwen-10+RoBERTa-10,"with respect to such Investment to such special servicer or as otherwise directed by the [[Holders]] , and ( 2 ) Servicer shall not be entitled to a Workout Fee or",other_role,
+9,Investment,Qwen-10,"Loan "", for each [[Investment]] , shall mean the loan made or acquired by Lender and evidenced and secured by",mistake,"common noun, not a named entity (first labeled missed; strict NE definition)"
+10,PRISA III Fund LP,GLiNER-0+Qwen-10,"GP , LLC , a Delaware limited liability company , its general partner By : [[PRISA III Fund LP]] , a Delaware limited partnership , its manager By : PRISA III Fund GP ,",missed,
+11,Each Holder,GLiNER-0,"[[Each Holder]] acknowledges that , subject to the terms of this Agreement , ( i ) each",other_role,role is Holder (span includes Each)
+12,Party,Qwen-10,"referred to as the "" Lender "", Hereinafter referred to severally each as a "" [[Party]] "" and jointly as the "" Parties "".",other_role,
+13,successor servicer,Qwen-10,", if applicable , those held in its capacity as a Holder ), and such [[successor servicer]] shall deliver to each of the Holders a writing in recordable form whereby it assumes",other_role,role is servicer (span includes successor)
+14,Title 11,Qwen-10,"Insolvency Proceeding "" shall mean any proceeding under [[Title 11]] of the United States Code ( 11 U . S . C .",unsure,
+15,PIM,GLiNER-0+GLiNER-10+Qwen-10+RoBERTa-10,"and PIM agreed to establish an exclusive investment program ( the "" Program "") whereby [[PIM]] will identify one ( 1 ) or more investors to invest in Master Ventures (",missed,
+16,unincorporated organization,GLiNER-0,"insurance company , association , joint stock company , bank , trust , estate , [[unincorporated organization]] , any federal , state , county or municipal government ( or any agency or",mistake,
+17,corporation,GLiNER-0,"Person "" shall mean any individual , sole proprietorship , [[corporation]] , general partnership , limited partnership , limited liability company or partnership , joint venture",mistake,
+18,Parties,GLiNER-0+GLiNER-10+Qwen-10,"or in connection with this Loan Agreement , directors or other senior representatives of the [[Parties]] with authority to settle the dispute will , within ten ( 10 ) days of",other_role,
+19,Servicer,GLiNER-0+GLiNER-10+RoBERTa-10,of or relating to all or substantially all of its property ; ( iii ) [[Servicer]] shall admit in writing its inability to pay its debts generally as they become due,other_role,
+20,Party,GLiNER-10,"CONFIDENTIALITY 15 . 1 Each [[Party]] undertakes that it shall not at any time during this Loan Agreement , and for",other_role,
+21,Servicer,GLiNER-0+GLiNER-10+RoBERTa-10,"or agreements entered into in connection therewith ), or which in the reasonable judgment of [[Servicer]] is necessary or required to preserve and protect the liens and security interests created by",other_role,
+22,Loan Agreement,Qwen-10,"The Borrower and Bank are parties to that certain [[Loan Agreement]] , dated as of May 8 , 2007 , ( the "" Loan Agreement ""),",mistake,"common noun, not a named entity (first labeled missed; strict NE definition)"
+23,Loan,Qwen-10,"of , any Borrower Transfer , incurring additional indebtedness or a Principal Prepayment of the [[Loan]] .",mistake,"common noun, not a named entity (first labeled missed; strict NE definition)"
+24,Parties,GLiNER-10,IN WITNESS whereof the [[Parties]] have executed this Loan Agreement on the date first mentioned above .,other_role,
+25,Servicer,GLiNER-0+GLiNER-10+RoBERTa-10,"marshalling of assets and liabilities , voluntary liquidation or similar proceedings of or relating to [[Servicer]] or of or relating to all or substantially all of its property ; ( iii",other_role,
+26,Holder,GLiNER-10+Qwen-10,"Holder to any other Holder , or a loan from any Holder to any other [[Holder]] .",other_role,
+27,Company,GLiNER-10+Qwen-10,"contrary contained herein , shall act at all times at the direction of 3 the [[Company]] .",mistake,
+28,Delaware,GLiNER-0+Qwen-10+RoBERTa-10,"Borrower "", and ( 2 ) EVERGREEN SOLAR , INC ., a company incorporated in [[Delaware]] , U . S . A ., with registered number 2426798 , whose registered office",missed,
+29,employees,GLiNER-0,"Page 9 of 12 7 - December 2007 15 . 3 . 1 to its [[employees]] , officers , representatives or advisers who need to know such information for the purposes",mistake,
+30,Company,GLiNER-0+GLiNER-10+Qwen-10,"Holder "" shall mean the [[Company]] and each of the Subsidiaries that are or become signatories hereto . """,mistake,

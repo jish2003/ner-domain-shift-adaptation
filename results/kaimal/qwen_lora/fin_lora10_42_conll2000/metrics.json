@@ -1,0 +1,144 @@
+{
+  "domain": "fin",
+  "k": 10,
+  "seed": 42,
+  "source_n": 2000,
+  "epochs": 20,
+  "lr": 0.0002,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "sentences": 305,
+  "status_counts": {
+    "ok": 299,
+    "unaligned": 5,
+    "invalid_json": 1
+  },
+  "train_seconds": 768.8794529379811,
+  "generation_seconds": 49.37643730617128,
+  "gpu_hours": 0.23088145684470268,
+  "train_log": [
+    {
+      "stage": "source",
+      "epoch": 1,
+      "loss": 0.07582925393136264
+    },
+    {
+      "stage": "target",
+      "epoch": 1,
+      "loss": 0.4136269230522885
+    },
+    {
+      "stage": "target",
+      "epoch": 2,
+      "loss": 0.06412586929727696
+    },
+    {
+      "stage": "target",
+      "epoch": 3,
+      "loss": 0.019238450384000315
+    },
+    {
+      "stage": "target",
+      "epoch": 4,
+      "loss": 0.003512938428320922
+    },
+    {
+      "stage": "target",
+      "epoch": 5,
+      "loss": 0.0009712813116493635
+    },
+    {
+      "stage": "target",
+      "epoch": 6,
+      "loss": 0.0005196433841774706
+    },
+    {
+      "stage": "target",
+      "epoch": 7,
+      "loss": 0.00027112607967865187
+    },
+    {
+      "stage": "target",
+      "epoch": 8,
+      "loss": 0.00015630643865733874
+    },
+    {
+      "stage": "target",
+      "epoch": 9,
+      "loss": 9.56645364567521e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 10,
+      "loss": 6.0416378983063626e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 11,
+      "loss": 4.464043249754468e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 12,
+      "loss": 3.5114339334541e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 13,
+      "loss": 3.1710780149296625e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 14,
+      "loss": 2.8836772617069074e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 15,
+      "loss": 2.543290120229358e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 16,
+      "loss": 2.4532063434890006e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 17,
+      "loss": 2.356692502871738e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 18,
+      "loss": 2.350947079321486e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 19,
+      "loss": 2.4414870858890934e-05
+    },
+    {
+      "stage": "target",
+      "epoch": 20,
+      "loss": 2.4306742307089736e-05
+    }
+  ],
+  "quick_exact_span": {
+    "precision": 0.3183673469387755,
+    "recall": 0.49523809523809526,
+    "f1": 0.38757763975155274
+  }
+}

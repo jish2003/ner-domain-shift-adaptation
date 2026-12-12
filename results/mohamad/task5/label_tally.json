@@ -1,0 +1,57 @@
+{
+  "bc5cdr/gliner_10_42": {
+    "sample": {
+      "vocab": 34,
+      "rule": 37,
+      "boundary": 29
+    },
+    "weighted_pct": {
+      "vocab": 23.7,
+      "rule": 59.4,
+      "boundary": 16.9,
+      "other": 0.0
+    }
+  },
+  "bc5cdr/gliner_zeroshot": {
+    "sample": {
+      "vocab": 34,
+      "rule": 41,
+      "other": 1,
+      "boundary": 24
+    },
+    "weighted_pct": {
+      "vocab": 25.5,
+      "rule": 55.2,
+      "boundary": 17.8,
+      "other": 1.5
+    }
+  },
+  "fin/gliner_10_42": {
+    "sample": {
+      "vocab": 17,
+      "other": 12,
+      "rule": 64,
+      "boundary": 7
+    },
+    "weighted_pct": {
+      "vocab": 10.2,
+      "rule": 80.6,
+      "boundary": 2.0,
+      "other": 7.2
+    }
+  },
+  "fin/gliner_zeroshot": {
+    "sample": {
+      "rule": 67,
+      "other": 5,
+      "vocab": 3,
+      "boundary": 25
+    },
+    "weighted_pct": {
+      "vocab": 1.4,
+      "rule": 81.8,
+      "boundary": 14.4,
+      "other": 2.4
+    }
+  }
+}

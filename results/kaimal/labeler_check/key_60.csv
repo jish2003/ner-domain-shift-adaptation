@@ -1,0 +1,61 @@
+n,file,id,gold_span,label_auto,evidence
+1,fin_qwen_10_42,fin_test_00230,,rule,target_tagged=0 target_untagged=343 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+2,bc5cdr_gliner_10_42,bc5cdr_test_05335,12-13,boundary,gold='glioma' pred='human glioma'
+3,fin_gliner_10_42,fin_test_00170,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=1.00 (plausible entity outside the dataset's scope)
+4,fin_gliner_10_42,fin_test_00099,12-13,other,"conll_oov=0.00 conll_tagged=52 (known news entity, still missed)"
+5,fin_qwen_10_42,fin_test_00001,,rule,target_tagged=0 target_untagged=37 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+6,bc5cdr_gliner_10_42,bc5cdr_test_03221,11-12,vocab,conll_oov=1.00 conll_tagged=0 (biomedical term)
+7,fin_qwen_zeroshot,fin_test_00134,6-8,boundary,gold='United States' pred='United States Bankruptcy Code'
+8,fin_gliner_10_42,fin_test_00173,,rule,target_tagged=0 target_untagged=2 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+9,bc5cdr_gliner_10_42,bc5cdr_test_02472,6-7,boundary,gold='barium' pred='barium effect'
+10,bc5cdr_gliner_10_42,bc5cdr_test_00734,,rule,target_tagged=0 target_untagged=6 conll_tagged=0 conll_oov=1.00 (plausible entity outside the dataset's scope)
+11,fin_qwen_10_42,fin_test_00030,29-30,other,"conll_oov=0.00 conll_tagged=71 (known news entity, still missed)"
+12,fin_qwen_zeroshot,fin_test_00303,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+13,fin_gliner_10_42,fin_test_00125,77-78,vocab,conll_oov=1.00 conll_tagged=0 (unfamiliar name)
+14,fin_gliner_10_42,fin_test_00109,,rule,target_tagged=0 target_untagged=1 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+15,bc5cdr_gliner_10_42,bc5cdr_test_01604,12-13,vocab,conll_oov=1.00 conll_tagged=0 (biomedical term)
+16,fin_gliner_10_42,fin_test_00292,42-43,boundary,gold='CALIFORNIA' pred='STATE OF CALIFORNIA'
+17,fin_qwen_zeroshot,fin_test_00256,13-15,rule,gold='UNION BANK' pred='UNION BANK OF CALIFORNIA LOGO' (model merged gold spans the dataset splits)
+18,fin_qwen_10_42,fin_test_00171,86-87,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+19,fin_qwen_10_42,fin_test_00270,,rule,target_tagged=0 target_untagged=69 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+20,fin_gliner_10_42,fin_test_00253,1-4,vocab,conll_oov=0.33 conll_tagged=0 (unfamiliar name)
+21,fin_qwen_10_42,fin_test_00171,282-283,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+22,bc5cdr_gliner_10_42,bc5cdr_test_05274,15-16,boundary,gold='atrophy' pred='tubular atrophy'
+23,bc5cdr_gliner_10_42,bc5cdr_test_02742,23-24,vocab,conll_oov=1.00 conll_tagged=0 (biomedical term)
+24,fin_qwen_zeroshot,fin_test_00304,32-34,boundary,gold='Douglas S' pred='Douglas S . Lambell'
+25,bc5cdr_gliner_10_42,bc5cdr_test_02589,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=1.00 (plausible entity outside the dataset's scope)
+26,fin_qwen_zeroshot,fin_test_00150,2-3,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+27,fin_qwen_zeroshot,fin_test_00197,,rule,target_tagged=0 target_untagged=2 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+28,fin_qwen_10_42,fin_test_00061,7-8,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+29,bc5cdr_gliner_10_42,bc5cdr_test_03406,44-45,boundary,gold='K' pred='K +('
+30,fin_gliner_10_42,fin_test_00256,13-15,rule,gold='UNION BANK' pred='UNION BANK OF CALIFORNIA' (model merged gold spans the dataset splits)
+31,bc5cdr_gliner_10_42,bc5cdr_test_00009,,rule,target_tagged=0 target_untagged=7 conll_tagged=0 conll_oov=1.00 (plausible entity outside the dataset's scope)
+32,fin_qwen_zeroshot,fin_test_00103,6-7,boundary,gold='Borrower' pred='The Borrower'
+33,fin_qwen_zeroshot,fin_test_00214,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+34,bc5cdr_gliner_10_42,bc5cdr_test_02968,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=1.00 (plausible entity outside the dataset's scope)
+35,fin_gliner_10_42,fin_test_00119,28-29,vocab,conll_oov=1.00 conll_tagged=0 (unfamiliar name)
+36,fin_qwen_zeroshot,fin_test_00148,23-24,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+37,fin_qwen_zeroshot,fin_test_00259,,rule,target_tagged=0 target_untagged=69 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+38,fin_gliner_10_42,fin_test_00030,29-30,boundary,"gold='Belgium' pred='ING Belgium S . A .,'"
+39,fin_qwen_zeroshot,fin_test_00122,5-9,boundary,gold='Ashford Venture I LLC' pred='PIM Ashford Venture I LLC'
+40,bc5cdr_gliner_10_42,bc5cdr_test_03770,4-5,boundary,gold='oxygen' pred='reactive oxygen species'
+41,fin_qwen_10_42,fin_test_00122,31-32,rule,"gold='LLC' pred='PIM ASHFORD VENTURE I , LLC' (model merged gold spans the dataset splits)"
+42,fin_gliner_10_42,fin_test_00001,3-5,boundary,gold='HERBERT SMITH' pred='HERBERT SMITH LLP'
+43,fin_qwen_10_42,fin_test_00304,9-11,boundary,gold='Douglas S' pred='Douglas S . Lambell'
+44,fin_qwen_zeroshot,fin_test_00031,10-11,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+45,fin_gliner_10_42,fin_test_00256,16-17,rule,gold='CALIFORNIA' pred='UNION BANK OF CALIFORNIA' (model merged gold spans the dataset splits)
+46,fin_gliner_10_42,fin_test_00125,,rule,target_tagged=0 target_untagged=184 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+47,fin_gliner_10_42,fin_test_00201,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=1.00 (plausible entity outside the dataset's scope)
+48,fin_qwen_zeroshot,fin_test_00148,201-202,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+49,fin_gliner_10_42,fin_test_00103,80-81,other,"conll_oov=0.00 conll_tagged=72 (known news entity, still missed)"
+50,fin_qwen_zeroshot,fin_test_00102,279-280,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+51,fin_qwen_10_42,fin_test_00205,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=0.50 (plausible entity outside the dataset's scope)
+52,fin_qwen_10_42,fin_test_00145,12-14,boundary,gold='United States' pred='United States Code'
+53,fin_qwen_10_42,fin_test_00258,23-25,boundary,gold='Union Bank' pred='Bank'
+54,bc5cdr_gliner_10_42,bc5cdr_test_00565,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=0.50 (plausible entity outside the dataset's scope)
+55,bc5cdr_gliner_10_42,bc5cdr_test_05056,33-34,vocab,conll_oov=0.00 conll_tagged=0 (biomedical term)
+56,fin_qwen_10_42,fin_test_00018,122-124,boundary,gold='Massachusetts 01752' pred='Massachusetts'
+57,bc5cdr_gliner_10_42,bc5cdr_test_04964,5-6,vocab,conll_oov=1.00 conll_tagged=0 (biomedical term)
+58,fin_qwen_10_42,fin_test_00049,41-42,rule,conll_oov=0.00 conll_tagged=0 (ordinary English word the dataset tags)
+59,fin_qwen_zeroshot,fin_test_00029,,rule,target_tagged=0 target_untagged=15 conll_tagged=0 conll_oov=0.00 (plausible entity outside the dataset's scope)
+60,fin_qwen_10_42,fin_test_00188,,rule,target_tagged=0 target_untagged=0 conll_tagged=0 conll_oov=1.00 (plausible entity outside the dataset's scope)

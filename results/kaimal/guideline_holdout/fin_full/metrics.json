@@ -1,0 +1,17 @@
+{
+  "variant": "full",
+  "guideline": "The text comes from loan and other commercial contracts. Annotate people, organizations and locations. The parties to the contract are annotated by their defined role words even though these are ordinary words, such as Borrower, Lender and Bank. Annotate full company names including suffixes such as Inc. or LLC, personal names including signatories, and every part of a postal address: street names, districts, cities, states, countries and postal codes. Do not annotate other defined terms such as Agent or Company, section headings, dates or amounts.",
+  "sentences": 305,
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "status_counts": {
+    "unaligned": 6,
+    "ok": 296,
+    "invalid_json": 3
+  },
+  "gpu_hours": 0.027399868346078115,
+  "quick_exact_span": {
+    "precision": 0.32737276478679506,
+    "recall": 0.7555555555555555,
+    "f1": 0.45681381957773515
+  }
+}

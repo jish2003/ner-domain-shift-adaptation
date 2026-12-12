@@ -1,0 +1,305 @@
+{"id": "fin_test_00000", "raw": "[\"Silicium de Provence SAS\", \"Evergreen Solar Inc\", \"HERBERT SMITH LOGO\", \"SILICIUM DE PROVENCE SAS\", \"EVERGREEN SOLAR , INC\"]", "status": "ok"}
+{"id": "fin_test_00001", "raw": "[\"SUBORDINATED LOAN AGREEMENT\", \"HERBERT SMITH LLP\"]", "status": "ok"}
+{"id": "fin_test_00002", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00003", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00004", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00005", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00006", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00007", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00008", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00009", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00010", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00011", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00012", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00013", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00014", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00015", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00016", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00017", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00018", "raw": "[\"SILICIUM DE PROVENCE S . A . S .\", \"France\", \"Usine de Saint Auban\", \"Saint Auban\", \"France\", \"Mr . Frank Wouters\", \"EVERGREEN SOLAR , INC .\", \"Delaware\", \"U . S . A .\", \"138 Bartlett Street\", \"Marlboro\", \"Massachusetts\", \"01752\", \"U . S . A .\", \"Richard Chleboski\"]", "status": "unaligned"}
+{"id": "fin_test_00019", "raw": "[\"France\"]", "status": "ok"}
+{"id": "fin_test_00020", "raw": "[\"Lender\", \"Borrower\", \"Silicon S & P Agreement\"]", "status": "ok"}
+{"id": "fin_test_00021", "raw": "[\"Lender\", \"Borrower\", \"Silicon S & P Agreement\", \"Lender\", \"Borrower\", \"Loan\"]", "status": "ok"}
+{"id": "fin_test_00022", "raw": "[\"Parties\", \"Loan\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00023", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00024", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00025", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00026", "raw": "[\"Parties\", \"Party\", \"Party\", \"Party\"]", "status": "ok"}
+{"id": "fin_test_00027", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00028", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00029", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00030", "raw": "[\"ING Belgium S . A .\", \"Succursale en France\", \"Immeuble Les Caryatides\", \"24 / 26 boulevard Carnot\", \"59042 Lille cedex\", \"30438\", \"FR76 3043 8000 0836 8300 3000 905\", \"INGBFRPP\", \"Code Guichet\", \"00008\", \"No du Compte\", \"36830 03 0009\", \"Cle RIB\", \"05\"]", "status": "unaligned"}
+{"id": "fin_test_00031", "raw": "[\"Borrower\"]", "status": "ok"}
+{"id": "fin_test_00032", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00033", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00034", "raw": "[\"Borrower\", \"Lender\", \"Wall Street Journal\"]", "status": "ok"}
+{"id": "fin_test_00035", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00036", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00037", "raw": "[\"Borrower\", \"Loan\", \"Effective Date\", \"Repayment Date\", \"Lender\", \"Silicon S & P Agreement\", \"Article 11 . 1\"]", "status": "ok"}
+{"id": "fin_test_00038", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00039", "raw": "[\"French Code de la Consommation\", \"Lender\", \"Borrower\", \"Loan\"]", "status": "ok"}
+{"id": "fin_test_00040", "raw": "[\"Silicon Valley Bank\"]", "status": "ok"}
+{"id": "fin_test_00041", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00042", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00043", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00044", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00045", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00046", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00047", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00048", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00049", "raw": "[\"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"Borrower\", \"", "status": "invalid_json"}
+{"id": "fin_test_00050", "raw": "[\"Borrower\", \"Manufacturer\", \"Shareholder\"]", "status": "ok"}
+{"id": "fin_test_00051", "raw": "[\"Lender\", \"Borrower\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00052", "raw": "[\"Borrower\", \"Lender\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00053", "raw": "[\"Lender\", \"Borrower\", \"Financial Loan\", \"Manufacturer Loan\", \"Shareholder ' s Loan\", \"inter - creditor agreement\"]", "status": "ok"}
+{"id": "fin_test_00054", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00055", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00056", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00057", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00058", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00059", "raw": "[\"Borrower\", \"Creditor\"]", "status": "ok"}
+{"id": "fin_test_00060", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00061", "raw": "[\"Creditor\", \"Borrower\", \"Lender\"]", "status": "ok"}
+{"id": "fin_test_00062", "raw": "[\"Borrower\", \"Lender\", \"assignee\"]", "status": "ok"}
+{"id": "fin_test_00063", "raw": "[\"Silicium de Provence S . A . S .\"]", "status": "ok"}
+{"id": "fin_test_00064", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00065", "raw": "[\"Lender\", \"Borrower\"]", "status": "ok"}
+{"id": "fin_test_00066", "raw": "[\"Borrower\", \"Lender\", \"Creditors\", \"Works\"]", "status": "ok"}
+{"id": "fin_test_00067", "raw": "[\"Creditors\", \"Loan Agreement\", \"Silicon S & P Agreement\", \"Lender\", \"Loan Agreement\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00068", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00069", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00070", "raw": "[\"Parties\"]", "status": "ok"}
+{"id": "fin_test_00071", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00072", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00073", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00074", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00075", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00076", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00077", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00078", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00079", "raw": "[\"Usine de Saint Auban\", \"Saint Auban\", \"France\"]", "status": "ok"}
+{"id": "fin_test_00080", "raw": "[\"Frank Wouters\", \"Lender\", \"Bartlett Street\", \"Marlboro\", \"Massachusetts\", \"01752\", \"U . S . A .\"]", "status": "ok"}
+{"id": "fin_test_00081", "raw": "[\"Richard Chleboski\", \"Vice President\", \"Party\", \"Parties\"]", "status": "ok"}
+{"id": "fin_test_00082", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00083", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00084", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00085", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00086", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00087", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00088", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00089", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00090", "raw": "[\"Party\", \"Party\", \"Party\", \"Party\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00091", "raw": "[\"Each Party\", \"its employees\", \"officers\", \"representatives\", \"advisers\", \"it\", \"the other Party\", \"this Article 15\", \"15 . 3 . 2\", \"law\", \"court order\", \"governmental\", \"regulatory authority\"]", "status": "ok"}
+{"id": "fin_test_00092", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00093", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00094", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00095", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00096", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00097", "raw": "[\"Parties\"]", "status": "ok"}
+{"id": "fin_test_00098", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00099", "raw": "[\"Paris\"]", "status": "ok"}
+{"id": "fin_test_00100", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00101", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00102", "raw": "[\"Borrower\", \"Loan\", \"Lender\"]", "status": "ok"}
+{"id": "fin_test_00103", "raw": "[\"French Commercial Code\", \"French Commercial Code\", \"French Commercial Code\"]", "status": "ok"}
+{"id": "fin_test_00104", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00105", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00106", "raw": "[\"Lender\"]", "status": "ok"}
+{"id": "fin_test_00107", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00108", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00109", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00110", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00111", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00112", "raw": "[\"Borrower\", \"Lender\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00113", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00114", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00115", "raw": "[\"Borrower\", \"Lender\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00116", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00117", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00118", "raw": "[\"Cologne\"]", "status": "ok"}
+{"id": "fin_test_00119", "raw": "[\"Frank Wouters\", \"SILICIUM DE PROVENCE S . A . S\", \"Richard G . Chleboski\", \"EVERGREEN SOLAR , INC\"]", "status": "ok"}
+{"id": "fin_test_00120", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00121", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00122", "raw": "[\"PIM Ashford Venture I LLC\", \"Ashford Hospitality Servicing LLC\", \"PIM ASHFORD VENTURE I , LLC\", \"ASHFORD HOSPITALITY SERVICING LLC\", \"PIM Ashford Venture I , LLC\", \"Delaware\", \"Ashford Hospitality Servicing LLC\", \"Delaware\"]", "status": "ok"}
+{"id": "fin_test_00123", "raw": "[\"Subsidiaries\", \"Agreement\", \"Investments\", \"Company\"]", "status": "ok"}
+{"id": "fin_test_00124", "raw": "[\"Ashford\", \"Prudential Investment Management , Inc .\", \"Delaware\", \"PIM\"]", "status": "unaligned"}
+{"id": "fin_test_00125", "raw": "[\"Program Agreement\", \"Ashford\", \"PIM\", \"exclusive investment program\", \"Program\", \"PIM\", \"investors\", \"Master Ventures\", \"Program Agreement\", \"Investments\", \"Program Agreement\", \"Master Ventures\", \"Master Venture subsidiaries\", \"Subsidiaries\", \"WHEREAS\", \"Ashford\", \"PRISA III Investments , LLC\", \"Delaware limited liability company\", \"Investor\", \"Company\", \"Limited Liability Company Agreement\", \"Company\", \"Master Venture Agreement\", \"Master Venture Agreement\", \"2008\"]", "status": "ok"}
+{"id": "fin_test_00126", "raw": "[\"Exhibit A\"]", "status": "ok"}
+{"id": "fin_test_00127", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00128", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00129", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00130", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00131", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00132", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00133", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00134", "raw": "[\"Bankruptcy Code\", \"United States Bankruptcy Code\"]", "status": "ok"}
+{"id": "fin_test_00135", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00136", "raw": "[\"Borrower Related Party\"]", "status": "ok"}
+{"id": "fin_test_00137", "raw": "[\"Borrower Related Party\", \"Affiliate\", \"Borrower\", \"mezzanine lender\", \"Property\"]", "status": "ok"}
+{"id": "fin_test_00138", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00139", "raw": "[\"New York\", \"New York\", \"banking institutions\", \"savings associations\"]", "status": "ok"}
+{"id": "fin_test_00140", "raw": "[\"Internal Revenue Code of 1986\"]", "status": "ok"}
+{"id": "fin_test_00141", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00142", "raw": "[\"ERISA\", \"Employee Retirement Income Security Act of 1974\"]", "status": "ok"}
+{"id": "fin_test_00143", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00144", "raw": "[\"Company\", \"Subsidiaries\"]", "status": "ok"}
+{"id": "fin_test_00145", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00146", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00147", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00148", "raw": "[\"Borrower\"]", "status": "ok"}
+{"id": "fin_test_00149", "raw": "[\"Borrower\", \"Lender\", \"Loan Documents\"]", "status": "ok"}
+{"id": "fin_test_00150", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00151", "raw": "[\"Lender\", \"Investment\", \"Loan Documents\", \"Agreement\", \"Company\", \"Subsidiary\"]", "status": "ok"}
+{"id": "fin_test_00152", "raw": "[\"Lender\"]", "status": "ok"}
+{"id": "fin_test_00153", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00154", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00155", "raw": "[\"Person\"]", "status": "ok"}
+{"id": "fin_test_00156", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00157", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00158", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00159", "raw": "[\"Ashford\"]", "status": "ok"}
+{"id": "fin_test_00160", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00161", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00162", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00163", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00164", "raw": "[\"Servicer\", \"Loan\", \"Holders\", \"Agreement\", \"Accepted Loan Servicing Practices\"]", "status": "ok"}
+{"id": "fin_test_00165", "raw": "[\"The Holders\", \"the Servicer\", \"this Agreement\", \"the Loan Documents\", \"the Loan\", \"3 the Company\"]", "status": "ok"}
+{"id": "fin_test_00166", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00167", "raw": "[\"Servicer\", \"Holders\", \"Borrower\", \"Servicer\", \"Property\", \"Borrower\", \"Loan\", \"Servicer\", \"Servicer\", \"Loan\", \"Servicer\", \"Servicer\", \"Loan\", \"Servicer\", \"Borrower\", \"Loan\"]", "status": "ok"}
+{"id": "fin_test_00168", "raw": "[\"Company\", \"Subsidiary\", \"Servicer\", \"Loan\", \"Holder\", \"Borrower\"]", "status": "ok"}
+{"id": "fin_test_00169", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00170", "raw": "[\"Servicer\", \"Lender\", \"Holders\", \"Borrower\", \"Loan Documents\", \"Loan\"]", "status": "ok"}
+{"id": "fin_test_00171", "raw": "[\"Company\", \"Borrower\", \"Loan\", \"Loan Documents\", \"Servicer\", \"Holder\", \"Property\", \"Borrower\", \"Person\", \"Loan\", \"Loan Agreement\", \"Borrower\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrower\", \"Person\", \"Loan Documents\", \"Borrow", "status": "invalid_json"}
+{"id": "fin_test_00172", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00173", "raw": "[\"Servicer\", \"Holders\", \"Agreement\", \"Borrower\", \"Person\"]", "status": "ok"}
+{"id": "fin_test_00174", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00175", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00176", "raw": "[\"Company\", \"Ashford\", \"Master Venture Agreement\", \"Change in Control\", \"Master Venture Agreement\"]", "status": "ok"}
+{"id": "fin_test_00177", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00178", "raw": "[\"ERISA\", \"Code\", \"29 C . F . R .\"]", "status": "ok"}
+{"id": "fin_test_00179", "raw": "[\"ERISA\", \"REOC\", \"ERISA\", \"Code\", \"Holders\"]", "status": "ok"}
+{"id": "fin_test_00180", "raw": "[\"Servicer\", \"Investment\", \"Investor\", \"Ashford\", \"Master Venture Agreement\", \"Management Fee\"]", "status": "ok"}
+{"id": "fin_test_00181", "raw": "[\"Servicer\", \"Investor\", \"Ashford\", \"Master Venture Agreement\", \"Workout Fee\"]", "status": "ok"}
+{"id": "fin_test_00182", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00183", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00184", "raw": "[\"Servicer\", \"Company\", \"Investment\", \"Event of Default\"]", "status": "ok"}
+{"id": "fin_test_00185", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00186", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00187", "raw": "[\"Borrower\", \"Holder\", \"Servicer\"]", "status": "ok"}
+{"id": "fin_test_00188", "raw": "[\"Holder\", \"Servicer\", \"Loan\"]", "status": "ok"}
+{"id": "fin_test_00189", "raw": "[\"Servicer\", \"Holder\", \"Loan\"]", "status": "ok"}
+{"id": "fin_test_00190", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00191", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00192", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00193", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00194", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00195", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00196", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00197", "raw": "[\"Servicer\", \"Holders\", \"Borrower\", \"Lender\", \"Borrower Transfer\", \"Principal Prepayment\"]", "status": "ok"}
+{"id": "fin_test_00198", "raw": "[\"Borrower\", \"Servicer\", \"Company\", \"Lender\", \"Loan Documents\"]", "status": "ok"}
+{"id": "fin_test_00199", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00200", "raw": "[\"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\", \"Servicer\",", "status": "invalid_json"}
+{"id": "fin_test_00201", "raw": "[\"Company\", \"Servicer\", \"Holders\", \"Loan\"]", "status": "ok"}
+{"id": "fin_test_00202", "raw": "[\"Servicer\", \"Holders\", \"successor servicer\", \"Loan Documents\", \"Servicer\", \"successor servicer\", \"Holders\"]", "status": "ok"}
+{"id": "fin_test_00203", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00204", "raw": "[\"Servicer\"]", "status": "ok"}
+{"id": "fin_test_00205", "raw": "[\"Servicer\", \"Holders\", \"special servicer\", \"Investment\", \"Loan Documents\", \"special servicer\", \"Holders\"]", "status": "ok"}
+{"id": "fin_test_00206", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00207", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00208", "raw": "[\"Servicer\", \"Holders\", \"Servicer\", \"Affiliate\", \"Master Venture Agreement\", \"Servicer\", \"Servicer\", \"Borrower\", \"Loan\", \"Loan Documents\", \"Borrower\", \"guarantors\", \"Loan\", \"Loan Documents\", \"collateral\", \"security agreement\", \"Loan\", \"Servicer\", \"Accepted Loan Servicing Practices\", \"Loan\", \"Servicer\", \"Loan\", \"generally accepted accounting principles\"]", "status": "ok"}
+{"id": "fin_test_00209", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00210", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00211", "raw": "[\"Securities Act of 1933\", \"Securities Exchange Act of 1934\"]", "status": "ok"}
+{"id": "fin_test_00212", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00213", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00214", "raw": "[\"Holder\", \"Agreement\", \"Holder\", \"Holder\", \"Holder\", \"Holder\", \"Holder\", \"Servicer\", \"Loan\", \"Holders\", \"Agreement\", \"Accepted Loan Servicing Practices\"]", "status": "ok"}
+{"id": "fin_test_00215", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00216", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00217", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00218", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00219", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00220", "raw": "[\"Holder\", \"Holder\", \"Holder\", \"Holder\"]", "status": "ok"}
+{"id": "fin_test_00221", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00222", "raw": "[\"The Holders\", \"the Loan\", \"Section 101\", \"the Bankruptcy Code\", \"the Borrower\"]", "status": "ok"}
+{"id": "fin_test_00223", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00224", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00225", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00226", "raw": "[\"NEW YORK\"]", "status": "ok"}
+{"id": "fin_test_00227", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00228", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00229", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00230", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00231", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00232", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00233", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00234", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00235", "raw": "[\"Person\"]", "status": "ok"}
+{"id": "fin_test_00236", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00237", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00238", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00239", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00240", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00241", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00242", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00243", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00244", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00245", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00246", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00247", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00248", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00249", "raw": "[\"The Lender\", \"the Servicer\", \"the Holders\", \"the Register\"]", "status": "unaligned"}
+{"id": "fin_test_00250", "raw": "[\"Register\", \"Servicer\", \"Holders\", \"Holder\", \"Agreement\"]", "status": "ok"}
+{"id": "fin_test_00251", "raw": "[\"Holder\", \"Servicer\"]", "status": "ok"}
+{"id": "fin_test_00252", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00253", "raw": "[\"PIM ASHFORD VENTURE I , LLC\",\"Delaware\",\"PRISA III Investments\",\"Delaware\",\"PRISA III REIT Operating LP\",\"Delaware\",\"PRISA III OP GP , LLC\",\"Delaware\",\"PRISA III Fund LP\",\"Delaware\",\"PRISA III Fund GP , LLC\",\"Delaware\",\"PRISA III Fund PIM , LLC\",\"Delaware\",\"Prudential Investment Management , Inc .\",\"Delaware\",\"James P . Walker\",\"Vice President\",\"Ashford Hospitality Finance LP\",\"Delaware\",\"Ashford Hospitality Finance General Partner LLC\",\"Delaware\",\"David Brooks\",\"Vice President\",\"ASHFORD HOSPITALITY SERVICING LLC\",\"Delaware\",\"David Brooks\",\"Vice President\",\"SCHEDULE 1\",\"LOAN DOCUMENTS\",\"OneCLE Business Contracts\"]", "status": "unaligned"}
+{"id": "fin_test_00254", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00255", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00256", "raw": "[\"Union Bank of California NA\", \"Crocs Inc\"]", "status": "ok"}
+{"id": "fin_test_00257", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00258", "raw": "[\"Union Bank of California\", \"N . A .\", \"Crocs\", \"Inc .\", \"Delaware\", \"Borrower\"]", "status": "unaligned"}
+{"id": "fin_test_00259", "raw": "[\"Borrower\", \"Bank\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00260", "raw": "[\"Borrower\", \"Bank\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00261", "raw": "[\"C . Bank\", \"Borrower\"]", "status": "ok"}
+{"id": "fin_test_00262", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00263", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00264", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00265", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00266", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00267", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00268", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00269", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00270", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00271", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00272", "raw": "[\"Borrower\", \"United States\", \"Borrower\", \"United States\"]", "status": "ok"}
+{"id": "fin_test_00273", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00274", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00275", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00276", "raw": "[\"The Bank\", \"Borrower\", \"Bank\"]", "status": "ok"}
+{"id": "fin_test_00277", "raw": "[\"Bank\"]", "status": "ok"}
+{"id": "fin_test_00278", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00279", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00280", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00281", "raw": "[\"Bank\"]", "status": "ok"}
+{"id": "fin_test_00282", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00283", "raw": "[\"Borrower\", \"Event of Default\", \"Loan Agreement\"]", "status": "ok"}
+{"id": "fin_test_00284", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00285", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00286", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00287", "raw": "[\"Borrower\"]", "status": "ok"}
+{"id": "fin_test_00288", "raw": "[\"Borrower\", \"Amendment\", \"Event of Default\", \"Default\"]", "status": "ok"}
+{"id": "fin_test_00289", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00290", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00291", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00292", "raw": "[\"CALIFORNIA\", \"CALIFORNIA\"]", "status": "ok"}
+{"id": "fin_test_00293", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00294", "raw": "[\"Bank\", \"Borrower\"]", "status": "ok"}
+{"id": "fin_test_00295", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00296", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00297", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00298", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00299", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00300", "raw": "[\"THE LENDERS\", \"THE BORROWER\"]", "status": "ok"}
+{"id": "fin_test_00301", "raw": "[\"THE BANK\", \"THE BORROWER\"]", "status": "ok"}
+{"id": "fin_test_00302", "raw": "[]", "status": "ok"}
+{"id": "fin_test_00303", "raw": "[\"CROCS , INC .\", \"Peter Case\", \"Chief Financial Officer\", \"6328 Monarch Park Place\", \"Niwot\", \"Colorado\", \"80503\", \"Keith Love\", \"Treasury Manager\", \"UNION BANK OF CALIFORNIA , N . A .\"]", "status": "ok"}
+{"id": "fin_test_00304", "raw": "[\"Douglas S . Lambell\", \"Douglas S . Lambell\", \"Vice President\", \"530 B Street\", \"4th Floor\", \"San Diego\", \"California\", \"92101\", \"Douglas S . Lambell\", \"VP\", \"Telecopier\", \"( 619 ) 230 - 3766\", \"Telephone\", \"( 619 ) 230 - 3029\", \"OneCLE Business Contracts\"]", "status": "ok"}

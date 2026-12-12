@@ -1,0 +1,9 @@
+model,domain,setting,f1,fn,fp,boundary_errors,total_errors,vocab_pct,vocab_estimated_count,rule_pct,rule_estimated_count,boundary_pct,boundary_estimated_count,other_pct,other_estimated_count
+GLiNER,bc5cdr,gliner_10_42,72.81,1148,2765,929,4842,23.7,1148,59.4,2876,16.9,818,0.0,0
+GLiNER,bc5cdr,gliner_zeroshot,59.5,1802,3532,1727,7061,25.5,1801,55.2,3898,17.8,1257,1.5,106
+RoBERTa,bc5cdr,fewshot10_42,64.5,2069,3102,1022,6193,33.4,2068,50.1,3103,15.0,929,1.5,93
+RoBERTa,bc5cdr,source_only,18.15,8567,996,149,9712,88.2,8566,9.5,923,1.4,136,0.9,87
+GLiNER,fin,gliner_10_42,54.11,92,254,9,355,10.2,36,80.6,286,2.0,7,7.2,26
+GLiNER,fin,gliner_zeroshot,44.2,63,249,73,385,1.4,5,81.8,315,14.4,55,2.4,9
+RoBERTa,fin,fewshot10_42,65.4,37,142,37,216,2.5,5,67.0,145,14.5,31,15.9,34
+RoBERTa,fin,source_only,19.22,199,220,54,473,0.0,0,89.2,422,6.6,31,4.2,20

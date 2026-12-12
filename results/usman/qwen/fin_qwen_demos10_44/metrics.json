@@ -1,0 +1,22 @@
+{
+  "domain": "fin",
+  "prompt": "demos10",
+  "seed": 44,
+  "sentences": 305,
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "mock": false,
+  "invalid_json": 4,
+  "unaligned": 7,
+  "invalid_rate_json": 0.013114754098360656,
+  "invalid_rate_total": 0.036065573770491806,
+  "load_seconds": 13.05068823415786,
+  "generation_seconds": 123.51688418211415,
+  "latency_per_sentence_s": 0.40497339076103,
+  "gpu_hours": 0.037935436782297785,
+  "quick_exact_span": {
+    "precision": 0.3913857677902622,
+    "recall": 0.6634920634920635,
+    "f1": 0.49234393404004706
+  }
+}

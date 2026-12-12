@@ -1,0 +1,1000 @@
+{"id": "bc5cdr_test_00000", "raw": "[\"Famotidine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00001", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00002", "raw": "[\"Famotidine\", \"histamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00009", "raw": "[\"indomethacin\", \"systolic blood pressure\", \"plasma renin activity\"]", "status": "ok"}
+{"id": "bc5cdr_test_00012", "raw": "[\"Scleroderma renal crisis\", \"systemic sclerosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_00015", "raw": "[\"SRC\", \"tacrolimus\", \"corticosteroids\"]", "status": "ok"}
+{"id": "bc5cdr_test_00019", "raw": "[\"methamphetamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00026", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00027", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00030", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00031", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00052", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00058", "raw": "[\"P2X3\", \"NK1 receptors\", \"cyclophosphamide\", \"CYP\", \"cystitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_00063", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00064", "raw": "[\"CYP\"]", "status": "ok"}
+{"id": "bc5cdr_test_00069", "raw": "[\"bladder tissue\"]", "status": "ok"}
+{"id": "bc5cdr_test_00072", "raw": "[\"bladder instability\"]", "status": "ok"}
+{"id": "bc5cdr_test_00075", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00079", "raw": "[\"CYP\"]", "status": "ok"}
+{"id": "bc5cdr_test_00081", "raw": "[\"Drug - induced hepatotoxicity\", \"acute hepatitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_00082", "raw": "[\"clopidogrel\", \"acute hepatitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_00101", "raw": "[\"Bisphenol A\", \"acetylcholinesterase\"]", "status": "ok"}
+{"id": "bc5cdr_test_00108", "raw": "[\"anxiety - like behavior\", \"BPA\"]", "status": "ok"}
+{"id": "bc5cdr_test_00115", "raw": "[\"isoproterenol\", \"lactate dehydrogenase\", \"creatine phosphokinase\", \"alanine transaminase\", \"aspartate transaminase\", \"angiotensin - converting enzyme\", \"total cholesterol\", \"triglycerides\", \"free serum fatty acid\", \"cardiac tissue malondialdehyde\", \"MDA\", \"nitric oxide\", \"glutathione\", \"superoxide dismutase\"]", "status": "ok"}
+{"id": "bc5cdr_test_00117", "raw": "[\"virgaurea extract\", \"isoproterenol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00120", "raw": "[\"virgaurea extract\", \"MDA\", \"isoproterenol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00125", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00132", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00152", "raw": "[\"Mesna\", \"IFO\", \"SCEs\"]", "status": "ok"}
+{"id": "bc5cdr_test_00165", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00167", "raw": "[\"disease duration\"]", "status": "ok"}
+{"id": "bc5cdr_test_00168", "raw": "[\"Dyskinesia\", \"levodopa\"]", "status": "ok"}
+{"id": "bc5cdr_test_00177", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00178", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00186", "raw": "[\"HIV\", \"tenofovir disoproxil fumarate\", \"TDF\", \"antiretroviral therapy\", \"Medicines and Healthcare Products Regulatory Agency\", \"MHRA\", \"kidney\"]", "status": "ok"}
+{"id": "bc5cdr_test_00201", "raw": "[\"thiopentone\", \"delirium\", \"propofol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00209", "raw": "[\"Thiopentone\"]", "status": "ok"}
+{"id": "bc5cdr_test_00218", "raw": "[\"METH\"]", "status": "ok"}
+{"id": "bc5cdr_test_00226", "raw": "[\"ethambutol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00228", "raw": "[\"linezolid\"]", "status": "ok"}
+{"id": "bc5cdr_test_00236", "raw": "[\"ECG abnormalities\", \"Intralipid\", \"epinephrine\", \"epinephrine\", \"lipid\"]", "status": "ok"}
+{"id": "bc5cdr_test_00240", "raw": "[\"Thrombocytopenia\", \"end-stage liver disease\", \"portal hypertension\", \"thrombopoetin\", \"endotoxemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_00246", "raw": "[\"thrombocytopenia\", \"Model of End-Stage Liver Disease\", \"liver cirrhosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_00251", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00258", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00265", "raw": "[\"CAN\", \"PD\", \"MDMA\", \"EX-MDMA\"]", "status": "ok"}
+{"id": "bc5cdr_test_00270", "raw": "[\"Parkinson's disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_00272", "raw": "[\"HOMER1\", \"glutamate transmission\"]", "status": "ok"}
+{"id": "bc5cdr_test_00275", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00288", "raw": "[\"crocin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00290", "raw": "[\"diazinon\"]", "status": "ok"}
+{"id": "bc5cdr_test_00292", "raw": "[\"Corn oil\", \"diazinon\", \"crocin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00294", "raw": "[\"LDLr\", \"ERK1/2\"]", "status": "ok"}
+{"id": "bc5cdr_test_00298", "raw": "[\"Crocin\", \"diazinon\"]", "status": "ok"}
+{"id": "bc5cdr_test_00309", "raw": "[\"haematological\", \"neutropenia\", \"thrombocytopenia\", \"GEM - P\"]", "status": "ok"}
+{"id": "bc5cdr_test_00312", "raw": "[\"GEM-P\", \"HL\"]", "status": "ok"}
+{"id": "bc5cdr_test_00316", "raw": "[\"ecstasy\", \"HPA axis\", \"cortisol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00318", "raw": "[\"anxiety\", \"depression\"]", "status": "ok"}
+{"id": "bc5cdr_test_00322", "raw": "[\"anxiety\", \"depression\", \"ecstasy\"]", "status": "ok"}
+{"id": "bc5cdr_test_00327", "raw": "[\"electroencephalogram\", \"ifosfamide\"]", "status": "ok"}
+{"id": "bc5cdr_test_00331", "raw": "[\"epileptiform discharges\", \"triphasic waves\", \"diffuse generalized slowing\"]", "status": "ok"}
+{"id": "bc5cdr_test_00332", "raw": "[\"Mixed pattern\", \"sharps\", \"triphasic waves\"]", "status": "ok"}
+{"id": "bc5cdr_test_00333", "raw": "[\"EEGs\"]", "status": "ok"}
+{"id": "bc5cdr_test_00337", "raw": "[\"contrast - induced nephropathy\", \"CIN\"]", "status": "ok"}
+{"id": "bc5cdr_test_00344", "raw": "[\"CIN\"]", "status": "ok"}
+{"id": "bc5cdr_test_00345", "raw": "[\"CIN\"]", "status": "ok"}
+{"id": "bc5cdr_test_00346", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00358", "raw": "[\"desvenlafaxine\", \"nausea\", \"anxiety\", \"confusion\"]", "status": "ok"}
+{"id": "bc5cdr_test_00363", "raw": "[\"SIADH\", \"antidepressants\"]", "status": "ok"}
+{"id": "bc5cdr_test_00364", "raw": "[\"desvenlafaxine\", \"hyponatremia\"]", "status": "ok"}
+{"id": "bc5cdr_test_00365", "raw": "[\"hyponatremia\"]", "status": "ok"}
+{"id": "bc5cdr_test_00370", "raw": "[\"Cardiac total antioxidant performance ( TAP )\", \"DNA damage\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_00374", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00378", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00383", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00385", "raw": "[\"DOX\"]", "status": "ok"}
+{"id": "bc5cdr_test_00388", "raw": "[\"new - onset seizures\", \"pediatric LT\"]", "status": "ok"}
+{"id": "bc5cdr_test_00395", "raw": "[\"TAC\"]", "status": "ok"}
+{"id": "bc5cdr_test_00407", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00408", "raw": "[\"apigenin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00429", "raw": "[\"CCK-8\", \"morphine\", \"CCK2 receptors\", \"memory impairment\"]", "status": "ok"}
+{"id": "bc5cdr_test_00430", "raw": "[\"Streptozotocin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00441", "raw": "[\"GFAP\", \"CD11b\", \"TNF\", \"ROS\", \"nitrite\"]", "status": "ok"}
+{"id": "bc5cdr_test_00454", "raw": "[\"blood urea nitrogen\", \"BUN\", \"creatinine\", \"intravenous contrast material\"]", "status": "ok"}
+{"id": "bc5cdr_test_00466", "raw": "[\"leukoencephalopathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_00473", "raw": "[\"Tranexamic acid\", \"renal failure\"]", "status": "ok"}
+{"id": "bc5cdr_test_00475", "raw": "[\"severe anemia\", \"menorrhagia\", \"renal function\"]", "status": "ok"}
+{"id": "bc5cdr_test_00492", "raw": "[\"asystole\"]", "status": "ok"}
+{"id": "bc5cdr_test_00493", "raw": "[\"dysrhythmia\", \"HR\"]", "status": "ok"}
+{"id": "bc5cdr_test_00500", "raw": "[\"drug-induced liver injury\"]", "status": "ok"}
+{"id": "bc5cdr_test_00509", "raw": "[\"white blood cells\", \"platelets\", \"fluconazole\"]", "status": "ok"}
+{"id": "bc5cdr_test_00510", "raw": "[\"drug - induced blood dyscrasias\", \"agranulocytosis\", \"thrombocytopenia\", \"fluconazole\"]", "status": "ok"}
+{"id": "bc5cdr_test_00515", "raw": "[\"non-Hodgkin lymphoma\", \"epirubicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00521", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00523", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00537", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00539", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00543", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00544", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00557", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00565", "raw": "[\"myoclonus\"]", "status": "ok"}
+{"id": "bc5cdr_test_00573", "raw": "[\"VCUG\"]", "status": "ok"}
+{"id": "bc5cdr_test_00576", "raw": "[\"bradycardia\"]", "status": "ok"}
+{"id": "bc5cdr_test_00577", "raw": "[\"bradycardia\"]", "status": "ok"}
+{"id": "bc5cdr_test_00580", "raw": "[\"mEq\", \"personality disorder\", \"antisocial disorder\", \"substance abuse disorder\"]", "status": "ok"}
+{"id": "bc5cdr_test_00589", "raw": "[\"bovine LF\"]", "status": "ok"}
+{"id": "bc5cdr_test_00592", "raw": "[\"Thymus weight\", \"glucocorticoid\"]", "status": "ok"}
+{"id": "bc5cdr_test_00599", "raw": "[\"LF\", \"ROS\", \"Dex\"]", "status": "ok"}
+{"id": "bc5cdr_test_00604", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00606", "raw": "[\"Generalised and focal seizures\"]", "status": "ok"}
+{"id": "bc5cdr_test_00617", "raw": "[\"Convulsive seizures\"]", "status": "ok"}
+{"id": "bc5cdr_test_00625", "raw": "[\"Ecstasy\"]", "status": "ok"}
+{"id": "bc5cdr_test_00638", "raw": "[\"pethidine\", \"norpethidine\", \"central nervous system ( CNS )\", \"seizure attack\"]", "status": "ok"}
+{"id": "bc5cdr_test_00643", "raw": "[\"baboon syndrome\", \"ketoconazole\"]", "status": "ok"}
+{"id": "bc5cdr_test_00647", "raw": "[\"pilsicainide\", \"paroxysmal atrial fibrillation\", \"sinus rhythm\", \"sudden cardiac death\"]", "status": "ok"}
+{"id": "bc5cdr_test_00656", "raw": "[\"lomustine\", \"cyclophosphamide\"]", "status": "ok"}
+{"id": "bc5cdr_test_00657", "raw": "[\"lomustine\", \"CCNU\", \"cyclophosphamide\", \"CTX\"]", "status": "ok"}
+{"id": "bc5cdr_test_00659", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00661", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00666", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00668", "raw": "[\"Nelarabine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00674", "raw": "[\"tumor lysis syndrome\", \"TLS\", \"renal replacement therapy\"]", "status": "ok"}
+{"id": "bc5cdr_test_00683", "raw": "[\"Valproate\", \"hyperammonemic encephalopathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_00685", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00688", "raw": "[\"valproate\"]", "status": "ok"}
+{"id": "bc5cdr_test_00692", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00693", "raw": "[\"Waldenstrom macroglobulinaemia\", \"necrotising fasciitis\", \"bortezomib\", \"dexamethasone\", \"rituximab\"]", "status": "ok"}
+{"id": "bc5cdr_test_00698", "raw": "[\"doxorubicin\", \"DOX\", \"cardiomyopathy\", \"cardiac magnetic resonance imaging\", \"MRI\"]", "status": "ok"}
+{"id": "bc5cdr_test_00701", "raw": "[\"myocardium\", \"mitochondrial\"]", "status": "ok"}
+{"id": "bc5cdr_test_00708", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00709", "raw": "[\"glutamate\", \"capsaicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00712", "raw": "[\"glutamate\", \"capsaicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00735", "raw": "[\"ginsenosides\", \"opioid\"]", "status": "ok"}
+{"id": "bc5cdr_test_00742", "raw": "[\"Re\", \"OIH\", \"thermal sensitivity test\", \"acetic acid\"]", "status": "ok"}
+{"id": "bc5cdr_test_00745", "raw": "[\"ginsenoside Re\", \"OIH\"]", "status": "ok"}
+{"id": "bc5cdr_test_00747", "raw": "[\"Dexmedetomidine\", \"propofol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00749", "raw": "[\"dexmedetomidine\", \"propofol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00750", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00758", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00764", "raw": "[\"Doxorubicin\", \"cardiotoxicity\", \"oxidative stress\", \"mitochondrial dysfunction\"]", "status": "ok"}
+{"id": "bc5cdr_test_00765", "raw": "[\"doxorubicin\", \"hydroxytyrosol\", \"breast cancer\"]", "status": "ok"}
+{"id": "bc5cdr_test_00767", "raw": "[\"doxorubicin\", \"doxorubicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00776", "raw": "[\"free thyroxine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00801", "raw": "[\"vision\", \"hearing loss\", \"end-stage renal disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_00803", "raw": "[\"dehydroepiandrosterone\", \"amphetamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00809", "raw": "[\"catalepsy\"]", "status": "ok"}
+{"id": "bc5cdr_test_00812", "raw": "[\"amphetamine\", \"amphetamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00814", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00820", "raw": "[\"human induced pluripotent stem cell - derived cardiomyocytes\"]", "status": "ok"}
+{"id": "bc5cdr_test_00824", "raw": "[\"hiPS - CMs\", \"MEA\", \"FPD\"]", "status": "ok"}
+{"id": "bc5cdr_test_00826", "raw": "[\"Amiodarone\", \"Paroxetine\", \"Terfenadine\", \"Citalopram\", \"FPDc\"]", "status": "ok"}
+{"id": "bc5cdr_test_00831", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00835", "raw": "[\"S-23121\", \"S-23121\"]", "status": "ok"}
+{"id": "bc5cdr_test_00838", "raw": "[\"Cisplatin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00840", "raw": "[\"mannitol\"]", "status": "ok"}
+{"id": "bc5cdr_test_00857", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00858", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00862", "raw": "[\"Cognitive impairment\", \"epilepsy\"]", "status": "ok"}
+{"id": "bc5cdr_test_00863", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00889", "raw": "[\"Aconitine\", \"Ca 2 +\", \"p38 MAPK\"]", "status": "ok"}
+{"id": "bc5cdr_test_00890", "raw": "[\"Aconitine\", \"aconitum\"]", "status": "ok"}
+{"id": "bc5cdr_test_00893", "raw": "[\"aconitine\"]", "status": "ok"}
+{"id": "bc5cdr_test_00909", "raw": "[\"Metfromin\", \"isoproterenol\", \"TLR4\", \"myeloid differentiation protein 88\", \"MyD88\", \"tumor necrosis factor - alpha\", \"TNF - a\", \"interleukin 6\", \"IL - 6\"]", "status": "ok"}
+{"id": "bc5cdr_test_00918", "raw": "[\"breast cancer\"]", "status": "ok"}
+{"id": "bc5cdr_test_00920", "raw": "[\"Tetrabenazine\", \"neuroleptic\"]", "status": "ok"}
+{"id": "bc5cdr_test_00929", "raw": "[\"cytochrome P450 2D6\", \"terbinafine\", \"metoprolol\", \"sinus bradycardia\"]", "status": "ok"}
+{"id": "bc5cdr_test_00937", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00941", "raw": "[\"letrozole\"]", "status": "ok"}
+{"id": "bc5cdr_test_00942", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00944", "raw": "[\"Testosterone\"]", "status": "ok"}
+{"id": "bc5cdr_test_00948", "raw": "[\"Garcinielliptone FC\", \"GFC\", \"hexanic fraction seed extract\", \"Platonia insignis Mart\"]", "status": "ok"}
+{"id": "bc5cdr_test_00950", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00951", "raw": "[\"GFC\", \"r-aminobutyric acid\", \"GABA\", \"glutamine\", \"aspartate\", \"glutathione\", \"acetylcholinesterase\", \"AChE\"]", "status": "ok"}
+{"id": "bc5cdr_test_00959", "raw": "[\"GABA\", \"hippocampus\", \"GFC75\", \"P400\"]", "status": "ok"}
+{"id": "bc5cdr_test_00960", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00967", "raw": "[\"GFC\", \"pilocarpine\", \"status epilepticus\"]", "status": "ok"}
+{"id": "bc5cdr_test_00968", "raw": "[\"GFC\", \"epileptogenesis\", \"pilocarpine\", \"GABA\", \"glutamate\"]", "status": "ok"}
+{"id": "bc5cdr_test_00974", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00980", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_00987", "raw": "[\"chronic hepatitis C virus\", \"ribavirin\", \"pegylated interferon\", \"telaprevir\"]", "status": "ok"}
+{"id": "bc5cdr_test_00989", "raw": "[\"rhabdomyolysis\"]", "status": "ok"}
+{"id": "bc5cdr_test_00994", "raw": "[\"Telaprevir\", \"simvastatin\"]", "status": "ok"}
+{"id": "bc5cdr_test_00995", "raw": "[\"CYP3A4\", \"simvastatin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01009", "raw": "[\"Renal lesions\"]", "status": "ok"}
+{"id": "bc5cdr_test_01010", "raw": "[\"SRL\", \"NGAL\"]", "status": "ok"}
+{"id": "bc5cdr_test_01014", "raw": "[\"Kinin B2 receptor\", \"cisplatin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01018", "raw": "[\"B2 receptor\", \"cisplatin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01019", "raw": "[\"B2 receptor\"]", "status": "ok"}
+{"id": "bc5cdr_test_01022", "raw": "[\"nephrotoxicity\", \"cisplatin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01025", "raw": "[\"fluocinolone acetonide intravitreal implant\"]", "status": "ok"}
+{"id": "bc5cdr_test_01041", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01043", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01058", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01062", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01066", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01069", "raw": "[\"Lithium\", \"nephrogenic diabetes insipidus\", \"NDI\"]", "status": "ok"}
+{"id": "bc5cdr_test_01081", "raw": "[\"Dysguesia\", \"Amlodipine\", \"amlodipine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01083", "raw": "[\"essential hypertension\", \"amlodipine\", \"loss of taste sensation\"]", "status": "ok"}
+{"id": "bc5cdr_test_01084", "raw": "[\"Condition\"]", "status": "ok"}
+{"id": "bc5cdr_test_01087", "raw": "[\"Rhabdomyolysis\", \"simvastatin\", \"clarithromycin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01092", "raw": "[\"myopathy\", \"CYP3A4\"]", "status": "ok"}
+{"id": "bc5cdr_test_01101", "raw": "[\"BChE\"]", "status": "ok"}
+{"id": "bc5cdr_test_01104", "raw": "[\"Asp70Gly\"]", "status": "ok"}
+{"id": "bc5cdr_test_01128", "raw": "[\"betaine\", \"isoproterenol\", \"myocardial ischemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01134", "raw": "[\"leucopenia\", \"quetiapine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01140", "raw": "[\"decreased sensation\", \"paresthesia\", \"steroid injection\", \"right lateral epicondyle\"]", "status": "ok"}
+{"id": "bc5cdr_test_01143", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01144", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01150", "raw": "[\"Tubular proteinuria\", \"oxidative stress\", \"maleate\"]", "status": "ok"}
+{"id": "bc5cdr_test_01152", "raw": "[\"oxidative stress\", \"Nrf2\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_01154", "raw": "[\"Maleate\", \"reactive oxygen species\", \"ROS\", \"LLC-PK1\"]", "status": "ok"}
+{"id": "bc5cdr_test_01162", "raw": "[\"diazinon\"]", "status": "ok"}
+{"id": "bc5cdr_test_01165", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01167", "raw": "[\"diazinon\"]", "status": "ok"}
+{"id": "bc5cdr_test_01169", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01173", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01193", "raw": "[\"Parkinson's disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_01198", "raw": "[\"glomerulosclerosis\", \"PCE\"]", "status": "ok"}
+{"id": "bc5cdr_test_01203", "raw": "[\"podocytes\", \"nephrin\", \"podocin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01208", "raw": "[\"CML\", \"t ( 9 : 22 )\", \"Philadelphia chromosome\"]", "status": "ok"}
+{"id": "bc5cdr_test_01212", "raw": "[\"t ( 9 : 22 )\"]", "status": "ok"}
+{"id": "bc5cdr_test_01215", "raw": "[\"Metolachlor\"]", "status": "ok"}
+{"id": "bc5cdr_test_01219", "raw": "[\"Agricultural Health Study\", \"AHS\"]", "status": "ok"}
+{"id": "bc5cdr_test_01224", "raw": "[\"metolachor\"]", "status": "ok"}
+{"id": "bc5cdr_test_01225", "raw": "[\"follicular cell lymphoma\"]", "status": "ok"}
+{"id": "bc5cdr_test_01237", "raw": "[\"antiarrhythmic activity\", \"P11\"]", "status": "ok"}
+{"id": "bc5cdr_test_01239", "raw": "[\"P11\"]", "status": "ok"}
+{"id": "bc5cdr_test_01240", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01256", "raw": "[\"cerebral and pulmonary hemorrhage\"]", "status": "ok"}
+{"id": "bc5cdr_test_01260", "raw": "[\"isradipine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01265", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01275", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01277", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01279", "raw": "[\"HDS\", \"LDS\", \"HR\"]", "status": "ok"}
+{"id": "bc5cdr_test_01281", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01286", "raw": "[\"Caffeine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01291", "raw": "[\"caffeine\", \"adenosine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01296", "raw": "[\"cobalt cardiomyopathy\", \"VIP\"]", "status": "ok"}
+{"id": "bc5cdr_test_01311", "raw": "[\"caffeine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01316", "raw": "[\"tonic seizures\"]", "status": "ok"}
+{"id": "bc5cdr_test_01326", "raw": "[\"carcinomas of the urinary bladder\", \"carcinoma of the prostate\"]", "status": "ok"}
+{"id": "bc5cdr_test_01334", "raw": "[\"carbetocin\", \"hyper- or hypotension\", \"severe abdominal pain\", \"vomiting\", \"retained placenta\", \"blood loss\", \"manual placenta removal\", \"oxytocics\", \"blood transfusion\"]", "status": "ok"}
+{"id": "bc5cdr_test_01339", "raw": "[\"carbetocin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01341", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01342", "raw": "[\"Dobutamine stress echocardiography\", \"cardiac ischemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01357", "raw": "[\"bradycardia\", \"TdP\"]", "status": "ok"}
+{"id": "bc5cdr_test_01364", "raw": "[\"acute renal insufficiency\", \"melphalan\"]", "status": "ok"}
+{"id": "bc5cdr_test_01378", "raw": "[\"ARI\", \"PBSCT\"]", "status": "ok"}
+{"id": "bc5cdr_test_01387", "raw": "[\"psychopathology\", \"eyes task\", \"RC group\", \"OC group\", \"CN groups\"]", "status": "ok"}
+{"id": "bc5cdr_test_01396", "raw": "[\"corneal ulcers\", \"crack cocaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01420", "raw": "[\"levetiracetam\", \"phenobarbital\", \"idiopathic epilepsy\"]", "status": "ok"}
+{"id": "bc5cdr_test_01431", "raw": "[\"HD - MTX\", \"acute renal failure\", \"hemodialysis\"]", "status": "ok"}
+{"id": "bc5cdr_test_01432", "raw": "[\"prerenal failure\"]", "status": "ok"}
+{"id": "bc5cdr_test_01457", "raw": "[\"MB\", \"ICH\", \"OR\"]", "status": "ok"}
+{"id": "bc5cdr_test_01460", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01471", "raw": "[\"Verapamil\", \"hyperprolactinemia\", \"prolactin\", \"stalk\"]", "status": "ok"}
+{"id": "bc5cdr_test_01477", "raw": "[\"hyperprolactinemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01490", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01492", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01506", "raw": "[\"NA turnover\", \"fentanyl\"]", "status": "ok"}
+{"id": "bc5cdr_test_01507", "raw": "[\"NA\"]", "status": "ok"}
+{"id": "bc5cdr_test_01515", "raw": "[\"S - T / T changes\", \"insulin\", \"propranolol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01518", "raw": "[\"endometrial disease\", \"oestrogen\"]", "status": "ok"}
+{"id": "bc5cdr_test_01519", "raw": "[\"Cystic hyperplasia\", \"oestrogen\", \"progestagen\"]", "status": "ok"}
+{"id": "bc5cdr_test_01529", "raw": "[\"diphenylhydantoin\", \"skin rash\", \"lymphadenopathy\", \"pure red cell aplasia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01530", "raw": "[\"tobramycin\", \"carbenicillin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01531", "raw": "[\"neutropenia\", \"severe neutropenia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01538", "raw": "[\"severe neutropenia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01540", "raw": "[\"Azotemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01544", "raw": "[\"subarachnoid hemorrhage\", \"aminocaproic acid\", \"acute renal artery thrombosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_01549", "raw": "[\"EACA\", \"SAH\"]", "status": "ok"}
+{"id": "bc5cdr_test_01551", "raw": "[\"propranolol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01557", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01559", "raw": "[\"Growth retardation\"]", "status": "ok"}
+{"id": "bc5cdr_test_01560", "raw": "[\"propranolol\", \"idiopathic orthostatic hypotension\"]", "status": "ok"}
+{"id": "bc5cdr_test_01565", "raw": "[\"hypertension\", \"propranolol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01566", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01572", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01575", "raw": "[\"etomidate\"]", "status": "ok"}
+{"id": "bc5cdr_test_01579", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01594", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01597", "raw": "[\"Cephalothin\", \"immune hemolytic anemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01605", "raw": "[\"L-dopa\", \"hypokalemia\", \"normokalemic\", \"potassium\", \"sodium\", \"aldosterone\"]", "status": "ok"}
+{"id": "bc5cdr_test_01607", "raw": "[\"dopa decarbodylase\"]", "status": "ok"}
+{"id": "bc5cdr_test_01621", "raw": "[\"isoproterenol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01622", "raw": "[\"CPK\"]", "status": "ok"}
+{"id": "bc5cdr_test_01626", "raw": "[\"D-Glucarates\", \"antibiotic\"]", "status": "ok"}
+{"id": "bc5cdr_test_01633", "raw": "[\"D-Glucarates\"]", "status": "ok"}
+{"id": "bc5cdr_test_01651", "raw": "[\"propranolol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01652", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01654", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01664", "raw": "[\"desmethylimipramine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01666", "raw": "[\"carbachol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01668", "raw": "[\"carbachol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01671", "raw": "[\"caproate\"]", "status": "ok"}
+{"id": "bc5cdr_test_01673", "raw": "[\"fatty liver\", \"tetracycline\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_01675", "raw": "[\"tetracycline\"]", "status": "ok"}
+{"id": "bc5cdr_test_01677", "raw": "[\"tetracycline\"]", "status": "ok"}
+{"id": "bc5cdr_test_01685", "raw": "[\"vincristine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01688", "raw": "[\"bupivacaine\", \"arrhythmic\", \"progesterone HCl\"]", "status": "ok"}
+{"id": "bc5cdr_test_01697", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01702", "raw": "[\"acute renal failure\", \"desferrioxamine\", \"haemodialysis\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_01703", "raw": "[\"transfusion - dependent thalassemia\", \"desferrioxamine\", \"DFX\"]", "status": "ok"}
+{"id": "bc5cdr_test_01704", "raw": "[\"renal insufficiency\"]", "status": "ok"}
+{"id": "bc5cdr_test_01711", "raw": "[\"bromocriptine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01716", "raw": "[\"ethacrynic acid\"]", "status": "ok"}
+{"id": "bc5cdr_test_01722", "raw": "[\"abecarnil\", \"diazepam\"]", "status": "ok"}
+{"id": "bc5cdr_test_01725", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01749", "raw": "[\"levodopa\"]", "status": "ok"}
+{"id": "bc5cdr_test_01762", "raw": "[\"digoxin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01764", "raw": "[\"heart failure\"]", "status": "ok"}
+{"id": "bc5cdr_test_01767", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01768", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01769", "raw": "[\"digoxin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01779", "raw": "[\"acute hepatitis\", \"zidovudine\", \"AIDS\"]", "status": "ok"}
+{"id": "bc5cdr_test_01785", "raw": "[\"mania\", \"fluoxetine\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_01789", "raw": "[\"mania\", \"hypomania\", \"fluoxetine\", \"attention-deficit hyperactivity disorder\", \"affective instability\", \"major depression\", \"psychotic features\", \"affective disorder\", \"bipolar disorder\", \"bipolar disorder\"]", "status": "ok"}
+{"id": "bc5cdr_test_01791", "raw": "[\"Gemfibrozil\", \"lovastatin\", \"primary hyperlipoproteinemias\"]", "status": "ok"}
+{"id": "bc5cdr_test_01792", "raw": "[\"gemfibrozil\", \"lovastatin\", \"primary mixed hyperlipidemia\", \"atherosclerotic vascular disease\", \"low-density lipoprotein\", \"LDL\", \"high-density lipoprotein\", \"HDL\", \"total cholesterol\", \"HDL cholesterol\"]", "status": "ok"}
+{"id": "bc5cdr_test_01803", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01806", "raw": "[\"Hepatocellular carcinoma\", \"Fanconi's anemia\", \"androgen\", \"corticosteroid\"]", "status": "ok"}
+{"id": "bc5cdr_test_01809", "raw": "[\"peliosis\", \"hepatic tumors\", \"hepatocellular carcinoma\"]", "status": "ok"}
+{"id": "bc5cdr_test_01810", "raw": "[\"non - metastasizing hepatic neoplasms\", \"peliosis\", \"Fanconi's anemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_01816", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01819", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01825", "raw": "[\"status epilepticus\", \"pars reticulata of substantia nigra\", \"SNR\"]", "status": "ok"}
+{"id": "bc5cdr_test_01827", "raw": "[\"SNR\"]", "status": "ok"}
+{"id": "bc5cdr_test_01843", "raw": "[\"doxorubicin\", \"N-(2-hydroxypropyl)methacrylamide\"]", "status": "ok"}
+{"id": "bc5cdr_test_01857", "raw": "[\"post-herpetic neuralgia\", \"PHN\", \"capsaicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_01881", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01888", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01903", "raw": "[\"lipid peroxidation\", \"oxidant stress\", \"hepatocyte cell membranes\"]", "status": "ok"}
+{"id": "bc5cdr_test_01907", "raw": "[\"cimetidine\", \"histamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_01909", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01913", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01917", "raw": "[\"systemic vascular resistance\", \"SVR\"]", "status": "ok"}
+{"id": "bc5cdr_test_01929", "raw": "[\"IT - TSPA\"]", "status": "ok"}
+{"id": "bc5cdr_test_01938", "raw": "[\"Cromakalim\"]", "status": "ok"}
+{"id": "bc5cdr_test_01954", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01957", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01961", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01963", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01965", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01967", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01983", "raw": "[\"autoimmune\", \"hemolytic anemias\"]", "status": "ok"}
+{"id": "bc5cdr_test_01989", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01990", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_01998", "raw": "[\"CHP\"]", "status": "ok"}
+{"id": "bc5cdr_test_02031", "raw": "[\"busulfan\"]", "status": "ok"}
+{"id": "bc5cdr_test_02032", "raw": "[\"Histamine antagonists\", \"d-tubocurarine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02040", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02052", "raw": "[\"antithyroid drug therapy\"]", "status": "ok"}
+{"id": "bc5cdr_test_02053", "raw": "[\"propylthiouracil\", \"methimazole\"]", "status": "ok"}
+{"id": "bc5cdr_test_02055", "raw": "[\"131I\", \"hyperthyroidism\"]", "status": "ok"}
+{"id": "bc5cdr_test_02058", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02069", "raw": "[\"atrial flutter\", \"nifedipine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02084", "raw": "[\"estradiol\"]", "status": "ok"}
+{"id": "bc5cdr_test_02086", "raw": "[\"Bradycardia\", \"biperiden\"]", "status": "ok"}
+{"id": "bc5cdr_test_02092", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02093", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02101", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02104", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02115", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02121", "raw": "[\"labetalol\", \"hypotension\", \"tachycardia\", \"hypertension\"]", "status": "ok"}
+{"id": "bc5cdr_test_02123", "raw": "[\"Tonic-clonic seizures\", \"fluorescein\", \"fundus angiography\"]", "status": "ok"}
+{"id": "bc5cdr_test_02127", "raw": "[\"ACC-9653\", \"phenytoin sodium\", \"maximal electroshock\", \"MES\"]", "status": "ok"}
+{"id": "bc5cdr_test_02129", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02130", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02131", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02133", "raw": "[\"ACC-9653\"]", "status": "ok"}
+{"id": "bc5cdr_test_02137", "raw": "[\"ACC-9653\", \"phenytoin sodium\", \"arrhythmia\", \"normal sinus rhythm\"]", "status": "ok"}
+{"id": "bc5cdr_test_02146", "raw": "[\"ACC-9653\", \"phenytoin sodium\"]", "status": "ok"}
+{"id": "bc5cdr_test_02150", "raw": "[\"hepatocellular damage\", \"drug hypersensitivity\"]", "status": "ok"}
+{"id": "bc5cdr_test_02178", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02208", "raw": "[\"Oxitropium\", \"theophylline\", \"nocturnal asthma\"]", "status": "ok"}
+{"id": "bc5cdr_test_02212", "raw": "[\"valproic acid\"]", "status": "ok"}
+{"id": "bc5cdr_test_02214", "raw": "[\"IQ\", \"memory\", \"naming\", \"intellectual capacity\"]", "status": "ok"}
+{"id": "bc5cdr_test_02220", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02223", "raw": "[\"naloxone\", \"scopolamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02250", "raw": "[\"crystalline insulin\", \"ISO\", \"fibrosis\", \"myocardium\"]", "status": "ok"}
+{"id": "bc5cdr_test_02254", "raw": "[\"norepinephrine\", \"epinephrine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02257", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02268", "raw": "[\"glioma\", \"neurologic deterioration\"]", "status": "ok"}
+{"id": "bc5cdr_test_02280", "raw": "[\"bile duct destruction\"]", "status": "ok"}
+{"id": "bc5cdr_test_02282", "raw": "[\"cardiovascular disease\", \"calcium channel blocking agents\", \"cardiovascular diseases\"]", "status": "ok"}
+{"id": "bc5cdr_test_02293", "raw": "[\"focal segmental glomerular sclerosis\", \"puromycin-aminonucleoside\", \"AMNS\", \"protamine sulfate\", \"PS\", \"Sprague - Dawley\", \"uninephrectomized\", \"AMNS\", \"PS\"]", "status": "ok"}
+{"id": "bc5cdr_test_02294", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02300", "raw": "[\"FSGS\"]", "status": "ok"}
+{"id": "bc5cdr_test_02308", "raw": "[\"CSF\"]", "status": "ok"}
+{"id": "bc5cdr_test_02316", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02321", "raw": "[\"carbamazepine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02330", "raw": "[\"hypotension\", \"bradycardia\"]", "status": "ok"}
+{"id": "bc5cdr_test_02351", "raw": "[\"CYA\", \"aplastic anemia\", \"Wiskott-Aldrich syndrome\", \"severe combined immunodeficiency syndrome\"]", "status": "ok"}
+{"id": "bc5cdr_test_02356", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02358", "raw": "[\"Congestive heart failure\"]", "status": "ok"}
+{"id": "bc5cdr_test_02371", "raw": "[\"Monosodium glutamate\", \"MSG\"]", "status": "ok"}
+{"id": "bc5cdr_test_02372", "raw": "[\"MSG\"]", "status": "ok"}
+{"id": "bc5cdr_test_02373", "raw": "[\"MSG\"]", "status": "ok"}
+{"id": "bc5cdr_test_02374", "raw": "[\"naloxone\", \"MSG\"]", "status": "ok"}
+{"id": "bc5cdr_test_02378", "raw": "[\"Pilocarpine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02384", "raw": "[\"GABA transaminase\", \"gamma-vinyl-GABA\", \"pilocarpine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02394", "raw": "[\"Exercise - induced ST depression\", \"MI\", \"ANT-MI\", \"INF-MI\"]", "status": "ok"}
+{"id": "bc5cdr_test_02396", "raw": "[\"dipyridamole\"]", "status": "ok"}
+{"id": "bc5cdr_test_02397", "raw": "[\"dipyridamole\", \"myocardial ischemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_02402", "raw": "[\"heart rate\"]", "status": "ok"}
+{"id": "bc5cdr_test_02403", "raw": "[\"sinus bradycardia\"]", "status": "ok"}
+{"id": "bc5cdr_test_02406", "raw": "[\"MP\", \"heart disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_02411", "raw": "[\"Neuroradiologic investigations\", \"magnetic resonance imaging scans\", \"intracranial abnormality\"]", "status": "ok"}
+{"id": "bc5cdr_test_02414", "raw": "[\"denopamine\", \"beta 1 - adrenoceptor\", \"cardiac failure\"]", "status": "ok"}
+{"id": "bc5cdr_test_02427", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02437", "raw": "[\"Salicylate nephropathy\", \"prostaglandins\"]", "status": "ok"}
+{"id": "bc5cdr_test_02441", "raw": "[\"jj\", \"jJ\"]", "status": "ok"}
+{"id": "bc5cdr_test_02445", "raw": "[\"prostaglandin\"]", "status": "ok"}
+{"id": "bc5cdr_test_02449", "raw": "[\"renal prostaglandin synthesis\", \"aspirin\", \"hematuria\"]", "status": "ok"}
+{"id": "bc5cdr_test_02451", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02452", "raw": "[\"prostaglandin\", \"renal function\", \"renal medullary lesions\"]", "status": "ok"}
+{"id": "bc5cdr_test_02459", "raw": "[\"central nervous system side effects\", \"hypotension\", \"asystole\"]", "status": "ok"}
+{"id": "bc5cdr_test_02461", "raw": "[\"haloperidol\", \"catalepsy\"]", "status": "ok"}
+{"id": "bc5cdr_test_02466", "raw": "[\"acetylcholine\", \"hemicholinium\", \"haloperidol\"]", "status": "ok"}
+{"id": "bc5cdr_test_02467", "raw": "[\"catalepsy\", \"haloperidol\"]", "status": "ok"}
+{"id": "bc5cdr_test_02468", "raw": "[\"catalepsy\"]", "status": "ok"}
+{"id": "bc5cdr_test_02469", "raw": "[\"Cardiovascular dysfunction\", \"sodium pentobarbital\", \"barium chloride\"]", "status": "ok"}
+{"id": "bc5cdr_test_02473", "raw": "[\"barbiturate anesthesia\", \"barium\"]", "status": "ok"}
+{"id": "bc5cdr_test_02477", "raw": "[\"myocardial energy metabolism\", \"barium\"]", "status": "ok"}
+{"id": "bc5cdr_test_02479", "raw": "[\"cardiac contractility\", \"excitability\", \"myocardial metabolic disturbances\", \"cardiovascular system\", \"sodium pentobarbital\", \"cardiomyopathic disorder\", \"barium\"]", "status": "ok"}
+{"id": "bc5cdr_test_02480", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02484", "raw": "[\"propranolol\", \"PPA\"]", "status": "ok"}
+{"id": "bc5cdr_test_02501", "raw": "[\"PAN\", \"colloidal carbon\", \"CC\"]", "status": "ok"}
+{"id": "bc5cdr_test_02503", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02505", "raw": "[\"PAN\"]", "status": "ok"}
+{"id": "bc5cdr_test_02521", "raw": "[\"bis(p-nitrophenyl) phosphate\", \"BNPP\", \"APAP\", \"PAP\"]", "status": "ok"}
+{"id": "bc5cdr_test_02522", "raw": "[\"BNPP\", \"APAP\"]", "status": "ok"}
+{"id": "bc5cdr_test_02540", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02541", "raw": "[\"vincristine sulfate\", \"leukopenia\"]", "status": "ok"}
+{"id": "bc5cdr_test_02551", "raw": "[\"FZP toxocity\"]", "status": "ok"}
+{"id": "bc5cdr_test_02556", "raw": "[\"FZP\", \"epilepsy\"]", "status": "ok"}
+{"id": "bc5cdr_test_02557", "raw": "[\"cardiac beta 2 - adrenoceptors\"]", "status": "ok"}
+{"id": "bc5cdr_test_02578", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02587", "raw": "[\"Medroxyprogesterone acetate\"]", "status": "ok"}
+{"id": "bc5cdr_test_02589", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02590", "raw": "[\"Mastodynia\"]", "status": "ok"}
+{"id": "bc5cdr_test_02597", "raw": "[\"Aza\"]", "status": "ok"}
+{"id": "bc5cdr_test_02607", "raw": "[\"Cytomegalovirus\", \"CMV\", \"cyclosporine\", \"Aza\"]", "status": "ok"}
+{"id": "bc5cdr_test_02613", "raw": "[\"CCK - 5 - 8\", \"CCK octapeptide\"]", "status": "ok"}
+{"id": "bc5cdr_test_02621", "raw": "[\"diazepam\"]", "status": "ok"}
+{"id": "bc5cdr_test_02626", "raw": "[\"Vasopressin\", \"DOCA\", \"DOCA\", \"salt\", \"hypertension\", \"lithium\", \"diabetes insipidus\"]", "status": "ok"}
+{"id": "bc5cdr_test_02636", "raw": "[\"quinacrine hydrochloride\", \"left atrial thrombosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_02641", "raw": "[\"propranolol\"]", "status": "ok"}
+{"id": "bc5cdr_test_02645", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02653", "raw": "[\"P - P interval\", \"basic sinus cycle\"]", "status": "ok"}
+{"id": "bc5cdr_test_02656", "raw": "[\"P waves\", \"P - R intervals\"]", "status": "ok"}
+{"id": "bc5cdr_test_02658", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02663", "raw": "[\"doxorubicin\", \"IgM solid immunocytoma\", \"LOU / M / WSL rat\"]", "status": "ok"}
+{"id": "bc5cdr_test_02664", "raw": "[\"doxorubicin\", \"cardiotoxicity\", \"nephrotoxicity\"]", "status": "ok"}
+{"id": "bc5cdr_test_02670", "raw": "[\"doxorubicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_02678", "raw": "[\"doxorubicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_02691", "raw": "[\"beta - adrenoceptor\"]", "status": "ok"}
+{"id": "bc5cdr_test_02704", "raw": "[\"LV function\", \"doxorubicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_02708", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02709", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02724", "raw": "[\"cis-platinum\", \"adriamycin\", \"cyclophosphamide\", \"hexamethylmelamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02725", "raw": "[\"cisplatinum\", \"CPDD\", \"adriamycin\", \"cyclophosphamide\", \"hexamethylmelamine\", \"HMM\"]", "status": "ok"}
+{"id": "bc5cdr_test_02729", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02731", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02736", "raw": "[\"Nontraumatic dissecting aneurysm of the basilar artery\"]", "status": "ok"}
+{"id": "bc5cdr_test_02739", "raw": "[\"propylthiouracil\"]", "status": "ok"}
+{"id": "bc5cdr_test_02744", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02746", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02751", "raw": "[\"anaesthetized dogs\", \"extrinsic cardiac afferent nerve supply\", \"medullo - adrenalectomy\", \"heart rate\"]", "status": "ok"}
+{"id": "bc5cdr_test_02761", "raw": "[\"haloperidol\", \"prolactin\", \"luteinizing hormone\"]", "status": "ok"}
+{"id": "bc5cdr_test_02762", "raw": "[\"LH - releasing hormone\", \"LH - RH\"]", "status": "ok"}
+{"id": "bc5cdr_test_02764", "raw": "[\"9 % NaCl solution\"]", "status": "ok"}
+{"id": "bc5cdr_test_02767", "raw": "[\"acute renal failure\", \"thrombopenia\", \"hemolysis\", \"rifampicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_02770", "raw": "[\"IgM\", \"hematological disorders\"]", "status": "ok"}
+{"id": "bc5cdr_test_02781", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02784", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02787", "raw": "[\"SNP\", \"mean pulmonary arterial pressure\"]", "status": "ok"}
+{"id": "bc5cdr_test_02788", "raw": "[\"central venous pressure\"]", "status": "ok"}
+{"id": "bc5cdr_test_02804", "raw": "[\"suxamethonium\"]", "status": "ok"}
+{"id": "bc5cdr_test_02815", "raw": "[\"L-norepinephrine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02817", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02821", "raw": "[\"pupil\", \"visual - evoked potential\", \"quinine amblyopia\"]", "status": "ok"}
+{"id": "bc5cdr_test_02829", "raw": "[\"apnoea\", \"myalgia\"]", "status": "ok"}
+{"id": "bc5cdr_test_02832", "raw": "[\"suxamethonium\", \"atypical cholinesterase\", \"pancuronium\"]", "status": "ok"}
+{"id": "bc5cdr_test_02839", "raw": "[\"fentanyl\", \"etomidate\"]", "status": "ok"}
+{"id": "bc5cdr_test_02843", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02849", "raw": "[\"fluoxetine\"]", "status": "ok"}
+{"id": "bc5cdr_test_02860", "raw": "[\"toxic epidermal necrolysis\", \"cephalexin\"]", "status": "ok"}
+{"id": "bc5cdr_test_02865", "raw": "[\"cocaine\", \"MI\", \"lidocaine\", \"bradydysrhythmias\", \"ventricular tachycardia\", \"ventricular fibrillation\", \"seizures\", \"confidence interval\", \"cocaine toxicity\", \"cardiovascular\", \"central nervous system toxicity\"]", "status": "ok"}
+{"id": "bc5cdr_test_02869", "raw": "[\"paclitaxel\"]", "status": "ok"}
+{"id": "bc5cdr_test_02885", "raw": "[\"ACE inhibitors\", \"angio-oedema\"]", "status": "ok"}
+{"id": "bc5cdr_test_02887", "raw": "[\"Lorazepam\"]", "status": "ok"}
+{"id": "bc5cdr_test_02889", "raw": "[\"myoclonus\", \"lorazepam\"]", "status": "ok"}
+{"id": "bc5cdr_test_02892", "raw": "[\"cardiopulmonary resuscitation\", \"acute cardiomyopathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_02898", "raw": "[\"cardiac arrest\"]", "status": "ok"}
+{"id": "bc5cdr_test_02900", "raw": "[\"acute myocardial dysfunction\"]", "status": "ok"}
+{"id": "bc5cdr_test_02904", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02911", "raw": "[\"clonidine\", \"verapamil\"]", "status": "ok"}
+{"id": "bc5cdr_test_02920", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02925", "raw": "[\"S-312\", \"S-312-d\", \"S-312-l\", \"L - type calcium channel antagonists\", \"audiogenic tonic convulsions\", \"DBA / 2 mice\"]", "status": "ok"}
+{"id": "bc5cdr_test_02927", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02933", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02936", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02937", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02942", "raw": "[\"S-312-d\", \"human epilepsy\"]", "status": "ok"}
+{"id": "bc5cdr_test_02943", "raw": "[\"sumatriptan\"]", "status": "ok"}
+{"id": "bc5cdr_test_02956", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_02959", "raw": "[\"cocaine\", \"diazepam\"]", "status": "ok"}
+{"id": "bc5cdr_test_02962", "raw": "[\"seizures\", \"death\"]", "status": "ok"}
+{"id": "bc5cdr_test_02967", "raw": "[\"gentamicin\", \"GM\"]", "status": "ok"}
+{"id": "bc5cdr_test_02978", "raw": "[\"Isoproterenol\"]", "status": "ok"}
+{"id": "bc5cdr_test_02996", "raw": "[\"AVP\"]", "status": "ok"}
+{"id": "bc5cdr_test_03005", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03008", "raw": "[\"refractory rejection\", \"maintenance steroids\"]", "status": "ok"}
+{"id": "bc5cdr_test_03017", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03020", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03023", "raw": "[\"citalopram\"]", "status": "ok"}
+{"id": "bc5cdr_test_03024", "raw": "[\"cognitive disorders\", \"delirium\", \"SSRIs\"]", "status": "ok"}
+{"id": "bc5cdr_test_03032", "raw": "[\"TNF\", \"PAF\", \"septic shock\", \"adult respiratory distress syndrome\", \"Ara-C\"]", "status": "ok"}
+{"id": "bc5cdr_test_03041", "raw": "[\"clentiazem\"]", "status": "ok"}
+{"id": "bc5cdr_test_03043", "raw": "[\"clentiazem\", \"epinephrine\", \"cardiac injury\"]", "status": "ok"}
+{"id": "bc5cdr_test_03044", "raw": "[\"Cocaine\", \"myocardial ischemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03045", "raw": "[\"myocardial ischemia\", \"cocaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03047", "raw": "[\"Doxorubicin\", \"cardiotoxicity\", \"ECG\"]", "status": "ok"}
+{"id": "bc5cdr_test_03051", "raw": "[\"ECG\"]", "status": "ok"}
+{"id": "bc5cdr_test_03076", "raw": "[\"bupivacaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03083", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03085", "raw": "[\"bupivacaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03096", "raw": "[\"pamidronate\", \"hydrocortisone\"]", "status": "ok"}
+{"id": "bc5cdr_test_03101", "raw": "[\"estrogen\"]", "status": "ok"}
+{"id": "bc5cdr_test_03104", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03124", "raw": "[\"neuronal nitric oxide synthase\", \"NOS\"]", "status": "ok"}
+{"id": "bc5cdr_test_03131", "raw": "[\"CYP\", \"NOS\"]", "status": "ok"}
+{"id": "bc5cdr_test_03140", "raw": "[\"nifedipine\", \"CD-832\", \"ST - segment elevation\"]", "status": "ok"}
+{"id": "bc5cdr_test_03143", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03146", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03147", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03151", "raw": "[\"recombinant human insulin - like growth factor - I\", \"puromycin aminonucleoside nephropathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_03152", "raw": "[\"recombinant hGH\", \"puromycin aminonucleoside\", \"PAN\", \"nephropathy\", \"glomerular disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_03153", "raw": "[\"IGF\", \"PAN nephropathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_03155", "raw": "[\"rhIGF - I\"]", "status": "ok"}
+{"id": "bc5cdr_test_03167", "raw": "[\"rhIGF - I\", \"IGF - I\", \"GH\"]", "status": "ok"}
+{"id": "bc5cdr_test_03175", "raw": "[\"nefiracetam\", \"apomorphine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03178", "raw": "[\"Human corticotropin - releasing hormone\", \"thyrotropin - releasing hormone\", \"hypercapnic ventilatory response\"]", "status": "ok"}
+{"id": "bc5cdr_test_03181", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03183", "raw": "[\"CO2\"]", "status": "ok"}
+{"id": "bc5cdr_test_03185", "raw": "[\"9 % NaCl\"]", "status": "ok"}
+{"id": "bc5cdr_test_03191", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03202", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03204", "raw": "[\"HBV DNA\"]", "status": "ok"}
+{"id": "bc5cdr_test_03205", "raw": "[\"hepatitis B e antigen\", \"aminotransferase\"]", "status": "ok"}
+{"id": "bc5cdr_test_03211", "raw": "[\"venous thromboembolism\", \"oral contraceptives\", \"OCs\", \"gestodene\", \"desogestrel\", \"second - generation progestagens\"]", "status": "ok"}
+{"id": "bc5cdr_test_03226", "raw": "[\"VTE\", \"third-generation OCs\", \"second-generation OCs\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_03234", "raw": "[\"desogestrel\", \"ethinyloestradiol\"]", "status": "ok"}
+{"id": "bc5cdr_test_03236", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03245", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03248", "raw": "[\"Scopolamine\", \"pentobarbital\", \"pilocarpine\", \"MK-801\"]", "status": "ok"}
+{"id": "bc5cdr_test_03249", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03260", "raw": "[\"TFL\", \"neutropenia\", \"granulocyte colony-stimulating factor\", \"neutropenia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03263", "raw": "[\"paclitaxel\"]", "status": "ok"}
+{"id": "bc5cdr_test_03266", "raw": "[\"torsades de pointes\", \"d,l-sotalol\", \"ventricular tachyarrhythmias\"]", "status": "ok"}
+{"id": "bc5cdr_test_03267", "raw": "[\"coronary artery disease\", \"dilated cardiomyopathy\", \"d,l-sotalol\", \"ventricular tachycardia\", \"ventricular fibrillation\", \"ventricular tachyarrhythmia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03286", "raw": "[\"hyperprolactinemia\", \"dopamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03291", "raw": "[\"Hyperprolactinemia\", \"haloperidol\", \"dopamine receptor antagonist\", \"Palkovits\"]", "status": "ok"}
+{"id": "bc5cdr_test_03295", "raw": "[\"DA\", \"norepinephrine\", \"NE\", \"serotonin\", \"5-HT\", \"5-hydroxyindoleacetic acid\", \"5-HIAA\", \"arcuate nucleus\", \"AN\", \"medial preoptic area\", \"MPA\", \"caudate putamen\", \"CP\", \"substantia nigra\", \"SN\", \"zona incerta\", \"ZI\", \"hyperprolactinemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03302", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03304", "raw": "[\"acute renal failure\", \"acute promyelocytic leukemia\", \"APL\", \"all-trans-retinoic acid\", \"ATRA\", \"tranexamic acid\"]", "status": "ok"}
+{"id": "bc5cdr_test_03317", "raw": "[\"NSAIDs\"]", "status": "ok"}
+{"id": "bc5cdr_test_03320", "raw": "[\"CO2\", \"nasal mucosa\", \"dry air\", \"temperature\", \"humidity\", \"flow rate\", \"22 degrees C\", \"relative humidity\", \"145 ml\"]", "status": "ok"}
+{"id": "bc5cdr_test_03325", "raw": "[\"NSAID\"]", "status": "ok"}
+{"id": "bc5cdr_test_03342", "raw": "[\"polyuria\", \"polydipsia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03347", "raw": "[\"cocaine\", \"LV\"]", "status": "ok"}
+{"id": "bc5cdr_test_03357", "raw": "[\"heparin - induced thrombocytopenia\", \"heparin - associated osteoporosis\", \"eosinophilia\", \"skin reactions\", \"allergic reactions\", \"alopecia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03365", "raw": "[\"sumatriptan\"]", "status": "ok"}
+{"id": "bc5cdr_test_03368", "raw": "[\"sumatriptan\"]", "status": "ok"}
+{"id": "bc5cdr_test_03370", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03376", "raw": "[\"dyskinesias\", \"pallidotomies\", \"Gamma Knife\", \"radiofrequency\"]", "status": "ok"}
+{"id": "bc5cdr_test_03394", "raw": "[\"BS\", \"EE\"]", "status": "ok"}
+{"id": "bc5cdr_test_03397", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03398", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03400", "raw": "[\"CYP7A\", \"EE\", \"CYP27\"]", "status": "ok"}
+{"id": "bc5cdr_test_03401", "raw": "[\"CYP7A\", \"EE\", \"CYP27\"]", "status": "ok"}
+{"id": "bc5cdr_test_03404", "raw": "[\"BS\"]", "status": "ok"}
+{"id": "bc5cdr_test_03414", "raw": "[\"hypertensive state\", \"cyclosporin A\"]", "status": "ok"}
+{"id": "bc5cdr_test_03416", "raw": "[\"cyclosporin A\", \"nifedipine\", \"blood urea nitrogen\", \"gingival hyperplasia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03417", "raw": "[\"sustained - release nifedipine\", \"hypertensive\", \"psoriatic\", \"cyclosporin A\", \"gingival hyperplasia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03420", "raw": "[\"dobutamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03422", "raw": "[\"Dubutamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03423", "raw": "[\"radiographic contrast media\"]", "status": "ok"}
+{"id": "bc5cdr_test_03426", "raw": "[\"dyspnea\", \"loss of consciousness\", \"macro-papular rash\", \"generalised sensation of heat\", \"persistent pain\", \"macro - papular reaction\"]", "status": "ok"}
+{"id": "bc5cdr_test_03435", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03438", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03441", "raw": "[\"plasma ammonium levels\", \"mental status\"]", "status": "ok"}
+{"id": "bc5cdr_test_03442", "raw": "[\"hyperammonemic encephalopathy\", \"5-FU\"]", "status": "ok"}
+{"id": "bc5cdr_test_03445", "raw": "[\"quinine\", \"4-aminopyridine\", \"morphine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03454", "raw": "[\"quinine\", \"4-aminopyridine\", \"K (+)- channels\", \"morphine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03457", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03458", "raw": "[\"Nociceptin\", \"orphanin FQ\", \"ORL1\", \"nocistatin\"]", "status": "ok"}
+{"id": "bc5cdr_test_03465", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03467", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03475", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03486", "raw": "[\"apoptosis\", \"remoxipride\", \"HL60\", \"CD34 +/ CD19 - human bone marrow progenitor cells\", \"remoxipride - induced aplastic anemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03489", "raw": "[\"Hoechst 33342\", \"propidium iodide\"]", "status": "ok"}
+{"id": "bc5cdr_test_03490", "raw": "[\"HL60\", \"HBMP\"]", "status": "ok"}
+{"id": "bc5cdr_test_03492", "raw": "[\"NCQ436\", \"NCQ344\", \"apoptosis\", \"necrosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_03494", "raw": "[\"benzene\", \"catechol\", \"hydroquinone\", \"phenol\"]", "status": "ok"}
+{"id": "bc5cdr_test_03500", "raw": "[\"catalepsy\", \"haloperidol\"]", "status": "ok"}
+{"id": "bc5cdr_test_03504", "raw": "[\"Nitric oxide\", \"dopaminergic neurotransmission\", \"striatum\"]", "status": "ok"}
+{"id": "bc5cdr_test_03527", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03531", "raw": "[\"dobutamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03532", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03536", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03555", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03556", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03565", "raw": "[\"heparin\"]", "status": "ok"}
+{"id": "bc5cdr_test_03567", "raw": "[\"heparin - induced thrombocytopenia\", \"heparin - associated osteoporosis\", \"eosinophilia\", \"skin reactions\", \"allergic reactions\", \"alopecia\", \"transaminasemia\", \"hyperkalemia\", \"hypoaldosteronism\", \"priapism\"]", "status": "ok"}
+{"id": "bc5cdr_test_03572", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03589", "raw": "[\"D-AmB\", \"NS - 718\"]", "status": "ok"}
+{"id": "bc5cdr_test_03598", "raw": "[\"nephrostomy tube\", \"ureteral lithiasis\", \"single functional kidney\"]", "status": "ok"}
+{"id": "bc5cdr_test_03605", "raw": "[\"dronedarone\", \"amiodarone\", \"myocardial infarction\"]", "status": "ok"}
+{"id": "bc5cdr_test_03615", "raw": "[\"ovarian or fallopian tube cancers\", \"primary peritoneal carcinoma\", \"platinum\", \"paclitaxel\", \"liposomal doxorubicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_03623", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03626", "raw": "[\"bipolar disorder\", \"olanzapine\", \"Young - Mania Rating Scale\"]", "status": "ok"}
+{"id": "bc5cdr_test_03637", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03638", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03641", "raw": "[\"Olanzapine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03642", "raw": "[\"tropicamide\"]", "status": "ok"}
+{"id": "bc5cdr_test_03643", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03645", "raw": "[\"high - contrast visual acuity\", \"low - contrast visual acuity\", \"Pelli - Robson contrast threshold\", \"Goldmann perimetry\", \"Useful Field of View\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_03648", "raw": "[\"LCVA\", \"CT\", \"RT\"]", "status": "ok"}
+{"id": "bc5cdr_test_03654", "raw": "[\"vitamin A\"]", "status": "ok"}
+{"id": "bc5cdr_test_03656", "raw": "[\"urinary stress incontinence\"]", "status": "ok"}
+{"id": "bc5cdr_test_03659", "raw": "[\"Methoxamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03664", "raw": "[\"angiotensin-converting enzyme\", \"ACE\", \"chronic heart failure\", \"CHF\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_03669", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03671", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03674", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03678", "raw": "[\"renal dysfunction\", \"hyperkalemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03691", "raw": "[\"CE\", \"cocaine\", \"ethanol\"]", "status": "ok"}
+{"id": "bc5cdr_test_03699", "raw": "[\"Cocaine\", \"ethanol\"]", "status": "ok"}
+{"id": "bc5cdr_test_03710", "raw": "[\"MPO - ANCA\", \"vasculitis\", \"PTU\", \"Graves' disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_03714", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03716", "raw": "[\"MPO - ANCA\"]", "status": "ok"}
+{"id": "bc5cdr_test_03719", "raw": "[\"MPO - ANCA\"]", "status": "ok"}
+{"id": "bc5cdr_test_03724", "raw": "[\"PTU\", \"MPO - ANCA\", \"vasculitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_03731", "raw": "[\"coronary artery\", \"myocardial disease\", \"cocaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03733", "raw": "[\"myocardial infarction\", \"isoproterenol\", \"Picrorrhiza kurroa rhizomes and roots\", \"PK\"]", "status": "ok"}
+{"id": "bc5cdr_test_03751", "raw": "[\"cocaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03754", "raw": "[\"subependymal cysts\", \"cocaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03755", "raw": "[\"subependymal cyst formation\", \"cocaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03757", "raw": "[\"thalidomide\"]", "status": "ok"}
+{"id": "bc5cdr_test_03759", "raw": "[\"sensory nerve action potentials\", \"SNAPs\"]", "status": "ok"}
+{"id": "bc5cdr_test_03772", "raw": "[\"h - SOD1\", \"C57BL / 6 - TgN [ SOD1 ] 3Cje\"]", "status": "ok"}
+{"id": "bc5cdr_test_03774", "raw": "[\"Auditory thresholds\", \"evoked auditory brain stem responses\"]", "status": "ok"}
+{"id": "bc5cdr_test_03775", "raw": "[\"kanamycin\", \"saline\"]", "status": "ok"}
+{"id": "bc5cdr_test_03784", "raw": "[\"Anxiety\"]", "status": "ok"}
+{"id": "bc5cdr_test_03788", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03819", "raw": "[\"ofloxacin\"]", "status": "ok"}
+{"id": "bc5cdr_test_03824", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03826", "raw": "[\"antibio mania\"]", "status": "ok"}
+{"id": "bc5cdr_test_03827", "raw": "[\"Levodopa\", \"Parkinson's disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_03833", "raw": "[\"myometrial cells\", \"nitric oxide\", \"glyceryl trinitrate\", \"GTN\", \"diclofenac\", \"DCF\", \"primary dysmenorrhea\"]", "status": "ok"}
+{"id": "bc5cdr_test_03852", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03853", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03857", "raw": "[\"Temocapril\", \"angiotensin converting enzyme inhibitor\", \"puromycin aminonucleoside nephrosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_03861", "raw": "[\"systolic blood pressure ( BP )\", \"urinary protein excretion\", \"renal histopathological findings\", \"morphometric image analysis\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_03862", "raw": "[\"BP\", \"temocapril\"]", "status": "ok"}
+{"id": "bc5cdr_test_03863", "raw": "[\"Urinary protein excretion\"]", "status": "ok"}
+{"id": "bc5cdr_test_03867", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03872", "raw": "[\"temocapril\", \"PAN neprotic\"]", "status": "ok"}
+{"id": "bc5cdr_test_03877", "raw": "[\"hypoxaemia\", \"ibuprofen\"]", "status": "ok"}
+{"id": "bc5cdr_test_03883", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03896", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03903", "raw": "[\"5-fluorouracil\", \"5-FU\", \"folinic acid\", \"FA\", \"advanced gastric cancer\", \"AGC\"]", "status": "ok"}
+{"id": "bc5cdr_test_03904", "raw": "[\"5-FU\", \"FA\", \"mitomycin C\", \"MMC\", \"ELF\", \"FAM\", \"FAMTX\"]", "status": "ok"}
+{"id": "bc5cdr_test_03905", "raw": "[\"MMC\", \"5-FU\", \"FA\", \"MMC\"]", "status": "ok"}
+{"id": "bc5cdr_test_03907", "raw": "[\"MMC\"]", "status": "ok"}
+{"id": "bc5cdr_test_03916", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03924", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03925", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03941", "raw": "[\"indinavir\"]", "status": "ok"}
+{"id": "bc5cdr_test_03943", "raw": "[\"indinavir\", \"human immunodeficiency virus\", \"indinavir\"]", "status": "ok"}
+{"id": "bc5cdr_test_03947", "raw": "[\"persistent sterile leukocyturia\", \"urine albumin / creatinine ratio\", \"microscopic hematuria\"]", "status": "ok"}
+{"id": "bc5cdr_test_03949", "raw": "[\"serum creatinine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03950", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_03959", "raw": "[\"Indinavir\", \"nephrotoxicity\", \"leukocyturia\"]", "status": "ok"}
+{"id": "bc5cdr_test_03980", "raw": "[\"nicergoline\"]", "status": "ok"}
+{"id": "bc5cdr_test_03982", "raw": "[\"nicergoline\", \"AIN\"]", "status": "ok"}
+{"id": "bc5cdr_test_03984", "raw": "[\"chronic renal failure\", \"NMS\", \"risperidone\", \"levomepromazine\"]", "status": "ok"}
+{"id": "bc5cdr_test_03991", "raw": "[\"TTC\"]", "status": "ok"}
+{"id": "bc5cdr_test_03996", "raw": "[\"oxidative stress\", \"mitochondrial dysfunction\"]", "status": "ok"}
+{"id": "bc5cdr_test_04002", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04004", "raw": "[\"Mitochondrial calcium - loading capacity\", \"NADH - dehydrogenase\", \"doxorubicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04008", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04015", "raw": "[\"adenosine receptor agonists\", \"adenosine receptor antagonists\", \"cocaine\", \"amphetamine\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_04016", "raw": "[\"adenosine receptor agonists\", \"locomotor activity\"]", "status": "ok"}
+{"id": "bc5cdr_test_04029", "raw": "[\"bradyarrhythmia\", \"amiodarone\", \"ventricular arrhythmias\"]", "status": "ok"}
+{"id": "bc5cdr_test_04030", "raw": "[\"AF\", \"myocardial infarction\", \"MI\"]", "status": "ok"}
+{"id": "bc5cdr_test_04035", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04036", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04042", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04043", "raw": "[\"Digoxin\", \"pacemaker\"]", "status": "ok"}
+{"id": "bc5cdr_test_04050", "raw": "[\"Nonsteroidal anti-inflammatory drug\", \"cystitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_04051", "raw": "[\"tiaprofenic acid\", \"indomethacin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04057", "raw": "[\"lanthanum nitrate\"]", "status": "ok"}
+{"id": "bc5cdr_test_04058", "raw": "[\"mast cell counts\"]", "status": "ok"}
+{"id": "bc5cdr_test_04059", "raw": "[\"interstitial cystitis\", \"Indomethacin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04068", "raw": "[\"PSA\", \"bFGF\", \"VEGF\"]", "status": "ok"}
+{"id": "bc5cdr_test_04072", "raw": "[\"thalidomide\", \"peripheral neuropathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_04076", "raw": "[\"grand mal seizures\", \"levobupivacaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04077", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04083", "raw": "[\"beta - adrenergic antagonist medications\", \"levobupivacaine\", \"epinephrine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04084", "raw": "[\"levobupivacaine\", \"racemic bupivacaine\", \"convulsions\"]", "status": "ok"}
+{"id": "bc5cdr_test_04108", "raw": "[\"KCN\"]", "status": "ok"}
+{"id": "bc5cdr_test_04115", "raw": "[\"tumor necrosis factor - alpha\", \"interferon - gamma\"]", "status": "ok"}
+{"id": "bc5cdr_test_04125", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04134", "raw": "[\"subthalamic nucleus\", \"Parkinson's disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_04136", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04152", "raw": "[\"Eyes\"]", "status": "ok"}
+{"id": "bc5cdr_test_04154", "raw": "[\"lipophages\", \"fat cells\", \"fat necrosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_04161", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04164", "raw": "[\"diabetes mellitus\", \"glaucoma\"]", "status": "ok"}
+{"id": "bc5cdr_test_04166", "raw": "[\"diabetes mellitus\", \"glaucoma\"]", "status": "ok"}
+{"id": "bc5cdr_test_04188", "raw": "[\"thrombophlebitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_04195", "raw": "[\"cardiac adverse reactions\", \"vinorelbine\", \"VNR\"]", "status": "ok"}
+{"id": "bc5cdr_test_04228", "raw": "[\"Vigabatrin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04231", "raw": "[\"rosaceiform dermatitis\", \"tacrolimus\"]", "status": "ok"}
+{"id": "bc5cdr_test_04234", "raw": "[\"Demodex mites\"]", "status": "ok"}
+{"id": "bc5cdr_test_04243", "raw": "[\"MRI\", \"MA\"]", "status": "ok"}
+{"id": "bc5cdr_test_04251", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04258", "raw": "[\"Amiodarone\", \"hepatotoxicity\"]", "status": "ok"}
+{"id": "bc5cdr_test_04260", "raw": "[\"Amiodarone\", \"hepatomegaly\", \"hepatocyte microvesicular lipid accumulation\", \"triglycerides\", \"glucose\"]", "status": "ok"}
+{"id": "bc5cdr_test_04266", "raw": "[\"amiodarone\", \"PPARalpha\"]", "status": "ok"}
+{"id": "bc5cdr_test_04269", "raw": "[\"Niacin extended-release/lovastatin\", \"primary hypercholesterolemia\", \"mixed dyslipidemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_04270", "raw": "[\"niacin\", \"lovastatin\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_04274", "raw": "[\"liver transaminases\", \"myopathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_04276", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04284", "raw": "[\"myocardial marker enzymes\"]", "status": "ok"}
+{"id": "bc5cdr_test_04287", "raw": "[\"postoperative anxiety\", \"droperidol\", \"patient - controlled analgesia\"]", "status": "ok"}
+{"id": "bc5cdr_test_04290", "raw": "[\"droperidol\"]", "status": "ok"}
+{"id": "bc5cdr_test_04293", "raw": "[\"droperidol\"]", "status": "ok"}
+{"id": "bc5cdr_test_04296", "raw": "[\"diabetes insipidus\"]", "status": "ok"}
+{"id": "bc5cdr_test_04297", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04301", "raw": "[\"lithium-induced nephrogenic DI\", \"neurogenic DI\"]", "status": "ok"}
+{"id": "bc5cdr_test_04307", "raw": "[\"ribavirin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04309", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04315", "raw": "[\"adriamycin\", \"cardiac mitochondrial injury\"]", "status": "ok"}
+{"id": "bc5cdr_test_04321", "raw": "[\"3NT\"]", "status": "ok"}
+{"id": "bc5cdr_test_04328", "raw": "[\"nifekalant\", \"sotalol\", \"ST elevation\"]", "status": "ok"}
+{"id": "bc5cdr_test_04335", "raw": "[\"trazodone\", \"dexamphetamine\", \"apomorphine\", \"haloperidol\", \"apomorphine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04337", "raw": "[\"ergometrine\", \"WDS\", \"fluoxetine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04340", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04343", "raw": "[\"apomorphine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04353", "raw": "[\"trazodone\", \"5-HT 2A\", \"5-HT 2C\"]", "status": "ok"}
+{"id": "bc5cdr_test_04362", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04368", "raw": "[\"nuclear factor - kappaB\", \"gentamicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04371", "raw": "[\"gentamicin\", \"PDTC\"]", "status": "ok"}
+{"id": "bc5cdr_test_04376", "raw": "[\"Gentamicin\", \"plasma creatinine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04386", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04390", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04406", "raw": "[\"olanzapine\", \"risperidone\"]", "status": "ok"}
+{"id": "bc5cdr_test_04426", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04428", "raw": "[\"atrial fibrillation\", \"warfarin\", \"major hemorrhage\", \"stroke\"]", "status": "ok"}
+{"id": "bc5cdr_test_04446", "raw": "[\"Celecoxib\", \"COX\"]", "status": "ok"}
+{"id": "bc5cdr_test_04448", "raw": "[\"hypersensitivity\", \"P\", \"N\", \"NSAIDs\"]", "status": "ok"}
+{"id": "bc5cdr_test_04452", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04454", "raw": "[\"erythema\", \"rush\", \"urticaria - angioedema\"]", "status": "ok"}
+{"id": "bc5cdr_test_04458", "raw": "[\"CE\", \"NSAIDs\"]", "status": "ok"}
+{"id": "bc5cdr_test_04459", "raw": "[\"CE\", \"P\", \"N\"]", "status": "ok"}
+{"id": "bc5cdr_test_04466", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04476", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04482", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04484", "raw": "[\"ESRD\", \"aspirin\", \"vascular nephropathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_04493", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04494", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04498", "raw": "[\"GAP43\", \"MFS\", \"pilocarpine\", \"CHX\"]", "status": "ok"}
+{"id": "bc5cdr_test_04511", "raw": "[\"nicotine\", \"caffeine\", \"pentylenetetrazole\"]", "status": "ok"}
+{"id": "bc5cdr_test_04515", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04521", "raw": "[\"Nicotine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04526", "raw": "[\"locomotor activity\"]", "status": "ok"}
+{"id": "bc5cdr_test_04531", "raw": "[\"cardiovascular disease\", \"osteoporosis\", \"dementia\"]", "status": "ok"}
+{"id": "bc5cdr_test_04558", "raw": "[\"hepatocellular pattern of damage\"]", "status": "ok"}
+{"id": "bc5cdr_test_04569", "raw": "[\"d-ribose\", \"adriamycin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04572", "raw": "[\"D-ribose\", \"ADR\"]", "status": "ok"}
+{"id": "bc5cdr_test_04574", "raw": "[\"vancomycin\", \"VCM\", \"reactive oxygen species\", \"ROS\", \"erdosteine\", \"kidney tissue\", \"VCM\"]", "status": "ok"}
+{"id": "bc5cdr_test_04584", "raw": "[\"VCM\", \"nephrotoxicity\", \"erdosteine\", \"kidney damage\"]", "status": "ok"}
+{"id": "bc5cdr_test_04585", "raw": "[\"domperidone\", \"mirtazapine\", \"restless legs syndrome\", \"RLS\", \"levodopa\", \"dopamine agonists\", \"dopamine D2 receptor antagonists\"]", "status": "ok"}
+{"id": "bc5cdr_test_04592", "raw": "[\"coronary arterial disease\"]", "status": "ok"}
+{"id": "bc5cdr_test_04594", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04599", "raw": "[\"Ischaemic coronary arteriosclerosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_04619", "raw": "[\"monoHER\", \"DOX\"]", "status": "ok"}
+{"id": "bc5cdr_test_04624", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04636", "raw": "[\"DOX\"]", "status": "ok"}
+{"id": "bc5cdr_test_04648", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04649", "raw": "[\"QT prolongation\"]", "status": "ok"}
+{"id": "bc5cdr_test_04654", "raw": "[\"serum potassium concentration\", \"ECG\", \"Bpd\"]", "status": "ok"}
+{"id": "bc5cdr_test_04662", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04663", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04667", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04671", "raw": "[\"long QT syndrome\", \"methadone\"]", "status": "ok"}
+{"id": "bc5cdr_test_04684", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04692", "raw": "[\"endothelin - 1 ( ET - 1 )\", \"sympathetic nervous system\", \"tissue oxidative stress\"]", "status": "ok"}
+{"id": "bc5cdr_test_04701", "raw": "[\"NO\"]", "status": "ok"}
+{"id": "bc5cdr_test_04702", "raw": "[\"DRD2\", \"chlorpromazine\", \"extrapyramidal syndrome\", \"schizophrenic\"]", "status": "ok"}
+{"id": "bc5cdr_test_04715", "raw": "[\"pilocarpine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04718", "raw": "[\"dopaminergic\"]", "status": "ok"}
+{"id": "bc5cdr_test_04748", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04758", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04759", "raw": "[\"picrotoxin\"]", "status": "ok"}
+{"id": "bc5cdr_test_04764", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04775", "raw": "[\"sulfhydryl ( SH ) groups\"]", "status": "ok"}
+{"id": "bc5cdr_test_04779", "raw": "[\"CAA\", \"hRPTEC\"]", "status": "ok"}
+{"id": "bc5cdr_test_04791", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04794", "raw": "[\"status epilepticus\"]", "status": "ok"}
+{"id": "bc5cdr_test_04803", "raw": "[\"galantamine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04804", "raw": "[\"Aberrant Behavior Checklist\", \"Conners ' Parent Rating Scale - Revised\", \"Children ' s Psychiatric Rating Scale\", \"Clinical Global Impressions scale\"]", "status": "ok"}
+{"id": "bc5cdr_test_04809", "raw": "[\"galantamine\", \"autism\", \"aggression\", \"behavioral dyscontrol\", \"inattention\"]", "status": "ok"}
+{"id": "bc5cdr_test_04813", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04831", "raw": "[\"risperidone\"]", "status": "ok"}
+{"id": "bc5cdr_test_04835", "raw": "[\"olanzapine\", \"risperidone\"]", "status": "ok"}
+{"id": "bc5cdr_test_04841", "raw": "[\"risperidone\"]", "status": "ok"}
+{"id": "bc5cdr_test_04842", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04858", "raw": "[\"hydroxychloroquine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04870", "raw": "[\"hydroxychloroquine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04877", "raw": "[\"cardiotoxicity\"]", "status": "ok"}
+{"id": "bc5cdr_test_04884", "raw": "[\"aspirin\", \"AMI\", \"GI\", \"acetaminophen\", \"rofecoxib\"]", "status": "ok"}
+{"id": "bc5cdr_test_04886", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04887", "raw": "[\"celecoxib\"]", "status": "ok"}
+{"id": "bc5cdr_test_04888", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04901", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04903", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04916", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04925", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04930", "raw": "[\"quinine\", \"electrocardiography\", \"ECG\", \"premature ventricular contraction\", \"PVC\", \"sinoatrial block\", \"U wave\"]", "status": "ok"}
+{"id": "bc5cdr_test_04931", "raw": "[\"lidocaine\", \"dextrose\", \"potassium aspartate\"]", "status": "ok"}
+{"id": "bc5cdr_test_04932", "raw": "[\"Quinine\", \"sulfate quinine\"]", "status": "ok"}
+{"id": "bc5cdr_test_04936", "raw": "[\"Quinine\", \"quinidine\", \"arrhythmia\", \"multiple PVC\"]", "status": "ok"}
+{"id": "bc5cdr_test_04941", "raw": "[\"penicillamine\", \"lichenoid dermatitis\", \"zinc acetate\"]", "status": "ok"}
+{"id": "bc5cdr_test_04947", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04954", "raw": "[\"acute encephalopathy\", \"cerebral vasospasm\", \"PEG-asparaginase\", \"cytarabine\", \"acute lymphoblastic leukemia\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_04960", "raw": "[\"hypertension\", \"anti - hypertensive\"]", "status": "ok"}
+{"id": "bc5cdr_test_04967", "raw": "[\"MSDBP\", \"MSSBP\"]", "status": "ok"}
+{"id": "bc5cdr_test_04976", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04977", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04983", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_04985", "raw": "[\"hypokalemia\", \"VAL\", \"HCTZ\"]", "status": "ok"}
+{"id": "bc5cdr_test_04990", "raw": "[\"VAL / HCTZ\", \"VAL / HCTZ\", \"HCTZ\", \"BP\"]", "status": "ok"}
+{"id": "bc5cdr_test_04995", "raw": "[\"Pb\"]", "status": "ok"}
+{"id": "bc5cdr_test_04998", "raw": "[\"chelating agent\", \"Pb\"]", "status": "ok"}
+{"id": "bc5cdr_test_05003", "raw": "[\"PD\", \"MDP\", \"major depression\", \"MD\"]", "status": "ok"}
+{"id": "bc5cdr_test_05004", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05011", "raw": "[\"PD\", \"MD\"]", "status": "ok"}
+{"id": "bc5cdr_test_05012", "raw": "[\"panic attack\", \"caffeine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05014", "raw": "[\"panic attacks\", \"PD\", \"MDP\", \"hyperreactivity\", \"oral caffeine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05017", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05019", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05032", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05057", "raw": "[\"plasma electrolyte\", \"ammonia\", \"leukocytosis\"]", "status": "ok"}
+{"id": "bc5cdr_test_05065", "raw": "[\"transient ipsilateral vocal cord paralysis\", \"carotid endarterectomy\"]", "status": "ok"}
+{"id": "bc5cdr_test_05068", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05083", "raw": "[\"melatonin\", \"BCNU\"]", "status": "ok"}
+{"id": "bc5cdr_test_05086", "raw": "[\"cerebella\", \"BCNU\"]", "status": "ok"}
+{"id": "bc5cdr_test_05087", "raw": "[\"TUNEL\", \"nestin\", \"BCNU\", \"glial fibrillary acidic protein\", \"synaptophysin\", \"transforming growth factor beta1\", \"melatonin\"]", "status": "ok"}
+{"id": "bc5cdr_test_05088", "raw": "[\"Malondialdehyde\", \"BCNU\", \"melatonin\"]", "status": "ok"}
+{"id": "bc5cdr_test_05095", "raw": "[\"MIP synthase\", \"lithium\", \"pilocarpine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05107", "raw": "[\"tubular basement membrane\", \"IgG\", \"C3\"]", "status": "ok"}
+{"id": "bc5cdr_test_05122", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05134", "raw": "[\"bupivacaine\", \"lidocaine\", \"prostaglandin E2\", \"cyclooxygenase\"]", "status": "ok"}
+{"id": "bc5cdr_test_05137", "raw": "[\"lidocaine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05139", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05141", "raw": "[\"bupivacaine\", \"rofecoxib\"]", "status": "ok"}
+{"id": "bc5cdr_test_05151", "raw": "[\"p75 ( NTR )- immunoreactive (- IR ) cells\", \"lumbosacral dorsal root ganglia ( DRG )\"]", "status": "ok"}
+{"id": "bc5cdr_test_05152", "raw": "[\"CYP - induced cystitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_05160", "raw": "[\"Azathioprine\", \"erythrocyte\"]", "status": "ok"}
+{"id": "bc5cdr_test_05162", "raw": "[\"azathioprine\", \"anemia\", \"bone marrow suppression\"]", "status": "ok"}
+{"id": "bc5cdr_test_05173", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05176", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05177", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05178", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05179", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05183", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05186", "raw": "[\"systolic blood pressures\"]", "status": "ok"}
+{"id": "bc5cdr_test_05191", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05195", "raw": "[\"zidovudine\", \"AZT\", \"3TC\", \"NVP\"]", "status": "ok"}
+{"id": "bc5cdr_test_05198", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05201", "raw": "[\"CD4\", \"alanine aminotransferase\"]", "status": "ok"}
+{"id": "bc5cdr_test_05202", "raw": "[\"CD4\", \"lactic acidosis\", \"immune reconstitution syndrome\"]", "status": "ok"}
+{"id": "bc5cdr_test_05209", "raw": "[\"CLE\", \"thalidomide\"]", "status": "ok"}
+{"id": "bc5cdr_test_05218", "raw": "[\"thalidomide\"]", "status": "ok"}
+{"id": "bc5cdr_test_05220", "raw": "[\"Amiodarone\"]", "status": "ok"}
+{"id": "bc5cdr_test_05221", "raw": "[\"valvular heart disease\", \"lung mass\"]", "status": "ok"}
+{"id": "bc5cdr_test_05227", "raw": "[\"membranous glomerulonephritis\"]", "status": "ok"}
+{"id": "bc5cdr_test_05229", "raw": "[\"coronary artery disease\", \"sulphonylurea\", \"type 2 diabetes\"]", "status": "ok"}
+{"id": "bc5cdr_test_05233", "raw": "[\"CAD\"]", "status": "ok"}
+{"id": "bc5cdr_test_05244", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05245", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05246", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05250", "raw": "[\"glimepiride\"]", "status": "ok"}
+{"id": "bc5cdr_test_05251", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05252", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05276", "raw": "[\"losartan\", \"ADR nephropathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_05283", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05299", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05308", "raw": "[\"aprotinin\", \"tranexamic acid\"]", "status": "ok"}
+{"id": "bc5cdr_test_05312", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05316", "raw": "[\"isoprenaline\", \"(-)- propranolol\", \"(+)- Propranolol\"]", "status": "unaligned"}
+{"id": "bc5cdr_test_05318", "raw": "[\"propranolol\", \"atrial muscle\"]", "status": "ok"}
+{"id": "bc5cdr_test_05328", "raw": "[\"(+)-propranolol\", \"PR interval\", \"electrocardiogram\"]", "status": "ok"}
+{"id": "bc5cdr_test_05331", "raw": "[\"propranolol\", \"ventricular tachycardia\", \"ouabain\"]", "status": "ok"}
+{"id": "bc5cdr_test_05341", "raw": "[\"GBM\"]", "status": "ok"}
+{"id": "bc5cdr_test_05354", "raw": "[\"Controlled hypotension\", \"laryngeal mask\", \"remifentanil\"]", "status": "ok"}
+{"id": "bc5cdr_test_05362", "raw": "[\"Carbimazole\", \"ANCA positive vasculitis\"]", "status": "ok"}
+{"id": "bc5cdr_test_05368", "raw": "[\"myositis\"]", "status": "ok"}
+{"id": "bc5cdr_test_05374", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05379", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05382", "raw": "[\"myocardial infarctions\", \"ischemic strokes\"]", "status": "ok"}
+{"id": "bc5cdr_test_05387", "raw": "[\"aspirin\", \"CVD\"]", "status": "ok"}
+{"id": "bc5cdr_test_05398", "raw": "[\"Argatroban\"]", "status": "ok"}
+{"id": "bc5cdr_test_05408", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05424", "raw": "[\"methadone\"]", "status": "ok"}
+{"id": "bc5cdr_test_05432", "raw": "[\"CB1 receptors\", \"dopaminergic lesion\", \"L-DOPA\"]", "status": "ok"}
+{"id": "bc5cdr_test_05452", "raw": "[\"flecainide\", \"paroxetine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05460", "raw": "[\"flecainide\", \"CYP2D6\", \"paroxetine\", \"CYP2D6\", \"flecainide\"]", "status": "ok"}
+{"id": "bc5cdr_test_05473", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05474", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05476", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05480", "raw": "[\"Posttransplant anemia\", \"sirolimus\"]", "status": "ok"}
+{"id": "bc5cdr_test_05489", "raw": "[\"coronary CTA\", \"cocaine\", \"ischemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_05509", "raw": "[\"Posterior reversible encephalopathy syndrome\"]", "status": "ok"}
+{"id": "bc5cdr_test_05510", "raw": "[\"cerebral edema\", \"intracranial hypertension\", \"fulminant hepatic failure\"]", "status": "ok"}
+{"id": "bc5cdr_test_05516", "raw": "[\"hyperosmolar therapy\", \"hyperventilation\", \"sedation\", \"chemical paralysis\"]", "status": "ok"}
+{"id": "bc5cdr_test_05517", "raw": "[\"intracranial pressure\"]", "status": "ok"}
+{"id": "bc5cdr_test_05519", "raw": "[\"cerebral edema\", \"intracranial hypertension\"]", "status": "ok"}
+{"id": "bc5cdr_test_05535", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05539", "raw": "[\"HIV infection\"]", "status": "ok"}
+{"id": "bc5cdr_test_05545", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05550", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05555", "raw": "[\"Cancer patients\", \"systemic adjuvant chemotherapy\"]", "status": "ok"}
+{"id": "bc5cdr_test_05558", "raw": "[\"hippocampal dependent neurogenesis\", \"cognition\", \"SSRI antidepressant\", \"Fluoxetine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05560", "raw": "[\"5-FU\"]", "status": "ok"}
+{"id": "bc5cdr_test_05564", "raw": "[\"Fluoxetine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05565", "raw": "[\"5-FU\", \"Fluoxetine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05566", "raw": "[\"integrin - linked kinase\", \"phenobarbital\"]", "status": "ok"}
+{"id": "bc5cdr_test_05569", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05574", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05575", "raw": "[\"proliferating cell nuclear antigen\", \"ILK / liver -/-\", \"WT\", \"PB\"]", "status": "ok"}
+{"id": "bc5cdr_test_05578", "raw": "[\"ILK\", \"liver\"]", "status": "ok"}
+{"id": "bc5cdr_test_05581", "raw": "[\"Na / K - ATPase\", \"NHE3\", \"NBC1\", \"AQP1\", \"OAT\", \"Gentamicin\"]", "status": "ok"}
+{"id": "bc5cdr_test_05591", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05599", "raw": "[\"Depression\", \"CD4 + T - cell counts\", \"ART\"]", "status": "ok"}
+{"id": "bc5cdr_test_05603", "raw": "[\"CCL2\", \"CCR2\", \"pilocarpine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05622", "raw": "[\"Metallothionein\", \"caspase\", \"TNFalpha\", \"carmustine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05623", "raw": "[\"Hippocampal integrity\"]", "status": "ok"}
+{"id": "bc5cdr_test_05627", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05628", "raw": "[\"BCNU\"]", "status": "ok"}
+{"id": "bc5cdr_test_05631", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05637", "raw": "[\"ZnSO(4)\"]", "status": "ok"}
+{"id": "bc5cdr_test_05640", "raw": "[\"BCNU\"]", "status": "ok"}
+{"id": "bc5cdr_test_05648", "raw": "[\"carbamazepine\", \"haemopoietic system\", \"liver\", \"cardiovascular system\"]", "status": "ok"}
+{"id": "bc5cdr_test_05659", "raw": "[\"1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05667", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05690", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05708", "raw": "[\"acetaminophen\", \"ALF\", \"LT\", \"CLD\"]", "status": "ok"}
+{"id": "bc5cdr_test_05710", "raw": "[\"acute\", \"chronic\", \"graft failure\", \"survival\", \"acetaminophen\", \"ALF\", \"CLD\"]", "status": "ok"}
+{"id": "bc5cdr_test_05715", "raw": "[\"morphine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05722", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05723", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05726", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05728", "raw": "[\"STZ\", \"CNSB002\", \"morphine\"]", "status": "ok"}
+{"id": "bc5cdr_test_05731", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05735", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05736", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05741", "raw": "[\"Heparin - induced thrombocytopenia ( HIT )\"]", "status": "ok"}
+{"id": "bc5cdr_test_05745", "raw": "[\"HIT\", \"thrombosis\", \"heparin\"]", "status": "ok"}
+{"id": "bc5cdr_test_05746", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05749", "raw": "[\"cardiac patients\", \"heparin\"]", "status": "ok"}
+{"id": "bc5cdr_test_05750", "raw": "[\"Direct thrombin inhibitors\", \"heparin\", \"HIT\", \"percutaneous coronary intervention\"]", "status": "ok"}
+{"id": "bc5cdr_test_05752", "raw": "[\"botox\", \"adductor spasmodic dysphonia\"]", "status": "ok"}
+{"id": "bc5cdr_test_05755", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05764", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05768", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05774", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05776", "raw": "[\"MitoQ\", \"mitochondrial abnormalities\", \"cardiac dysfunction\", \"diastolic dysfunction\", \"conductance catheter\", \"pressure - volume data\"]", "status": "ok"}
+{"id": "bc5cdr_test_05777", "raw": "[\"cocaine\", \"cardiac dysfunction\", \"mitochondrial\"]", "status": "ok"}
+{"id": "bc5cdr_test_05778", "raw": "[\"Trimethoprim\", \"immune hemolytic anemia\", \"acute hemolytic transfusion reaction\"]", "status": "ok"}
+{"id": "bc5cdr_test_05780", "raw": "[\"hemoglobinuria\"]", "status": "ok"}
+{"id": "bc5cdr_test_05785", "raw": "[\"anemia\"]", "status": "ok"}
+{"id": "bc5cdr_test_05786", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05788", "raw": "[\"renin - angiotensin system\", \"type 1 diabetes\", \"normoalbuminuria\", \"nephropathy\", \"diabetic nephropathy\", \"endothelial - mesenchymal - transition\", \"EndoMT\", \"renal interstitial fibrosis\", \"streptozotocin\", \"STZ\", \"diabetes\"]", "status": "ok"}
+{"id": "bc5cdr_test_05795", "raw": "[\"SIS3\", \"EndoMT\", \"renal fibrosis\", \"nephropathy\"]", "status": "ok"}
+{"id": "bc5cdr_test_05806", "raw": "[\"temsirolimus\"]", "status": "ok"}
+{"id": "bc5cdr_test_05808", "raw": "[\"temsirolimus\", \"MCL\"]", "status": "ok"}
+{"id": "bc5cdr_test_05816", "raw": "[\"Osteoporosis\", \"bisphosphonates\"]", "status": "ok"}
+{"id": "bc5cdr_test_05818", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05819", "raw": "[\"Musculoskeletal pain\"]", "status": "ok"}
+{"id": "bc5cdr_test_05835", "raw": "[\"Daptomycin\"]", "status": "ok"}
+{"id": "bc5cdr_test_05836", "raw": "[]", "status": "ok"}
+{"id": "bc5cdr_test_05845", "raw": "[\"Lindane\"]", "status": "ok"}
+{"id": "bc5cdr_test_05852", "raw": "[\"convulsion\", \"lindane\"]", "status": "ok"}
+{"id": "bc5cdr_test_05862", "raw": "[\"galactose\"]", "status": "ok"}

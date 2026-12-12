@@ -1,0 +1,22 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "model_type": "deberta-v2",
+  "fp16": false,
+  "validation": {
+    "eval_loss": 0.010903463698923588,
+    "eval_precision": 0.9661016949152542,
+    "eval_recall": 0.9661016949152542,
+    "eval_f1": 0.9661016949152542,
+    "eval_runtime": 0.5963,
+    "eval_samples_per_second": 251.546,
+    "eval_steps_per_second": 5.031,
+    "epoch": 5.0
+  },
+  "test": {
+    "fin_test": {
+      "precision": 0.7416666666666667,
+      "recall": 0.8476190476190476,
+      "f1": 0.7911111111111111
+    }
+  }
+}

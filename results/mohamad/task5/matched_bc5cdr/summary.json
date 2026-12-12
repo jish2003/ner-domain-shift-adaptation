@@ -1,0 +1,132 @@
+{
+  "counts": {
+    "bc5cdr/roberta_source_only": {
+      "gold": 1719,
+      "pred": 379,
+      "tp": 189,
+      "fn": 1505,
+      "fp": 165,
+      "boundary": 25,
+      "precision": 0.4987,
+      "recall": 0.1099,
+      "f1": 0.1802
+    },
+    "bc5cdr/roberta_10_42": {
+      "gold": 1719,
+      "pred": 1913,
+      "tp": 1171,
+      "fn": 366,
+      "fp": 525,
+      "boundary": 182,
+      "precision": 0.6121,
+      "recall": 0.6812,
+      "f1": 0.6448
+    },
+    "bc5cdr/gliner_zeroshot": {
+      "gold": 1719,
+      "pred": 1947,
+      "tp": 1091,
+      "boundary": 286,
+      "fp": 617,
+      "fn": 342,
+      "precision": 0.5603,
+      "recall": 0.6347,
+      "f1": 0.5952
+    },
+    "bc5cdr/gliner_10_42": {
+      "gold": 1719,
+      "pred": 1995,
+      "tp": 1334,
+      "boundary": 164,
+      "fp": 498,
+      "fn": 221,
+      "precision": 0.6687,
+      "recall": 0.776,
+      "f1": 0.7184
+    },
+    "bc5cdr/qwen_zeroshot": {
+      "gold": 1719,
+      "pred": 1923,
+      "tp": 1127,
+      "boundary": 294,
+      "fp": 552,
+      "fn": 298,
+      "precision": 0.5861,
+      "recall": 0.6556,
+      "f1": 0.6189
+    },
+    "bc5cdr/qwen_10_42": {
+      "gold": 1719,
+      "pred": 1976,
+      "tp": 1259,
+      "boundary": 194,
+      "fp": 544,
+      "fn": 266,
+      "precision": 0.6371,
+      "recall": 0.7324,
+      "f1": 0.6815
+    }
+  },
+  "seen_unseen": {
+    "bc5cdr/roberta_source_only": {
+      "seen": {
+        "n": 8,
+        "recall": 0.5
+      },
+      "unseen": {
+        "n": 1711,
+        "recall": 0.1081
+      }
+    },
+    "bc5cdr/roberta_10_42": {
+      "seen": {
+        "n": 32,
+        "recall": 0.875
+      },
+      "unseen": {
+        "n": 1687,
+        "recall": 0.6775
+      }
+    },
+    "bc5cdr/gliner_zeroshot": {
+      "seen": {
+        "n": 8,
+        "recall": 0.625
+      },
+      "unseen": {
+        "n": 1711,
+        "recall": 0.6347
+      }
+    },
+    "bc5cdr/gliner_10_42": {
+      "seen": {
+        "n": 32,
+        "recall": 0.8125
+      },
+      "unseen": {
+        "n": 1687,
+        "recall": 0.7753
+      }
+    },
+    "bc5cdr/qwen_zeroshot": {
+      "seen": {
+        "n": 8,
+        "recall": 0.625
+      },
+      "unseen": {
+        "n": 1711,
+        "recall": 0.6558
+      }
+    },
+    "bc5cdr/qwen_10_42": {
+      "seen": {
+        "n": 32,
+        "recall": 0.625
+      },
+      "unseen": {
+        "n": 1687,
+        "recall": 0.7344
+      }
+    }
+  }
+}

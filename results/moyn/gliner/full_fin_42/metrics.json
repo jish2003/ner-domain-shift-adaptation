@@ -1,0 +1,29 @@
+{
+  "mode": "full",
+  "seed": 42,
+  "model": "urchade/gliner_medium-v2.1",
+  "revision": "40ec419335d09393f298636f471328b722c6da9e",
+  "labels": [
+    "entity"
+  ],
+  "threshold": 0.5,
+  "threshold_validation_f1": {},
+  "versions": {
+    "gliner": "0.2.30",
+    "transformers": "5.20.1",
+    "torch": "2.14.1+cu126"
+  },
+  "train_seconds": 87.76401805877686,
+  "test": {
+    "fin_test": {
+      "precision": 0.7386363636363636,
+      "recall": 0.8253968253968254,
+      "f1": 0.7796101949025488,
+      "f1_at_default_threshold": 0.7796101949025488,
+      "sentences": 305,
+      "inference_seconds": 5.947595596313477,
+      "latency_per_sentence": 0.019500313430535987
+    }
+  },
+  "gpu_hours": 0.026031003793080647
+}

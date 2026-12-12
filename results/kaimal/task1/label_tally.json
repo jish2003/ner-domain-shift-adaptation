@@ -1,0 +1,57 @@
+{
+  "bc5cdr/source_only": {
+    "sample": {
+      "vocab": 34,
+      "rule": 33,
+      "other": 3,
+      "boundary": 30
+    },
+    "weighted_pct": {
+      "vocab": 88.2,
+      "rule": 9.5,
+      "boundary": 1.4,
+      "other": 0.9
+    }
+  },
+  "bc5cdr/fewshot10_42": {
+    "sample": {
+      "vocab": 34,
+      "rule": 35,
+      "other": 1,
+      "boundary": 30
+    },
+    "weighted_pct": {
+      "vocab": 33.4,
+      "rule": 50.1,
+      "boundary": 15.0,
+      "other": 1.5
+    }
+  },
+  "fin/source_only": {
+    "sample": {
+      "rule": 78,
+      "other": 3,
+      "boundary": 19
+    },
+    "weighted_pct": {
+      "vocab": 0.0,
+      "rule": 89.2,
+      "boundary": 6.6,
+      "other": 4.2
+    }
+  },
+  "fin/fewshot10_42": {
+    "sample": {
+      "vocab": 5,
+      "rule": 59,
+      "other": 8,
+      "boundary": 28
+    },
+    "weighted_pct": {
+      "vocab": 2.5,
+      "rule": 67.0,
+      "boundary": 14.5,
+      "other": 15.9
+    }
+  }
+}

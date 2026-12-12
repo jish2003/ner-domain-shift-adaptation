@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "kind": "ner_score",
+  "task": "shared_span",
+  "domains": [
+    "biomedical"
+  ],
+  "gold_fingerprint": "1bf8176c1717b6c8d6893b1008d88fe038908bf19dea10494c650ec6f8ebf1ff",
+  "sentences": 1000,
+  "tokens": 19905,
+  "bio_policy": "repair",
+  "repaired_prediction_transitions": 9,
+  "micro": {
+    "tp": 189,
+    "fp": 190,
+    "fn": 1530,
+    "precision": 0.49868073878627966,
+    "recall": 0.1099476439790576,
+    "f1": 0.1801715919923737
+  },
+  "macro": {
+    "precision": 0.49868073878627966,
+    "recall": 0.1099476439790576,
+    "f1": 0.1801715919923737
+  },
+  "per_type": {
+    "ENTITY": {
+      "tp": 189,
+      "fp": 190,
+      "fn": 1530,
+      "precision": 0.49868073878627966,
+      "recall": 0.1099476439790576,
+      "f1": 0.1801715919923737
+    }
+  },
+  "zero_division": 0,
+  "score_scale": "0_to_1",
+  "run": {
+    "method": "roberta_source_only",
+    "budget": null,
+    "seed": null,
+    "checkpoint": null
+  },
+  "inputs": {
+    "gold": "results/mohamad/task5/matched_bc5cdr/gold_bc5cdr_test.jsonl",
+    "predictions": "results/mohamad/task5/matched_bc5cdr/predictions_roberta_source_only.jsonl"
+  }
+}

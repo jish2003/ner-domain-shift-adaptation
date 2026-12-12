@@ -1,0 +1,143 @@
+{
+  "domain": "fin",
+  "k": 10,
+  "seed": 43,
+  "source_n": 2000,
+  "epochs": 20,
+  "lr": 0.0002,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "sentences": 305,
+  "status_counts": {
+    "unaligned": 3,
+    "ok": 302
+  },
+  "train_seconds": 780.0712689848151,
+  "generation_seconds": 34.81479875999503,
+  "gpu_hours": 0.23104473580470464,
+  "train_log": [
+    {
+      "stage": "source",
+      "epoch": 1,
+      "loss": 0.09143291436456073
+    },
+    {
+      "stage": "target",
+      "epoch": 1,
+      "loss": 0.5241082574124448
+    },
+    {
+      "stage": "target",
+      "epoch": 2,
+      "loss": 0.15353659738902933
+    },
+    {
+      "stage": "target",
+      "epoch": 3,
+      "loss": 0.033187767778872515
+    },
+    {
+      "stage": "target",
+      "epoch": 4,
+      "loss": 0.047605099930660796
+    },
+    {
+      "stage": "target",
+      "epoch": 5,
+      "loss": 0.0021122643520357087
+    },
+    {
+      "stage": "target",
+      "epoch": 6,
+      "loss": 0.0012322956215939484
+    },
+    {
+      "stage": "target",
+      "epoch": 7,
+      "loss": 0.0008535542991012334
+    },
+    {
+      "stage": "target",
+      "epoch": 8,
+      "loss": 0.0007252023235196248
+    },
+    {
+      "stage": "target",
+      "epoch": 9,
+      "loss": 0.000506213777771336
+    },
+    {
+      "stage": "target",
+      "epoch": 10,
+      "loss": 0.00039054183434927836
+    },
+    {
+      "stage": "target",
+      "epoch": 11,
+      "loss": 0.0003200506354914978
+    },
+    {
+      "stage": "target",
+      "epoch": 12,
+      "loss": 0.0002658164827153087
+    },
+    {
+      "stage": "target",
+      "epoch": 13,
+      "loss": 0.00023364764601865317
+    },
+    {
+      "stage": "target",
+      "epoch": 14,
+      "loss": 0.00020812920301978012
+    },
+    {
+      "stage": "target",
+      "epoch": 15,
+      "loss": 0.00019995160873804708
+    },
+    {
+      "stage": "target",
+      "epoch": 16,
+      "loss": 0.00019470967745292
+    },
+    {
+      "stage": "target",
+      "epoch": 17,
+      "loss": 0.00018326629488001344
+    },
+    {
+      "stage": "target",
+      "epoch": 18,
+      "loss": 0.00018456575526215602
+    },
+    {
+      "stage": "target",
+      "epoch": 19,
+      "loss": 0.00018588562143122543
+    },
+    {
+      "stage": "target",
+      "epoch": 20,
+      "loss": 0.00018520502271712758
+    }
+  ],
+  "quick_exact_span": {
+    "precision": 0.45695364238410596,
+    "recall": 0.21904761904761905,
+    "f1": 0.296137339055794
+  }
+}

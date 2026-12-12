@@ -1,0 +1,1272 @@
+{
+  "roles": [
+    "bank",
+    "banks",
+    "borrower",
+    "borrowers",
+    "lender",
+    "lenders"
+  ],
+  "n_boot": 2000,
+  "note": "F1 = mean over available seeds; CI = sentence bootstrap of that mean.",
+  "fin": {
+    "full": {
+      "RoBERTa source-only": {
+        "f1": 18.0,
+        "ci95": [
+          12.5,
+          23.0
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "RoBERTa 10-shot": {
+        "f1": 64.6,
+        "ci95": [
+          57.2,
+          72.2
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "RoBERTa 25-shot": {
+        "f1": 67.6,
+        "ci95": [
+          60.0,
+          75.4
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "RoBERTa 100-shot": {
+        "f1": 75.8,
+        "ci95": [
+          68.3,
+          83.8
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "RoBERTa 100-shot (seed 42)": {
+        "f1": 75.3,
+        "ci95": [
+          67.2,
+          84.0
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "RoBERTa-noCoNLL 10-shot": {
+        "f1": 55.1,
+        "ci95": [
+          47.8,
+          62.2
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "RoBERTa-noCoNLL 25-shot": {
+        "f1": 59.5,
+        "ci95": [
+          51.2,
+          68.6
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "RoBERTa-noCoNLL 100-shot": {
+        "f1": 72.5,
+        "ci95": [
+          63.7,
+          81.6
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen LoRA-CoNLL 10": {
+        "f1": 38.6,
+        "ci95": [
+          34.2,
+          43.3
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen LoRA-CoNLL 25": {
+        "f1": 56.1,
+        "ci95": [
+          49.1,
+          63.1
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen LoRA-CoNLL 100": {
+        "f1": 69.7,
+        "ci95": [
+          61.6,
+          78.6
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "GLiNER zero-shot": {
+        "f1": 44.2,
+        "ci95": [
+          37.2,
+          51.2
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "GLiNER 10-shot": {
+        "f1": 53.4,
+        "ci95": [
+          46.1,
+          60.5
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen zero-shot": {
+        "f1": 31.8,
+        "ci95": [
+          25.1,
+          38.6
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen guideline": {
+        "f1": 45.7,
+        "ci95": [
+          38.4,
+          53.0
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen 10-demo": {
+        "f1": 46.1,
+        "ci95": [
+          39.7,
+          52.5
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen 25-demo": {
+        "f1": 51.4,
+        "ci95": [
+          44.0,
+          58.8
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen-inline zero-shot": {
+        "f1": 27.1,
+        "ci95": [
+          19.1,
+          37.4
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen-inline guideline": {
+        "f1": 43.3,
+        "ci95": [
+          36.0,
+          51.1
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen-inline 10-demo": {
+        "f1": 57.1,
+        "ci95": [
+          48.8,
+          65.1
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen LoRA-10": {
+        "f1": 43.8,
+        "ci95": [
+          38.7,
+          48.8
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen LoRA-25": {
+        "f1": 51.6,
+        "ci95": [
+          45.6,
+          57.3
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen LoRA-100 (1 seed)": {
+        "f1": 69.8,
+        "ci95": [
+          61.2,
+          78.7
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen guideline-full": {
+        "f1": 45.7,
+        "ci95": [
+          38.4,
+          53.0
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen guideline-no_lender": {
+        "f1": 44.1,
+        "ci95": [
+          36.9,
+          51.7
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen guideline-no_borrower": {
+        "f1": 43.3,
+        "ci95": [
+          36.1,
+          50.4
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      },
+      "Qwen guideline-no_examples": {
+        "f1": 38.3,
+        "ci95": [
+          31.0,
+          45.7
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 315
+      }
+    },
+    "paired_diffs": {
+      "RoBERTa 10-shot - Qwen 10-demo": {
+        "diff": 18.6,
+        "ci95": [
+          12.5,
+          25.4
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 10-shot - GLiNER 10-shot": {
+        "diff": 11.3,
+        "ci95": [
+          5.7,
+          17.2
+        ],
+        "p_le_0": 0.0
+      },
+      "GLiNER 10-shot - Qwen 10-demo": {
+        "diff": 7.3,
+        "ci95": [
+          1.3,
+          13.9
+        ],
+        "p_le_0": 0.004
+      },
+      "Qwen 25-demo - Qwen 10-demo": {
+        "diff": 5.3,
+        "ci95": [
+          2.6,
+          8.1
+        ],
+        "p_le_0": 0.0
+      },
+      "Qwen guideline - Qwen zero-shot": {
+        "diff": 13.9,
+        "ci95": [
+          7.7,
+          21.0
+        ],
+        "p_le_0": 0.0
+      },
+      "Qwen-inline 10-demo - Qwen 10-demo": {
+        "diff": 11.0,
+        "ci95": [
+          4.8,
+          17.7
+        ],
+        "p_le_0": 0.0
+      },
+      "Qwen-inline zero-shot - Qwen zero-shot": {
+        "diff": -3.9,
+        "ci95": [
+          -14.5,
+          7.5
+        ],
+        "p_le_0": 0.756
+      },
+      "Qwen-inline guideline - Qwen guideline": {
+        "diff": -2.4,
+        "ci95": [
+          -8.6,
+          3.4
+        ],
+        "p_le_0": 0.78
+      },
+      "RoBERTa 10-shot - Qwen-inline 10-demo": {
+        "diff": 7.6,
+        "ci95": [
+          1.7,
+          13.3
+        ],
+        "p_le_0": 0.005
+      },
+      "Qwen LoRA-10 - Qwen 10-demo": {
+        "diff": -2.3,
+        "ci95": [
+          -6.7,
+          2.1
+        ],
+        "p_le_0": 0.848
+      },
+      "Qwen LoRA-25 - Qwen 25-demo": {
+        "diff": 0.1,
+        "ci95": [
+          -5.9,
+          6.2
+        ],
+        "p_le_0": 0.478
+      },
+      "Qwen LoRA-25 - Qwen LoRA-10": {
+        "diff": 7.8,
+        "ci95": [
+          4.1,
+          11.6
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 10-shot - Qwen LoRA-10": {
+        "diff": 20.9,
+        "ci95": [
+          15.3,
+          26.4
+        ],
+        "p_le_0": 0.0
+      },
+      "GLiNER 10-shot - Qwen LoRA-10": {
+        "diff": 9.6,
+        "ci95": [
+          4.6,
+          14.7
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 25-shot - Qwen LoRA-25": {
+        "diff": 16.2,
+        "ci95": [
+          8.4,
+          23.3
+        ],
+        "p_le_0": 0.0
+      },
+      "Qwen LoRA-100 (1 seed) - RoBERTa 100-shot (seed 42)": {
+        "diff": -5.6,
+        "ci95": [
+          -12.7,
+          1.0
+        ],
+        "p_le_0": 0.948
+      },
+      "RoBERTa-noCoNLL 10-shot - Qwen LoRA-10": {
+        "diff": 11.3,
+        "ci95": [
+          5.8,
+          16.9
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa-noCoNLL 25-shot - Qwen LoRA-25": {
+        "diff": 8.1,
+        "ci95": [
+          0.3,
+          16.2
+        ],
+        "p_le_0": 0.021
+      },
+      "RoBERTa 10-shot - RoBERTa-noCoNLL 10-shot": {
+        "diff": 9.6,
+        "ci95": [
+          4.2,
+          14.7
+        ],
+        "p_le_0": 0.001
+      },
+      "RoBERTa 25-shot - RoBERTa-noCoNLL 25-shot": {
+        "diff": 8.1,
+        "ci95": [
+          3.5,
+          13.0
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 100-shot - RoBERTa-noCoNLL 100-shot": {
+        "diff": 3.3,
+        "ci95": [
+          -0.4,
+          7.1
+        ],
+        "p_le_0": 0.042
+      },
+      "RoBERTa 10-shot - Qwen LoRA-CoNLL 10": {
+        "diff": 26.1,
+        "ci95": [
+          20.0,
+          32.1
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 25-shot - Qwen LoRA-CoNLL 25": {
+        "diff": 11.6,
+        "ci95": [
+          5.8,
+          17.1
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 100-shot (seed 42) - Qwen LoRA-CoNLL 100": {
+        "diff": 5.5,
+        "ci95": [
+          -0.9,
+          12.3
+        ],
+        "p_le_0": 0.056
+      },
+      "Qwen LoRA-CoNLL 10 - Qwen LoRA-10": {
+        "diff": -5.2,
+        "ci95": [
+          -9.3,
+          -1.0
+        ],
+        "p_le_0": 0.994
+      },
+      "Qwen LoRA-CoNLL 25 - Qwen LoRA-25": {
+        "diff": 4.6,
+        "ci95": [
+          -0.2,
+          9.6
+        ],
+        "p_le_0": 0.031
+      },
+      "Qwen LoRA-CoNLL 100 - Qwen LoRA-100 (1 seed)": {
+        "diff": 0.0,
+        "ci95": [
+          -4.6,
+          4.4
+        ],
+        "p_le_0": 0.491
+      }
+    },
+    "roles_removed": {
+      "RoBERTa source-only": {
+        "f1": 25.0,
+        "ci95": [
+          17.5,
+          31.5
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "RoBERTa 10-shot": {
+        "f1": 36.8,
+        "ci95": [
+          27.9,
+          45.9
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "RoBERTa 25-shot": {
+        "f1": 40.6,
+        "ci95": [
+          30.7,
+          50.9
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "RoBERTa 100-shot": {
+        "f1": 47.7,
+        "ci95": [
+          37.8,
+          58.8
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "RoBERTa 100-shot (seed 42)": {
+        "f1": 47.8,
+        "ci95": [
+          36.8,
+          60.3
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "RoBERTa-noCoNLL 10-shot": {
+        "f1": 4.2,
+        "ci95": [
+          1.4,
+          8.2
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "RoBERTa-noCoNLL 25-shot": {
+        "f1": 8.9,
+        "ci95": [
+          4.6,
+          14.0
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "RoBERTa-noCoNLL 100-shot": {
+        "f1": 32.6,
+        "ci95": [
+          24.6,
+          43.1
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen LoRA-CoNLL 10": {
+        "f1": 23.3,
+        "ci95": [
+          17.6,
+          29.6
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen LoRA-CoNLL 25": {
+        "f1": 26.7,
+        "ci95": [
+          19.1,
+          34.4
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen LoRA-CoNLL 100": {
+        "f1": 40.4,
+        "ci95": [
+          32.2,
+          51.2
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "GLiNER zero-shot": {
+        "f1": 17.1,
+        "ci95": [
+          10.7,
+          23.0
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "GLiNER 10-shot": {
+        "f1": 9.8,
+        "ci95": [
+          4.8,
+          15.7
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen zero-shot": {
+        "f1": 16.2,
+        "ci95": [
+          10.4,
+          22.5
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen guideline": {
+        "f1": 15.9,
+        "ci95": [
+          9.8,
+          22.5
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen 10-demo": {
+        "f1": 15.2,
+        "ci95": [
+          9.9,
+          20.4
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen 25-demo": {
+        "f1": 18.7,
+        "ci95": [
+          12.3,
+          24.8
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen-inline zero-shot": {
+        "f1": 6.9,
+        "ci95": [
+          3.9,
+          11.5
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen-inline guideline": {
+        "f1": 10.1,
+        "ci95": [
+          5.4,
+          16.3
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen-inline 10-demo": {
+        "f1": 9.3,
+        "ci95": [
+          5.1,
+          14.1
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen LoRA-10": {
+        "f1": 18.4,
+        "ci95": [
+          13.1,
+          23.6
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen LoRA-25": {
+        "f1": 24.5,
+        "ci95": [
+          16.3,
+          32.7
+        ],
+        "seeds": 3,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen LoRA-100 (1 seed)": {
+        "f1": 37.3,
+        "ci95": [
+          27.5,
+          48.6
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen guideline-full": {
+        "f1": 15.9,
+        "ci95": [
+          9.8,
+          22.5
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen guideline-no_lender": {
+        "f1": 15.8,
+        "ci95": [
+          9.7,
+          22.5
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen guideline-no_borrower": {
+        "f1": 16.2,
+        "ci95": [
+          9.9,
+          23.2
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      },
+      "Qwen guideline-no_examples": {
+        "f1": 16.4,
+        "ci95": [
+          10.4,
+          22.0
+        ],
+        "seeds": 1,
+        "sentences": 305,
+        "gold_spans": 102
+      }
+    },
+    "gain_from_removing_roles": {
+      "RoBERTa source-only": 7.0,
+      "RoBERTa 10-shot": -27.8,
+      "RoBERTa 25-shot": -27.0,
+      "RoBERTa 100-shot": -28.1,
+      "RoBERTa 100-shot (seed 42)": -27.5,
+      "RoBERTa-noCoNLL 10-shot": -50.9,
+      "RoBERTa-noCoNLL 25-shot": -50.6,
+      "RoBERTa-noCoNLL 100-shot": -39.9,
+      "Qwen LoRA-CoNLL 10": -15.3,
+      "Qwen LoRA-CoNLL 25": -29.4,
+      "Qwen LoRA-CoNLL 100": -29.3,
+      "GLiNER zero-shot": -27.1,
+      "GLiNER 10-shot": -43.6,
+      "Qwen zero-shot": -15.6,
+      "Qwen guideline": -29.8,
+      "Qwen 10-demo": -30.9,
+      "Qwen 25-demo": -32.7,
+      "Qwen-inline zero-shot": -20.2,
+      "Qwen-inline guideline": -33.2,
+      "Qwen-inline 10-demo": -47.8,
+      "Qwen LoRA-10": -25.4,
+      "Qwen LoRA-25": -27.1,
+      "Qwen LoRA-100 (1 seed)": -32.5,
+      "Qwen guideline-full": -29.8,
+      "Qwen guideline-no_lender": -28.3,
+      "Qwen guideline-no_borrower": -27.1,
+      "Qwen guideline-no_examples": -21.9
+    },
+    "paired_diffs_roles_removed": {
+      "RoBERTa 10-shot - Qwen 10-demo": {
+        "diff": 21.9,
+        "ci95": [
+          13.1,
+          31.6
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 10-shot - GLiNER 10-shot": {
+        "diff": 27.2,
+        "ci95": [
+          15.9,
+          38.3
+        ],
+        "p_le_0": 0.0
+      },
+      "GLiNER 10-shot - Qwen 10-demo": {
+        "diff": -5.3,
+        "ci95": [
+          -10.7,
+          0.1
+        ],
+        "p_le_0": 0.97
+      },
+      "Qwen 25-demo - Qwen 10-demo": {
+        "diff": 3.5,
+        "ci95": [
+          0.4,
+          6.4
+        ],
+        "p_le_0": 0.018
+      },
+      "Qwen guideline - Qwen zero-shot": {
+        "diff": -0.3,
+        "ci95": [
+          -4.0,
+          4.5
+        ],
+        "p_le_0": 0.579
+      },
+      "Qwen-inline 10-demo - Qwen 10-demo": {
+        "diff": -5.8,
+        "ci95": [
+          -11.6,
+          -0.2
+        ],
+        "p_le_0": 0.978
+      },
+      "Qwen-inline zero-shot - Qwen zero-shot": {
+        "diff": -8.9,
+        "ci95": [
+          -15.9,
+          -2.7
+        ],
+        "p_le_0": 0.999
+      },
+      "Qwen-inline guideline - Qwen guideline": {
+        "diff": -5.8,
+        "ci95": [
+          -10.5,
+          -1.7
+        ],
+        "p_le_0": 0.998
+      },
+      "RoBERTa 10-shot - Qwen-inline 10-demo": {
+        "diff": 27.7,
+        "ci95": [
+          17.2,
+          37.8
+        ],
+        "p_le_0": 0.0
+      },
+      "Qwen LoRA-10 - Qwen 10-demo": {
+        "diff": 3.3,
+        "ci95": [
+          -0.1,
+          6.7
+        ],
+        "p_le_0": 0.028
+      },
+      "Qwen LoRA-25 - Qwen 25-demo": {
+        "diff": 5.7,
+        "ci95": [
+          0.4,
+          10.9
+        ],
+        "p_le_0": 0.018
+      },
+      "Qwen LoRA-25 - Qwen LoRA-10": {
+        "diff": 5.9,
+        "ci95": [
+          0.9,
+          11.1
+        ],
+        "p_le_0": 0.012
+      },
+      "RoBERTa 10-shot - Qwen LoRA-10": {
+        "diff": 18.6,
+        "ci95": [
+          10.3,
+          27.9
+        ],
+        "p_le_0": 0.0
+      },
+      "GLiNER 10-shot - Qwen LoRA-10": {
+        "diff": -8.6,
+        "ci95": [
+          -14.0,
+          -3.2
+        ],
+        "p_le_0": 0.999
+      },
+      "RoBERTa 25-shot - Qwen LoRA-25": {
+        "diff": 16.5,
+        "ci95": [
+          3.6,
+          30.0
+        ],
+        "p_le_0": 0.007
+      },
+      "Qwen LoRA-100 (1 seed) - RoBERTa 100-shot (seed 42)": {
+        "diff": -10.8,
+        "ci95": [
+          -23.1,
+          0.1
+        ],
+        "p_le_0": 0.974
+      },
+      "RoBERTa-noCoNLL 10-shot - Qwen LoRA-10": {
+        "diff": -14.2,
+        "ci95": [
+          -19.6,
+          -8.3
+        ],
+        "p_le_0": 1.0
+      },
+      "RoBERTa-noCoNLL 25-shot - Qwen LoRA-25": {
+        "diff": -15.3,
+        "ci95": [
+          -24.9,
+          -6.2
+        ],
+        "p_le_0": 1.0
+      },
+      "RoBERTa 10-shot - RoBERTa-noCoNLL 10-shot": {
+        "diff": 32.7,
+        "ci95": [
+          23.3,
+          41.9
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 25-shot - RoBERTa-noCoNLL 25-shot": {
+        "diff": 31.8,
+        "ci95": [
+          23.3,
+          40.7
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 100-shot - RoBERTa-noCoNLL 100-shot": {
+        "diff": 15.2,
+        "ci95": [
+          8.1,
+          22.7
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 10-shot - Qwen LoRA-CoNLL 10": {
+        "diff": 13.4,
+        "ci95": [
+          6.0,
+          20.3
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 25-shot - Qwen LoRA-CoNLL 25": {
+        "diff": 14.0,
+        "ci95": [
+          3.0,
+          24.8
+        ],
+        "p_le_0": 0.005
+      },
+      "RoBERTa 100-shot (seed 42) - Qwen LoRA-CoNLL 100": {
+        "diff": 7.4,
+        "ci95": [
+          -3.0,
+          19.0
+        ],
+        "p_le_0": 0.089
+      },
+      "Qwen LoRA-CoNLL 10 - Qwen LoRA-10": {
+        "diff": 5.2,
+        "ci95": [
+          0.1,
+          10.8
+        ],
+        "p_le_0": 0.021
+      },
+      "Qwen LoRA-CoNLL 25 - Qwen LoRA-25": {
+        "diff": 2.5,
+        "ci95": [
+          -2.6,
+          8.4
+        ],
+        "p_le_0": 0.183
+      },
+      "Qwen LoRA-CoNLL 100 - Qwen LoRA-100 (1 seed)": {
+        "diff": 3.4,
+        "ci95": [
+          -5.2,
+          11.6
+        ],
+        "p_le_0": 0.204
+      }
+    }
+  },
+  "bc5cdr": {
+    "full": {
+      "RoBERTa source-only": {
+        "f1": 18.8,
+        "ci95": [
+          17.8,
+          19.7
+        ],
+        "seeds": 3,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "RoBERTa 10-shot": {
+        "f1": 65.7,
+        "ci95": [
+          64.8,
+          66.5
+        ],
+        "seeds": 3,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "RoBERTa 25-shot": {
+        "f1": 68.6,
+        "ci95": [
+          67.8,
+          69.4
+        ],
+        "seeds": 3,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "RoBERTa 100-shot": {
+        "f1": 76.2,
+        "ci95": [
+          75.5,
+          76.9
+        ],
+        "seeds": 3,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "RoBERTa 100-shot (seed 42)": {
+        "f1": 75.7,
+        "ci95": [
+          74.9,
+          76.6
+        ],
+        "seeds": 1,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "RoBERTa-noCoNLL 10-shot": {
+        "f1": 58.7,
+        "ci95": [
+          57.8,
+          59.5
+        ],
+        "seeds": 3,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "GLiNER zero-shot": {
+        "f1": 59.5,
+        "ci95": [
+          58.5,
+          60.5
+        ],
+        "seeds": 1,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "GLiNER 10-shot": {
+        "f1": 68.7,
+        "ci95": [
+          67.9,
+          69.5
+        ],
+        "seeds": 3,
+        "sentences": 5865,
+        "gold_spans": 9809
+      },
+      "Qwen zero-shot": {
+        "f1": 61.9,
+        "ci95": [
+          59.5,
+          64.3
+        ],
+        "seeds": 1,
+        "sentences": 1000,
+        "gold_spans": 1719
+      },
+      "Qwen guideline": {
+        "f1": 59.6,
+        "ci95": [
+          57.2,
+          61.9
+        ],
+        "seeds": 1,
+        "sentences": 1000,
+        "gold_spans": 1719
+      },
+      "Qwen 10-demo": {
+        "f1": 66.0,
+        "ci95": [
+          63.9,
+          68.2
+        ],
+        "seeds": 3,
+        "sentences": 1000,
+        "gold_spans": 1719
+      },
+      "Qwen 25-demo": {
+        "f1": 66.5,
+        "ci95": [
+          64.4,
+          68.7
+        ],
+        "seeds": 3,
+        "sentences": 1000,
+        "gold_spans": 1719
+      },
+      "Qwen-inline zero-shot": {
+        "f1": 52.3,
+        "ci95": [
+          49.3,
+          55.1
+        ],
+        "seeds": 1,
+        "sentences": 1000,
+        "gold_spans": 1719
+      },
+      "Qwen-inline guideline": {
+        "f1": 56.9,
+        "ci95": [
+          54.0,
+          59.7
+        ],
+        "seeds": 1,
+        "sentences": 1000,
+        "gold_spans": 1719
+      },
+      "Qwen-inline 10-demo": {
+        "f1": 60.4,
+        "ci95": [
+          58.1,
+          62.5
+        ],
+        "seeds": 3,
+        "sentences": 1000,
+        "gold_spans": 1719
+      },
+      "Qwen LoRA-10": {
+        "f1": 67.0,
+        "ci95": [
+          64.9,
+          69.1
+        ],
+        "seeds": 3,
+        "sentences": 1000,
+        "gold_spans": 1719
+      }
+    },
+    "paired_diffs": {
+      "RoBERTa 10-shot - Qwen 10-demo": null,
+      "RoBERTa 10-shot - GLiNER 10-shot": {
+        "diff": -3.1,
+        "ci95": [
+          -3.7,
+          -2.4
+        ],
+        "p_le_0": 1.0
+      },
+      "GLiNER 10-shot - Qwen 10-demo": null,
+      "Qwen 25-demo - Qwen 10-demo": {
+        "diff": 0.5,
+        "ci95": [
+          -0.4,
+          1.3
+        ],
+        "p_le_0": 0.143
+      },
+      "Qwen guideline - Qwen zero-shot": {
+        "diff": -2.3,
+        "ci95": [
+          -4.0,
+          -0.6
+        ],
+        "p_le_0": 0.998
+      },
+      "Qwen-inline 10-demo - Qwen 10-demo": {
+        "diff": -5.7,
+        "ci95": [
+          -7.8,
+          -3.6
+        ],
+        "p_le_0": 1.0
+      },
+      "Qwen-inline zero-shot - Qwen zero-shot": {
+        "diff": -9.7,
+        "ci95": [
+          -12.9,
+          -6.4
+        ],
+        "p_le_0": 1.0
+      },
+      "Qwen-inline guideline - Qwen guideline": {
+        "diff": -2.7,
+        "ci95": [
+          -5.8,
+          0.5
+        ],
+        "p_le_0": 0.952
+      },
+      "RoBERTa 10-shot - Qwen-inline 10-demo": null,
+      "Qwen LoRA-10 - Qwen 10-demo": {
+        "diff": 0.9,
+        "ci95": [
+          -0.5,
+          2.3
+        ],
+        "p_le_0": 0.102
+      },
+      "Qwen LoRA-25 - Qwen 25-demo": null,
+      "Qwen LoRA-25 - Qwen LoRA-10": null,
+      "RoBERTa 10-shot - Qwen LoRA-10": null,
+      "GLiNER 10-shot - Qwen LoRA-10": null,
+      "RoBERTa 25-shot - Qwen LoRA-25": null,
+      "Qwen LoRA-100 (1 seed) - RoBERTa 100-shot (seed 42)": null,
+      "RoBERTa-noCoNLL 10-shot - Qwen LoRA-10": null,
+      "RoBERTa-noCoNLL 25-shot - Qwen LoRA-25": null,
+      "RoBERTa 10-shot - RoBERTa-noCoNLL 10-shot": {
+        "diff": 7.0,
+        "ci95": [
+          6.3,
+          7.7
+        ],
+        "p_le_0": 0.0
+      },
+      "RoBERTa 25-shot - RoBERTa-noCoNLL 25-shot": null,
+      "RoBERTa 100-shot - RoBERTa-noCoNLL 100-shot": null,
+      "RoBERTa 10-shot - Qwen LoRA-CoNLL 10": null,
+      "RoBERTa 25-shot - Qwen LoRA-CoNLL 25": null,
+      "RoBERTa 100-shot (seed 42) - Qwen LoRA-CoNLL 100": null,
+      "Qwen LoRA-CoNLL 10 - Qwen LoRA-10": null,
+      "Qwen LoRA-CoNLL 25 - Qwen LoRA-25": null,
+      "Qwen LoRA-CoNLL 100 - Qwen LoRA-100 (1 seed)": null
+    }
+  }
+}
