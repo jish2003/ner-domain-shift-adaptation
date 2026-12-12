@@ -1,0 +1,187 @@
+domain,condition,file,sentences,match,repairs,tp,fp,fn,precision,recall,f1
+fin,RoBERTa source-only,results/moyn/news_sourceonly_full_42/predictions_fin_test.jsonl,305,exact,28,62,268,253,0.18787878787878787,0.19682539682539682,0.19224806201550387
+fin,RoBERTa source-only,results/moyn/news_sourceonly_full_42/predictions_fin_test.jsonl,305,overlap,28,106,224,209,0.3212121212121212,0.33650793650793653,0.32868217054263565
+fin,RoBERTa source-only,results/moyn/news_sourceonly_full_43/predictions_fin_test.jsonl,305,exact,26,53,232,262,0.18596491228070175,0.16825396825396827,0.17666666666666667
+fin,RoBERTa source-only,results/moyn/news_sourceonly_full_43/predictions_fin_test.jsonl,305,overlap,26,95,190,220,0.3333333333333333,0.30158730158730157,0.31666666666666665
+fin,RoBERTa source-only,results/moyn/news_sourceonly_full_44/predictions_fin_test.jsonl,305,exact,18,51,235,264,0.17832167832167833,0.1619047619047619,0.16971713810316139
+fin,RoBERTa source-only,results/moyn/news_sourceonly_full_44/predictions_fin_test.jsonl,305,overlap,18,95,191,220,0.3321678321678322,0.30158730158730157,0.3161397670549085
+fin,RoBERTa 10-shot,results/usman/fin_fewshot_10_42/predictions_fin_test_bio.jsonl,305,exact,0,241,181,74,0.5710900473933649,0.765079365079365,0.6540027137042063
+fin,RoBERTa 10-shot,results/usman/fin_fewshot_10_42/predictions_fin_test_bio.jsonl,305,overlap,0,275,147,40,0.6516587677725119,0.873015873015873,0.746268656716418
+fin,RoBERTa 10-shot,results/usman/fin_fewshot_10_43/predictions_fin_test_bio.jsonl,305,exact,0,231,126,84,0.6470588235294118,0.7333333333333333,0.6875
+fin,RoBERTa 10-shot,results/usman/fin_fewshot_10_43/predictions_fin_test_bio.jsonl,305,overlap,0,264,93,51,0.7394957983193278,0.8380952380952381,0.7857142857142857
+fin,RoBERTa 10-shot,results/usman/fin_fewshot_10_44/predictions_fin_test_bio.jsonl,305,exact,0,171,87,144,0.6627906976744186,0.5428571428571428,0.5968586387434555
+fin,RoBERTa 10-shot,results/usman/fin_fewshot_10_44/predictions_fin_test_bio.jsonl,305,overlap,0,204,54,111,0.7906976744186046,0.6476190476190476,0.7120418848167539
+fin,RoBERTa 25-shot,results/usman/fin_fewshot_25_42/predictions_fin_test_bio.jsonl,305,exact,0,243,130,72,0.6514745308310992,0.7714285714285715,0.7063953488372093
+fin,RoBERTa 25-shot,results/usman/fin_fewshot_25_42/predictions_fin_test_bio.jsonl,305,overlap,0,275,98,40,0.7372654155495979,0.873015873015873,0.7994186046511628
+fin,RoBERTa 25-shot,results/usman/fin_fewshot_25_43/predictions_fin_test_bio.jsonl,305,exact,0,236,129,79,0.6465753424657534,0.7492063492063492,0.6941176470588235
+fin,RoBERTa 25-shot,results/usman/fin_fewshot_25_43/predictions_fin_test_bio.jsonl,305,overlap,0,277,88,38,0.7589041095890411,0.8793650793650793,0.8147058823529412
+fin,RoBERTa 25-shot,results/usman/fin_fewshot_25_44/predictions_fin_test_bio.jsonl,305,exact,0,176,69,139,0.7183673469387755,0.5587301587301587,0.6285714285714286
+fin,RoBERTa 25-shot,results/usman/fin_fewshot_25_44/predictions_fin_test_bio.jsonl,305,overlap,0,207,38,108,0.8448979591836735,0.6571428571428571,0.7392857142857143
+fin,RoBERTa 100-shot,results/usman/fin_fewshot_100_42/predictions_fin_test_bio.jsonl,305,exact,0,255,107,60,0.7044198895027625,0.8095238095238095,0.7533234859675036
+fin,RoBERTa 100-shot,results/usman/fin_fewshot_100_42/predictions_fin_test_bio.jsonl,305,overlap,0,285,77,30,0.787292817679558,0.9047619047619048,0.8419497784342689
+fin,RoBERTa 100-shot,results/usman/fin_fewshot_100_43/predictions_fin_test_bio.jsonl,305,exact,0,247,78,68,0.76,0.7841269841269841,0.771875
+fin,RoBERTa 100-shot,results/usman/fin_fewshot_100_43/predictions_fin_test_bio.jsonl,305,overlap,0,274,51,41,0.8430769230769231,0.8698412698412699,0.85625
+fin,RoBERTa 100-shot,results/usman/fin_fewshot_100_44/predictions_fin_test_bio.jsonl,305,exact,0,250,104,65,0.7062146892655368,0.7936507936507936,0.7473841554559043
+fin,RoBERTa 100-shot,results/usman/fin_fewshot_100_44/predictions_fin_test_bio.jsonl,305,overlap,0,277,77,38,0.7824858757062146,0.8793650793650793,0.828101644245142
+fin,RoBERTa 100-shot (seed 42),results/usman/fin_fewshot_100_42/predictions_fin_test_bio.jsonl,305,exact,0,255,107,60,0.7044198895027625,0.8095238095238095,0.7533234859675036
+fin,RoBERTa 100-shot (seed 42),results/usman/fin_fewshot_100_42/predictions_fin_test_bio.jsonl,305,overlap,0,285,77,30,0.787292817679558,0.9047619047619048,0.8419497784342689
+fin,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/fin_fewshot_10_42/predictions_fin_test.jsonl,305,exact,0,202,135,113,0.599406528189911,0.6412698412698413,0.6196319018404908
+fin,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/fin_fewshot_10_42/predictions_fin_test.jsonl,305,overlap,0,216,121,99,0.6409495548961425,0.6857142857142857,0.6625766871165644
+fin,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/fin_fewshot_10_43/predictions_fin_test.jsonl,305,exact,0,122,13,193,0.9037037037037037,0.3873015873015873,0.5422222222222223
+fin,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/fin_fewshot_10_43/predictions_fin_test.jsonl,305,overlap,0,128,7,187,0.9481481481481482,0.40634920634920635,0.5688888888888889
+fin,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/fin_fewshot_10_44/predictions_fin_test.jsonl,305,exact,4,126,71,189,0.6395939086294417,0.4,0.4921875
+fin,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/fin_fewshot_10_44/predictions_fin_test.jsonl,305,overlap,4,135,62,180,0.6852791878172588,0.42857142857142855,0.52734375
+fin,RoBERTa-noCoNLL 25-shot,results/kaimal/roberta_noinit/fin_fewshot_25_42/predictions_fin_test.jsonl,305,exact,0,209,139,106,0.6005747126436781,0.6634920634920635,0.6304675716440422
+fin,RoBERTa-noCoNLL 25-shot,results/kaimal/roberta_noinit/fin_fewshot_25_42/predictions_fin_test.jsonl,305,overlap,0,250,98,65,0.7183908045977011,0.7936507936507936,0.7541478129713424
+fin,RoBERTa-noCoNLL 25-shot,results/kaimal/roberta_noinit/fin_fewshot_25_43/predictions_fin_test.jsonl,305,exact,1,189,100,126,0.6539792387543253,0.6,0.6258278145695364
+fin,RoBERTa-noCoNLL 25-shot,results/kaimal/roberta_noinit/fin_fewshot_25_43/predictions_fin_test.jsonl,305,overlap,1,231,58,84,0.7993079584775087,0.7333333333333333,0.7649006622516556
+fin,RoBERTa-noCoNLL 25-shot,results/kaimal/roberta_noinit/fin_fewshot_25_44/predictions_fin_test.jsonl,305,exact,1,134,57,181,0.7015706806282722,0.4253968253968254,0.5296442687747036
+fin,RoBERTa-noCoNLL 25-shot,results/kaimal/roberta_noinit/fin_fewshot_25_44/predictions_fin_test.jsonl,305,overlap,1,156,35,159,0.8167539267015707,0.49523809523809526,0.616600790513834
+fin,RoBERTa-noCoNLL 100-shot,results/kaimal/roberta_noinit/fin_fewshot_100_42/predictions_fin_test.jsonl,305,exact,2,235,113,80,0.6752873563218391,0.746031746031746,0.7088989441930619
+fin,RoBERTa-noCoNLL 100-shot,results/kaimal/roberta_noinit/fin_fewshot_100_42/predictions_fin_test.jsonl,305,overlap,2,275,73,40,0.7902298850574713,0.873015873015873,0.8295625942684767
+fin,RoBERTa-noCoNLL 100-shot,results/kaimal/roberta_noinit/fin_fewshot_100_43/predictions_fin_test.jsonl,305,exact,4,237,83,78,0.740625,0.7523809523809524,0.7464566929133858
+fin,RoBERTa-noCoNLL 100-shot,results/kaimal/roberta_noinit/fin_fewshot_100_43/predictions_fin_test.jsonl,305,overlap,4,277,43,38,0.865625,0.8793650793650793,0.8724409448818897
+fin,RoBERTa-noCoNLL 100-shot,results/kaimal/roberta_noinit/fin_fewshot_100_44/predictions_fin_test.jsonl,305,exact,9,228,91,87,0.7147335423197492,0.7238095238095238,0.7192429022082019
+fin,RoBERTa-noCoNLL 100-shot,results/kaimal/roberta_noinit/fin_fewshot_100_44/predictions_fin_test.jsonl,305,overlap,9,269,50,46,0.8432601880877743,0.8539682539682539,0.8485804416403786
+fin,Qwen LoRA-CoNLL 10,results/kaimal/qwen_lora/fin_lora10_42_conll2000/predictions_fin_test.jsonl,305,exact,0,156,334,159,0.3183673469387755,0.49523809523809526,0.3875776397515528
+fin,Qwen LoRA-CoNLL 10,results/kaimal/qwen_lora/fin_lora10_42_conll2000/predictions_fin_test.jsonl,305,overlap,0,195,295,120,0.3979591836734694,0.6190476190476191,0.484472049689441
+fin,Qwen LoRA-CoNLL 10,results/kaimal/qwen_lora/fin_lora10_43_conll2000/predictions_fin_test.jsonl,305,exact,0,69,82,246,0.45695364238410596,0.21904761904761905,0.296137339055794
+fin,Qwen LoRA-CoNLL 10,results/kaimal/qwen_lora/fin_lora10_43_conll2000/predictions_fin_test.jsonl,305,overlap,0,96,55,219,0.6357615894039735,0.3047619047619048,0.41201716738197425
+fin,Qwen LoRA-CoNLL 10,results/kaimal/qwen_lora/fin_lora10_44_conll2000/predictions_fin_test.jsonl,305,exact,0,144,148,171,0.4931506849315068,0.45714285714285713,0.4744645799011532
+fin,Qwen LoRA-CoNLL 10,results/kaimal/qwen_lora/fin_lora10_44_conll2000/predictions_fin_test.jsonl,305,overlap,0,159,133,156,0.5445205479452054,0.5047619047619047,0.5238879736408567
+fin,Qwen LoRA-CoNLL 25,results/kaimal/qwen_lora/fin_lora25_42_conll2000/predictions_fin_test.jsonl,305,exact,0,189,124,126,0.6038338658146964,0.6,0.6019108280254777
+fin,Qwen LoRA-CoNLL 25,results/kaimal/qwen_lora/fin_lora25_42_conll2000/predictions_fin_test.jsonl,305,overlap,0,217,96,98,0.6932907348242812,0.6888888888888889,0.6910828025477707
+fin,Qwen LoRA-CoNLL 25,results/kaimal/qwen_lora/fin_lora25_43_conll2000/predictions_fin_test.jsonl,305,exact,0,199,198,116,0.5012594458438288,0.6317460317460317,0.5589887640449438
+fin,Qwen LoRA-CoNLL 25,results/kaimal/qwen_lora/fin_lora25_43_conll2000/predictions_fin_test.jsonl,305,overlap,0,228,169,87,0.5743073047858942,0.7238095238095238,0.6404494382022472
+fin,Qwen LoRA-CoNLL 25,results/kaimal/qwen_lora/fin_lora25_44_conll2000/predictions_fin_test.jsonl,305,exact,0,160,139,155,0.5351170568561873,0.5079365079365079,0.5211726384364821
+fin,Qwen LoRA-CoNLL 25,results/kaimal/qwen_lora/fin_lora25_44_conll2000/predictions_fin_test.jsonl,305,overlap,0,178,121,137,0.5953177257525084,0.5650793650793651,0.5798045602605864
+fin,Qwen LoRA-CoNLL 100,results/kaimal/qwen_lora/fin_lora100_42_conll2000/predictions_fin_test.jsonl,305,exact,0,235,124,80,0.6545961002785515,0.746031746031746,0.6973293768545994
+fin,Qwen LoRA-CoNLL 100,results/kaimal/qwen_lora/fin_lora100_42_conll2000/predictions_fin_test.jsonl,305,overlap,0,266,93,49,0.7409470752089137,0.8444444444444444,0.7893175074183977
+fin,GLiNER zero-shot,results/moyn/gliner/zeroshot_fin/predictions_fin_test.jsonl,305,exact,0,179,316,136,0.3616161616161616,0.5682539682539682,0.4419753086419753
+fin,GLiNER zero-shot,results/moyn/gliner/zeroshot_fin/predictions_fin_test.jsonl,305,overlap,0,242,253,73,0.4888888888888889,0.7682539682539683,0.5975308641975309
+fin,GLiNER 10-shot,results/moyn/gliner/fin_10_42/predictions_fin_test.jsonl,305,exact,0,214,262,101,0.4495798319327731,0.6793650793650794,0.5410872313527181
+fin,GLiNER 10-shot,results/moyn/gliner/fin_10_42/predictions_fin_test.jsonl,305,overlap,0,222,254,93,0.46638655462184875,0.7047619047619048,0.561314791403287
+fin,GLiNER 10-shot,results/moyn/gliner/fin_10_43/predictions_fin_test.jsonl,305,exact,0,216,250,99,0.463519313304721,0.6857142857142857,0.5531370038412292
+fin,GLiNER 10-shot,results/moyn/gliner/fin_10_43/predictions_fin_test.jsonl,305,overlap,0,245,221,70,0.5257510729613734,0.7777777777777778,0.6274007682458387
+fin,GLiNER 10-shot,results/moyn/gliner/fin_10_44/predictions_fin_test.jsonl,305,exact,0,136,84,179,0.6181818181818182,0.43174603174603177,0.508411214953271
+fin,GLiNER 10-shot,results/moyn/gliner/fin_10_44/predictions_fin_test.jsonl,305,overlap,0,161,59,154,0.7318181818181818,0.5111111111111111,0.6018691588785047
+fin,Qwen zero-shot,results/usman/qwen/fin_qwen_zeroshot_42/predictions_fin_test.jsonl,305,exact,0,139,420,176,0.24865831842576028,0.44126984126984126,0.3180778032036613
+fin,Qwen zero-shot,results/usman/qwen/fin_qwen_zeroshot_42/predictions_fin_test.jsonl,305,overlap,0,180,379,135,0.3220035778175313,0.5714285714285714,0.41189931350114417
+fin,Qwen guideline,results/usman/qwen/fin_qwen_guideline_42/predictions_fin_test.jsonl,305,exact,0,238,489,77,0.32737276478679506,0.7555555555555555,0.45681381957773515
+fin,Qwen guideline,results/usman/qwen/fin_qwen_guideline_42/predictions_fin_test.jsonl,305,overlap,0,276,451,39,0.3796423658872077,0.8761904761904762,0.5297504798464492
+fin,Qwen 10-demo,results/usman/qwen/fin_qwen_demos10_42/predictions_fin_test.jsonl,305,exact,0,217,415,98,0.34335443037974683,0.6888888888888889,0.4582893347412883
+fin,Qwen 10-demo,results/usman/qwen/fin_qwen_demos10_42/predictions_fin_test.jsonl,305,overlap,0,245,387,70,0.3876582278481013,0.7777777777777778,0.5174234424498416
+fin,Qwen 10-demo,results/usman/qwen/fin_qwen_demos10_43/predictions_fin_test.jsonl,305,exact,0,223,495,92,0.31058495821727017,0.707936507936508,0.4317521781219748
+fin,Qwen 10-demo,results/usman/qwen/fin_qwen_demos10_43/predictions_fin_test.jsonl,305,overlap,0,251,467,64,0.34958217270194986,0.7968253968253968,0.48596321393998065
+fin,Qwen 10-demo,results/usman/qwen/fin_qwen_demos10_44/predictions_fin_test.jsonl,305,exact,0,209,325,106,0.3913857677902622,0.6634920634920635,0.4923439340400471
+fin,Qwen 10-demo,results/usman/qwen/fin_qwen_demos10_44/predictions_fin_test.jsonl,305,overlap,0,236,298,79,0.4419475655430712,0.7492063492063492,0.5559481743227326
+fin,Qwen 25-demo,results/usman/qwen/fin_qwen_demos25_42/predictions_fin_test.jsonl,305,exact,0,208,297,107,0.41188118811881186,0.6603174603174603,0.5073170731707317
+fin,Qwen 25-demo,results/usman/qwen/fin_qwen_demos25_42/predictions_fin_test.jsonl,305,overlap,0,231,274,84,0.45742574257425744,0.7333333333333333,0.5634146341463414
+fin,Qwen 25-demo,results/usman/qwen/fin_qwen_demos25_43/predictions_fin_test.jsonl,305,exact,0,203,335,112,0.37732342007434944,0.6444444444444445,0.47596717467760846
+fin,Qwen 25-demo,results/usman/qwen/fin_qwen_demos25_43/predictions_fin_test.jsonl,305,overlap,0,227,311,88,0.42193308550185876,0.7206349206349206,0.5322391559202814
+fin,Qwen 25-demo,results/usman/qwen/fin_qwen_demos25_44/predictions_fin_test.jsonl,305,exact,0,205,214,110,0.4892601431980907,0.6507936507936508,0.55858310626703
+fin,Qwen 25-demo,results/usman/qwen/fin_qwen_demos25_44/predictions_fin_test.jsonl,305,overlap,0,228,191,87,0.5441527446300716,0.7238095238095238,0.6212534059945504
+fin,Qwen-inline zero-shot,results/kaimal/qwen_inline/fin_inline_zeroshot_42/predictions_fin_test.jsonl,305,exact,0,157,685,158,0.18646080760095013,0.4984126984126984,0.2713915298184961
+fin,Qwen-inline zero-shot,results/kaimal/qwen_inline/fin_inline_zeroshot_42/predictions_fin_test.jsonl,305,overlap,0,199,643,116,0.23634204275534443,0.6317460317460317,0.3439930855661193
+fin,Qwen-inline guideline,results/kaimal/qwen_inline/fin_inline_guideline_42/predictions_fin_test.jsonl,305,exact,0,221,484,94,0.31347517730496455,0.7015873015873015,0.43333333333333335
+fin,Qwen-inline guideline,results/kaimal/qwen_inline/fin_inline_guideline_42/predictions_fin_test.jsonl,305,overlap,0,251,454,64,0.35602836879432626,0.7968253968253968,0.492156862745098
+fin,Qwen-inline 10-demo,results/kaimal/qwen_inline/fin_inline_demos10_42/predictions_fin_test.jsonl,305,exact,0,198,188,117,0.5129533678756477,0.6285714285714286,0.5649072753209701
+fin,Qwen-inline 10-demo,results/kaimal/qwen_inline/fin_inline_demos10_42/predictions_fin_test.jsonl,305,overlap,0,212,174,103,0.5492227979274611,0.6730158730158731,0.6048502139800286
+fin,Qwen-inline 10-demo,results/kaimal/qwen_inline/fin_inline_demos10_43/predictions_fin_test.jsonl,305,exact,0,204,211,111,0.491566265060241,0.6476190476190476,0.5589041095890411
+fin,Qwen-inline 10-demo,results/kaimal/qwen_inline/fin_inline_demos10_43/predictions_fin_test.jsonl,305,overlap,0,218,197,97,0.5253012048192771,0.692063492063492,0.5972602739726027
+fin,Qwen-inline 10-demo,results/kaimal/qwen_inline/fin_inline_demos10_44/predictions_fin_test.jsonl,305,exact,0,194,148,121,0.5672514619883041,0.6158730158730159,0.5905631659056316
+fin,Qwen-inline 10-demo,results/kaimal/qwen_inline/fin_inline_demos10_44/predictions_fin_test.jsonl,305,overlap,0,209,133,106,0.6111111111111112,0.6634920634920635,0.6362252663622526
+fin,Qwen LoRA-10,results/kaimal/qwen_lora/fin_lora10_42/predictions_fin_test.jsonl,305,exact,0,154,348,161,0.30677290836653387,0.4888888888888889,0.3769889840881273
+fin,Qwen LoRA-10,results/kaimal/qwen_lora/fin_lora10_42/predictions_fin_test.jsonl,305,overlap,0,183,319,132,0.3645418326693227,0.580952380952381,0.4479804161566707
+fin,Qwen LoRA-10,results/kaimal/qwen_lora/fin_lora10_43/predictions_fin_test.jsonl,305,exact,0,126,138,189,0.4772727272727273,0.4,0.43523316062176165
+fin,Qwen LoRA-10,results/kaimal/qwen_lora/fin_lora10_43/predictions_fin_test.jsonl,305,overlap,0,150,114,165,0.5681818181818182,0.47619047619047616,0.5181347150259067
+fin,Qwen LoRA-10,results/kaimal/qwen_lora/fin_lora10_44/predictions_fin_test.jsonl,305,exact,0,129,70,186,0.6482412060301508,0.4095238095238095,0.5019455252918288
+fin,Qwen LoRA-10,results/kaimal/qwen_lora/fin_lora10_44/predictions_fin_test.jsonl,305,overlap,0,139,60,176,0.6984924623115578,0.44126984126984126,0.5408560311284046
+fin,Qwen LoRA-25,results/kaimal/qwen_lora/fin_lora25_42/predictions_fin_test.jsonl,305,exact,0,104,149,211,0.41106719367588934,0.33015873015873015,0.36619718309859156
+fin,Qwen LoRA-25,results/kaimal/qwen_lora/fin_lora25_42/predictions_fin_test.jsonl,305,overlap,0,127,126,188,0.5019762845849802,0.4031746031746032,0.4471830985915493
+fin,Qwen LoRA-25,results/kaimal/qwen_lora/fin_lora25_43/predictions_fin_test.jsonl,305,exact,0,220,161,95,0.5774278215223098,0.6984126984126984,0.632183908045977
+fin,Qwen LoRA-25,results/kaimal/qwen_lora/fin_lora25_43/predictions_fin_test.jsonl,305,overlap,0,239,142,76,0.6272965879265092,0.7587301587301587,0.6867816091954023
+fin,Qwen LoRA-25,results/kaimal/qwen_lora/fin_lora25_44/predictions_fin_test.jsonl,305,exact,0,172,139,143,0.5530546623794212,0.546031746031746,0.549520766773163
+fin,Qwen LoRA-25,results/kaimal/qwen_lora/fin_lora25_44/predictions_fin_test.jsonl,305,overlap,0,193,118,122,0.6205787781350482,0.6126984126984127,0.6166134185303515
+fin,Qwen LoRA-100 (1 seed),results/kaimal/qwen_lora/fin_lora100_42/predictions_fin_test.jsonl,305,exact,0,220,95,95,0.6984126984126984,0.6984126984126984,0.6984126984126984
+fin,Qwen LoRA-100 (1 seed),results/kaimal/qwen_lora/fin_lora100_42/predictions_fin_test.jsonl,305,overlap,0,241,74,74,0.765079365079365,0.765079365079365,0.765079365079365
+fin,Qwen guideline-full,results/kaimal/guideline_holdout/fin_full/predictions_fin_test.jsonl,305,exact,0,238,489,77,0.32737276478679506,0.7555555555555555,0.45681381957773515
+fin,Qwen guideline-full,results/kaimal/guideline_holdout/fin_full/predictions_fin_test.jsonl,305,overlap,0,276,451,39,0.3796423658872077,0.8761904761904762,0.5297504798464492
+fin,Qwen guideline-no_lender,results/kaimal/guideline_holdout/fin_no_lender/predictions_fin_test.jsonl,305,exact,0,229,495,86,0.31629834254143646,0.726984126984127,0.4408084696823869
+fin,Qwen guideline-no_lender,results/kaimal/guideline_holdout/fin_no_lender/predictions_fin_test.jsonl,305,overlap,0,267,457,48,0.3687845303867403,0.8476190476190476,0.5139557266602502
+fin,Qwen guideline-no_borrower,results/kaimal/guideline_holdout/fin_no_borrower/predictions_fin_test.jsonl,305,exact,0,219,478,96,0.31420373027259685,0.6952380952380952,0.43280632411067194
+fin,Qwen guideline-no_borrower,results/kaimal/guideline_holdout/fin_no_borrower/predictions_fin_test.jsonl,305,overlap,0,256,441,59,0.3672883787661406,0.8126984126984127,0.5059288537549407
+fin,Qwen guideline-no_examples,results/kaimal/guideline_holdout/fin_no_examples/predictions_fin_test.jsonl,305,exact,0,178,437,137,0.2894308943089431,0.5650793650793651,0.3827956989247312
+fin,Qwen guideline-no_examples,results/kaimal/guideline_holdout/fin_no_examples/predictions_fin_test.jsonl,305,overlap,0,224,391,91,0.3642276422764228,0.7111111111111111,0.4817204301075269
+bc5cdr,RoBERTa source-only,results/moyn/news_sourceonly_full_42/predictions_bc5cdr_test.jsonl,1000,exact,9,189,190,1530,0.49868073878627966,0.1099476439790576,0.1801715919923737
+bc5cdr,RoBERTa source-only,results/moyn/news_sourceonly_full_42/predictions_bc5cdr_test.jsonl,1000,overlap,9,214,165,1505,0.5646437994722955,0.12449098312972659,0.20400381315538607
+bc5cdr,RoBERTa source-only,results/moyn/news_sourceonly_full_43/predictions_bc5cdr_test.jsonl,1000,exact,9,186,169,1533,0.523943661971831,0.1082024432809773,0.17936354869816779
+bc5cdr,RoBERTa source-only,results/moyn/news_sourceonly_full_43/predictions_bc5cdr_test.jsonl,1000,overlap,9,209,146,1510,0.5887323943661972,0.12158231529959279,0.20154291224686596
+bc5cdr,RoBERTa source-only,results/moyn/news_sourceonly_full_44/predictions_bc5cdr_test.jsonl,1000,exact,9,224,210,1495,0.5161290322580645,0.1303083187899942,0.20808174640037158
+bc5cdr,RoBERTa source-only,results/moyn/news_sourceonly_full_44/predictions_bc5cdr_test.jsonl,1000,overlap,9,247,187,1472,0.5691244239631337,0.14368819080860964,0.229447282861124
+bc5cdr,RoBERTa 10-shot,results/usman/bc5cdr_fewshot_10_42/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1171,742,548,0.6121275483533717,0.6812100058173357,0.6448237885462555
+bc5cdr,RoBERTa 10-shot,results/usman/bc5cdr_fewshot_10_42/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1348,565,371,0.7046523784631469,0.7841768470040721,0.7422907488986784
+bc5cdr,RoBERTa 10-shot,results/usman/bc5cdr_fewshot_10_43/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1033,438,686,0.7022433718558804,0.6009307737056429,0.6476489028213166
+bc5cdr,RoBERTa 10-shot,results/usman/bc5cdr_fewshot_10_43/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1153,318,566,0.7838205302515295,0.670738801628854,0.722884012539185
+bc5cdr,RoBERTa 10-shot,results/usman/bc5cdr_fewshot_10_44/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1261,723,458,0.6355846774193549,0.733566026759744,0.6810694031866055
+bc5cdr,RoBERTa 10-shot,results/usman/bc5cdr_fewshot_10_44/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1401,583,318,0.7061491935483871,0.8150087260034904,0.756683769916284
+bc5cdr,RoBERTa 25-shot,results/usman/bc5cdr_fewshot_25_42/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1278,820,441,0.6091515729265967,0.743455497382199,0.6696358396646581
+bc5cdr,RoBERTa 25-shot,results/usman/bc5cdr_fewshot_25_42/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1458,640,261,0.6949475691134414,0.8481675392670157,0.7639507466596803
+bc5cdr,RoBERTa 25-shot,results/usman/bc5cdr_fewshot_25_43/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1115,492,604,0.6938394523957685,0.6486329261198371,0.6704750450992183
+bc5cdr,RoBERTa 25-shot,results/usman/bc5cdr_fewshot_25_43/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1267,340,452,0.7884256378344742,0.7370564281559046,0.761876127480457
+bc5cdr,RoBERTa 25-shot,results/usman/bc5cdr_fewshot_25_44/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1329,793,390,0.6262959472196041,0.7731239092495636,0.6920072897682895
+bc5cdr,RoBERTa 25-shot,results/usman/bc5cdr_fewshot_25_44/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1475,647,244,0.6950989632422243,0.8580570098894706,0.768029159073158
+bc5cdr,RoBERTa 100-shot,results/usman/bc5cdr_fewshot_100_42/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1294,435,425,0.7484094852515906,0.7527632344386271,0.7505800464037123
+bc5cdr,RoBERTa 100-shot,results/usman/bc5cdr_fewshot_100_42/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1436,293,283,0.8305378831694621,0.835369400814427,0.8329466357308585
+bc5cdr,RoBERTa 100-shot,results/usman/bc5cdr_fewshot_100_43/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1374,440,345,0.7574421168687983,0.7993019197207679,0.777809227285593
+bc5cdr,RoBERTa 100-shot,results/usman/bc5cdr_fewshot_100_43/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1502,312,217,0.8280044101433297,0.8737638161721931,0.85026889329182
+bc5cdr,RoBERTa 100-shot,results/usman/bc5cdr_fewshot_100_44/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1408,615,311,0.6959960454770143,0.8190808609656777,0.7525387493319081
+bc5cdr,RoBERTa 100-shot,results/usman/bc5cdr_fewshot_100_44/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1557,466,162,0.7696490360850222,0.9057591623036649,0.8321753073222875
+bc5cdr,RoBERTa 100-shot (seed 42),results/usman/bc5cdr_fewshot_100_42/predictions_bc5cdr_test_bio.jsonl,1000,exact,0,1294,435,425,0.7484094852515906,0.7527632344386271,0.7505800464037123
+bc5cdr,RoBERTa 100-shot (seed 42),results/usman/bc5cdr_fewshot_100_42/predictions_bc5cdr_test_bio.jsonl,1000,overlap,0,1436,293,283,0.8305378831694621,0.835369400814427,0.8329466357308585
+bc5cdr,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/bc5cdr_fewshot_10_42/predictions_bc5cdr_test.jsonl,1000,exact,66,1024,860,695,0.5435244161358811,0.595695171611402,0.5684152095475993
+bc5cdr,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/bc5cdr_fewshot_10_42/predictions_bc5cdr_test.jsonl,1000,overlap,66,1298,586,421,0.6889596602972399,0.7550901687027342,0.7205106855398279
+bc5cdr,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/bc5cdr_fewshot_10_43/predictions_bc5cdr_test.jsonl,1000,exact,43,1043,720,676,0.5916052183777651,0.6067481093659104,0.5990809879379667
+bc5cdr,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/bc5cdr_fewshot_10_43/predictions_bc5cdr_test.jsonl,1000,overlap,43,1251,512,468,0.709585933068633,0.7277486910994765,0.7185525560022975
+bc5cdr,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/bc5cdr_fewshot_10_44/predictions_bc5cdr_test.jsonl,1000,exact,233,911,610,808,0.598948060486522,0.5299592786503782,0.5623456790123457
+bc5cdr,RoBERTa-noCoNLL 10-shot,results/kaimal/roberta_noinit/bc5cdr_fewshot_10_44/predictions_bc5cdr_test.jsonl,1000,overlap,233,1136,385,583,0.7468770545693623,0.6608493310063991,0.7012345679012346
+bc5cdr,GLiNER zero-shot,results/moyn/gliner/zeroshot_bc5cdr/predictions_bc5cdr_test.jsonl,1000,exact,0,1091,856,628,0.5603492552645095,0.6346713205351949,0.5951991271140207
+bc5cdr,GLiNER zero-shot,results/moyn/gliner/zeroshot_bc5cdr/predictions_bc5cdr_test.jsonl,1000,overlap,0,1325,622,394,0.6805341551104263,0.7707969749854566,0.7228587015821059
+bc5cdr,GLiNER 10-shot,results/moyn/gliner/bc5cdr_10_42/predictions_bc5cdr_test.jsonl,1000,exact,0,1334,661,385,0.668671679197995,0.7760325770796975,0.7183629509962305
+bc5cdr,GLiNER 10-shot,results/moyn/gliner/bc5cdr_10_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,1483,512,236,0.7433583959899749,0.8627108784176847,0.7985998922994076
+bc5cdr,GLiNER 10-shot,results/moyn/gliner/bc5cdr_10_43/predictions_bc5cdr_test.jsonl,1000,exact,0,1181,626,538,0.6535694521306032,0.6870273414776032,0.6698808848553602
+bc5cdr,GLiNER 10-shot,results/moyn/gliner/bc5cdr_10_43/predictions_bc5cdr_test.jsonl,1000,overlap,0,1287,520,432,0.7122302158273381,0.7486910994764397,0.7300056721497448
+bc5cdr,GLiNER 10-shot,results/moyn/gliner/bc5cdr_10_44/predictions_bc5cdr_test.jsonl,1000,exact,0,1210,782,509,0.607429718875502,0.7038976148923793,0.652115332794395
+bc5cdr,GLiNER 10-shot,results/moyn/gliner/bc5cdr_10_44/predictions_bc5cdr_test.jsonl,1000,overlap,0,1441,551,278,0.7233935742971888,0.8382780686445608,0.7766100781460523
+bc5cdr,Qwen zero-shot,results/usman/qwen/bc5cdr_qwen_zeroshot_42/predictions_bc5cdr_test.jsonl,1000,exact,0,1127,796,592,0.5860634425377015,0.6556137289121582,0.6188907193849533
+bc5cdr,Qwen zero-shot,results/usman/qwen/bc5cdr_qwen_zeroshot_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,1366,557,353,0.7103484139365575,0.7946480511925538,0.7501372872048325
+bc5cdr,Qwen guideline,results/usman/qwen/bc5cdr_qwen_guideline_42/predictions_bc5cdr_test.jsonl,1000,exact,0,1110,897,609,0.5530642750373692,0.6457242582897034,0.5958132045088567
+bc5cdr,Qwen guideline,results/usman/qwen/bc5cdr_qwen_guideline_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,1414,593,305,0.7045341305430991,0.8225712623618383,0.758990874932904
+bc5cdr,Qwen 10-demo,results/usman/qwen/bc5cdr_qwen_demos10_42/predictions_bc5cdr_test.jsonl,1000,exact,0,1259,717,460,0.6371457489878543,0.7324025596276905,0.6814614343707713
+bc5cdr,Qwen 10-demo,results/usman/qwen/bc5cdr_qwen_demos10_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,1429,547,290,0.7231781376518218,0.8312972658522396,0.7734776725304465
+bc5cdr,Qwen 10-demo,results/usman/qwen/bc5cdr_qwen_demos10_43/predictions_bc5cdr_test.jsonl,1000,exact,0,1133,568,586,0.6660787771898883,0.6591041303083188,0.6625730994152047
+bc5cdr,Qwen 10-demo,results/usman/qwen/bc5cdr_qwen_demos10_43/predictions_bc5cdr_test.jsonl,1000,overlap,0,1280,421,439,0.7524985302763081,0.7446189645142525,0.7485380116959064
+bc5cdr,Qwen 10-demo,results/usman/qwen/bc5cdr_qwen_demos10_44/predictions_bc5cdr_test.jsonl,1000,exact,0,1068,565,651,0.6540110226576853,0.6212914485165794,0.6372315035799523
+bc5cdr,Qwen 10-demo,results/usman/qwen/bc5cdr_qwen_demos10_44/predictions_bc5cdr_test.jsonl,1000,overlap,0,1263,370,456,0.7734231475811391,0.7347294938917975,0.7535799522673031
+bc5cdr,Qwen 25-demo,results/usman/qwen/bc5cdr_qwen_demos25_42/predictions_bc5cdr_test.jsonl,1000,exact,0,1230,687,489,0.6416275430359938,0.7155322862129145,0.6765676567656765
+bc5cdr,Qwen 25-demo,results/usman/qwen/bc5cdr_qwen_demos25_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,1384,533,335,0.7219613980177361,0.8051192553810355,0.7612761276127613
+bc5cdr,Qwen 25-demo,results/usman/qwen/bc5cdr_qwen_demos25_43/predictions_bc5cdr_test.jsonl,1000,exact,0,1149,633,570,0.6447811447811448,0.6684118673647469,0.6563838903170522
+bc5cdr,Qwen 25-demo,results/usman/qwen/bc5cdr_qwen_demos25_43/predictions_bc5cdr_test.jsonl,1000,overlap,0,1328,454,391,0.745230078563412,0.7725421756835369,0.7586403884604399
+bc5cdr,Qwen 25-demo,results/usman/qwen/bc5cdr_qwen_demos25_44/predictions_bc5cdr_test.jsonl,1000,exact,0,1219,739,500,0.6225740551583249,0.7091332169866201,0.6630405221648082
+bc5cdr,Qwen 25-demo,results/usman/qwen/bc5cdr_qwen_demos25_44/predictions_bc5cdr_test.jsonl,1000,overlap,0,1412,546,307,0.7211440245148111,0.8214077952297848,0.768017405493609
+bc5cdr,Qwen-inline zero-shot,results/kaimal/qwen_inline/bc5cdr_inline_zeroshot_42/predictions_bc5cdr_test.jsonl,1000,exact,0,749,397,970,0.6535776614310645,0.43571844095404305,0.5228621291448516
+bc5cdr,Qwen-inline zero-shot,results/kaimal/qwen_inline/bc5cdr_inline_zeroshot_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,823,323,896,0.7181500872600349,0.47876672484002325,0.5745200698080279
+bc5cdr,Qwen-inline guideline,results/kaimal/qwen_inline/bc5cdr_inline_guideline_42/predictions_bc5cdr_test.jsonl,1000,exact,0,811,320,908,0.7170645446507515,0.47178592204770214,0.5691228070175438
+bc5cdr,Qwen-inline guideline,results/kaimal/qwen_inline/bc5cdr_inline_guideline_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,877,254,842,0.7754199823165341,0.5101803374054683,0.6154385964912281
+bc5cdr,Qwen-inline 10-demo,results/kaimal/qwen_inline/bc5cdr_inline_demos10_42/predictions_bc5cdr_test.jsonl,1000,exact,0,967,370,752,0.7232610321615557,0.5625363583478766,0.6328534031413613
+bc5cdr,Qwen-inline 10-demo,results/kaimal/qwen_inline/bc5cdr_inline_demos10_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,1073,264,646,0.8025430067314884,0.6242001163467132,0.7022251308900523
+bc5cdr,Qwen-inline 10-demo,results/kaimal/qwen_inline/bc5cdr_inline_demos10_43/predictions_bc5cdr_test.jsonl,1000,exact,0,929,360,790,0.7207137315748642,0.5404304828388597,0.617686170212766
+bc5cdr,Qwen-inline 10-demo,results/kaimal/qwen_inline/bc5cdr_inline_demos10_43/predictions_bc5cdr_test.jsonl,1000,overlap,0,1012,277,707,0.7851047323506595,0.5887143688190809,0.6728723404255319
+bc5cdr,Qwen-inline 10-demo,results/kaimal/qwen_inline/bc5cdr_inline_demos10_44/predictions_bc5cdr_test.jsonl,1000,exact,0,738,176,981,0.8074398249452954,0.4293193717277487,0.5605772882643373
+bc5cdr,Qwen-inline 10-demo,results/kaimal/qwen_inline/bc5cdr_inline_demos10_44/predictions_bc5cdr_test.jsonl,1000,overlap,0,787,127,932,0.8610503282275711,0.45782431646305993,0.5977971895176605
+bc5cdr,Qwen LoRA-10,results/kaimal/qwen_lora/bc5cdr_lora10_42/predictions_bc5cdr_test.jsonl,1000,exact,0,1100,487,619,0.6931316950220542,0.6399069226294357,0.6654567453115547
+bc5cdr,Qwen LoRA-10,results/kaimal/qwen_lora/bc5cdr_lora10_42/predictions_bc5cdr_test.jsonl,1000,overlap,0,1231,356,488,0.7756773787019534,0.7161140197789413,0.7447065940713854
+bc5cdr,Qwen LoRA-10,results/kaimal/qwen_lora/bc5cdr_lora10_43/predictions_bc5cdr_test.jsonl,1000,exact,0,1247,686,472,0.6451112260734609,0.7254217568353694,0.6829134720700986
+bc5cdr,Qwen LoRA-10,results/kaimal/qwen_lora/bc5cdr_lora10_43/predictions_bc5cdr_test.jsonl,1000,overlap,0,1447,486,272,0.7485773409208484,0.8417684700407213,0.7924424972617744
+bc5cdr,Qwen LoRA-10,results/kaimal/qwen_lora/bc5cdr_lora10_44/predictions_bc5cdr_test.jsonl,1000,exact,0,1225,764,494,0.615887380593263,0.7126236183827807,0.6607335490830637
+bc5cdr,Qwen LoRA-10,results/kaimal/qwen_lora/bc5cdr_lora10_44/predictions_bc5cdr_test.jsonl,1000,overlap,0,1441,548,278,0.7244846656611362,0.8382780686445608,0.7772384034519957
